@@ -1,6 +1,6 @@
 {
-  "next_query": "swarm agents in:name,description",
+  "next_query": "worktree agents in:name,description",
   "older_month": "2026-11",
   "older_topic": "topic:agent-orchestration",
-  "readme_week": "2026-11-23"
+  "readme_week": "2026-11-30"
 }
