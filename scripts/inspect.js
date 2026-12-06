@@ -56,7 +56,7 @@ function inspectProject(p) {
   const header = node('div');
   header.className = 'toolbar';
   header.append(title, close);
-  const peers = projects.filter(other => other.category === p.category && other.repo !== p.repo);
+  const peers = projects.filter(other => other.category === p.category && other.key !== p.key && other.source_type !== 'closed');
   const category = catalog.categories[p.category] || p.category;
   const table = inspectTable(['Measure', 'Project', 'Peer median', 'Percentile', 'Measured peers']);
   const body = table.createTBody();
@@ -75,7 +75,14 @@ function inspectProject(p) {
     + 'Percentile counts peers below the project and half of peers tied with it. Each measure uses peers with a recorded value.');
   note.className = 'note';
   const repository = link(p);
-  repository.textContent = p.repo;
+  repository.textContent = p.repo || (p.url || '').replace(/^https?:\/\//, '').replace(/\/$/, '');
+  if (p.source_type === 'closed') {
+    const closedNote = node('p', 'Closed-source entry. GitHub activity, category benchmarks, and issue responsiveness are not collected.');
+    closedNote.className = 'note';
+    content.replaceChildren(header, repository, closedNote);
+    if (!dialog.open) dialog.showModal();
+    return;
+  }
   content.replaceChildren(header, repository, node('h3', 'Category benchmarks'),
     node('p', category + ' · ' + peers.length + (peers.length === 1 ? ' other project' : ' other projects')), wrap, note);
   const issues = inspectTable(['Measure', 'Observation']);
@@ -129,6 +136,17 @@ function drawMaintenance(hits) {
 }
 
 function issueMeasures(project) {
+  if (project.source_type === 'closed') {
+    return {
+      'Open issues': '—',
+      'Closed issues': '—',
+      'Issue sample': 'Not collected for closed-source entries',
+      'Maintainer reply within 7 days': '—',
+      'Median first reply': '—',
+      'Recent closures sampled': '—',
+      'Median time to completed closure': '—'
+    };
+  }
   const s = project.issues;
   const updated = project.fetched_at || '';
   function count(key, fallback) {

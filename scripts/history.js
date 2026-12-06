@@ -2,7 +2,7 @@
   const host = document.getElementById("weeklyChanges");
   const weeks = JSON.parse(document.getElementById("catalog").textContent).history;
   const series = [
-    ["added", "Added to the index", "#2d7258"],
+    ["added", "Repositories added", "#2d7258"],
     ["resumed", "Active again", "#946124"],
     ["released", "Projects with new releases", "#4a6796"]
   ];
@@ -88,7 +88,7 @@
       }
       groups.append(group);
     }
-    results.append(groups, element("p", "Active again counts projects returning from Recent, Slow or Stale to Active. Release counts include each project once when its latest observed release was published between snapshots.", "note"));
+    results.append(groups, element("p", "Repository additions and activity changes cover GitHub-backed entries; manually curated closed-source products are outside this weekly comparison. Active again counts projects returning from Recent, Slow or Stale to Active. Release counts include each project once when its latest observed release was published between snapshots.", "note"));
   }
   select.addEventListener("change", draw);
   draw();

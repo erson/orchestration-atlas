@@ -130,7 +130,7 @@ const projectMap = (() => {
       if (event.pointerId === drag.id) setBrush(...drag.start,...pos);
     } else {
       const dot = nearest(pos);
-      pointInfo.textContent = dot ? dot.p.repo+' · '+number(dot.p.stars)+' stars · '+number(dot.p[metric])+' '+metrics[metric].toLowerCase() : '';
+      pointInfo.textContent = dot ? dot.p.key+' · '+number(dot.p.stars)+' stars · '+number(dot.p[metric])+' '+metrics[metric].toLowerCase() : '';
     }
   }
   function cancelDrag() {

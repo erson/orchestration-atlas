@@ -635,6 +635,92 @@
       "how_found": "GitHub repository search: agent orchestration, parallel coding agents, and multi-agent coordination"
     },
     {
+      "id": "rex",
+      "name": "Rex",
+      "category": "terminal",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.superlogical.com/rex/",
+      "license": "Proprietary",
+      "description": "Proprietary terminal multiplexer with durable sessions, remote servers, agent status reporting, and scriptable tabs and panes for coding agents.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Desktop app",
+        "Mobile"
+      ]
+    },
+    {
+      "repo": "lgalabru/axel",
+      "name": "Axel",
+      "category": "terminal",
+      "origin": "discovered",
+      "list_description": "",
+      "source_note": null,
+      "description": "Agent orchestration CLI designed for Rex: resumable threads and named agents with keys, budgets, and inboxes across many harnesses.",
+      "how_found": "tier-list comparison image shared by the user"
+    },
+    {
+      "repo": "kong109/workrex",
+      "name": "Workrex",
+      "category": "terminal",
+      "origin": "discovered",
+      "list_description": "",
+      "source_note": null,
+      "description": "Rex port of workmux: runs coding agents in parallel with a git worktree, branch, and session per task, plus a status dashboard and optional remote hosts over SSH.",
+      "how_found": "tier-list comparison image shared by the user"
+    },
+    {
+      "repo": "warpdotdev/warp",
+      "name": "Warp",
+      "category": "terminal",
+      "origin": "discovered",
+      "list_description": "",
+      "source_note": null,
+      "description": "Agentic development environment born out of the terminal, with cloud software factories: agents, automations, and runners steered from web, mobile, terminal, or IDE.",
+      "how_found": "closed-source orchestration survey; terminal open-sourced under AGPL-3.0"
+    },
+    {
+      "id": "superterm",
+      "name": "Superterm",
+      "category": "terminal",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://superterm.dev/",
+      "license": "Proprietary",
+      "description": "Commercial tmux-based dashboard for parallel agents: status hooks for major harnesses, attention sparklines, phone steering, and session persistence.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "Amp",
+        "OpenCode",
+        "Aider",
+        "tmux",
+        "TUI",
+        "Mobile"
+      ]
+    },
+    {
+      "id": "termary",
+      "name": "Termary",
+      "category": "terminal",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.termary.com/",
+      "license": "Proprietary",
+      "description": "Native macOS terminal for Claude Code and Codex: per-agent state awareness, one-prompt fan-out to parallel agents in isolated worktrees, and iPhone mirroring.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Git worktrees",
+        "Desktop app",
+        "Mobile",
+        "Scheduled runs"
+      ]
+    },
+    {
       "repo": "OrchestratorInc/agent-orchestrator",
       "name": "Orchestrator.inc",
       "category": "desktop",
@@ -2437,6 +2523,205 @@
       "how_found": "erson/awesome-coding-agent-orchestration#8"
     },
     {
+      "id": "claude-code-desktop",
+      "name": "Claude Code desktop",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://claude.com/download",
+      "license": "Proprietary",
+      "description": "Anthropic's desktop app runs Claude Code outside the terminal, with visual diff review, parallel sessions, recurring tasks, and local or cloud work.",
+      "features": [
+        "Claude Code",
+        "Desktop app",
+        "Mobile",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "agentastic",
+      "name": "Agentastic",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.agentastic.dev/",
+      "license": "Proprietary",
+      "description": "Proprietary native macOS IDE for running many coding agents in parallel, isolated in Git worktrees or containers, with integrated review and team plugins.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Copilot",
+        "OpenCode",
+        "Gemini CLI",
+        "Git worktrees",
+        "Containers",
+        "Desktop app",
+        "Mobile",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "codex-app",
+      "name": "Codex app",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://openai.com/codex/",
+      "license": "Proprietary",
+      "description": "OpenAI's desktop command center for running many Codex agents in parallel across local, remote, and cloud tasks and reviewing their results.",
+      "features": [
+        "Codex",
+        "Desktop app",
+        "Web UI",
+        "Sandbox / VM"
+      ]
+    },
+    {
+      "id": "amp",
+      "name": "Amp",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://ampcode.com/",
+      "license": "Proprietary",
+      "description": "Amp's coding-agent environment uses threads, remote Orbs, and Spaces where a coordinating agent launches and organizes other agents.",
+      "features": [
+        "TUI",
+        "Desktop app",
+        "Web UI",
+        "Mobile",
+        "Sandbox / VM",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "super-engineering",
+      "name": "super.engineering",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://super.engineering/",
+      "license": "Proprietary",
+      "description": "Closed-source native macOS and Linux control plane for parallel coding agents, Git worktrees, and cross-provider implementation and review teams.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Git worktrees",
+        "Desktop app",
+        "Mobile"
+      ]
+    },
+    {
+      "repo": "ReviewStage/vespin",
+      "name": "Vespin",
+      "category": "desktop",
+      "origin": "discovered",
+      "list_description": "",
+      "source_note": null,
+      "description": "Mac and web inbox that gathers coding-agent sessions for review and follow-up, using your own Claude or ChatGPT plan.",
+      "how_found": "tier-list comparison image shared by the user"
+    },
+    {
+      "id": "antigravity",
+      "name": "Antigravity",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://antigravity.google/",
+      "license": "Proprietary",
+      "description": "Google's agentic development platform: a command center for supervising multiple agents in parallel across workspaces, worktrees, and cloud sandboxes.",
+      "features": [
+        "Git worktrees",
+        "Sandbox / VM",
+        "Desktop app",
+        "Web UI",
+        "MCP",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://cursor.com/",
+      "license": "Proprietary",
+      "description": "AI coding IDE whose agents run in parallel in isolated worktrees or cloud machines, steered from desktop, web, mobile, or Slack.",
+      "features": [
+        "Git worktrees",
+        "Sandbox / VM",
+        "Desktop app",
+        "Web UI",
+        "Mobile",
+        "MCP",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "micromanager",
+      "name": "microManager",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://micromanager.win/",
+      "license": "Proprietary",
+      "description": "Free desktop app running coding agents in parallel, each task in its own git worktree, with MCP tooling and macOS-only Conductor import.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "Cursor",
+        "OpenCode",
+        "Git worktrees",
+        "Desktop app",
+        "MCP",
+        "ACP"
+      ]
+    },
+    {
+      "id": "conductor",
+      "name": "Conductor",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://conductor.build/",
+      "license": "Proprietary",
+      "description": "Runs a team of coding agents in local git worktrees or cloud microVM sandboxes, steered from a macOS desktop app, mobile, or API.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode",
+        "Git worktrees",
+        "Sandbox / VM",
+        "Desktop app",
+        "Mobile",
+        "MCP"
+      ]
+    },
+    {
+      "repo": "portbay-app/portbay",
+      "name": "PortBay",
+      "category": "desktop",
+      "origin": "discovered",
+      "list_description": "",
+      "source_note": null,
+      "description": "Mac dev-environment manager with agent task board (Pro): sandboxed runs, per-project HTTPS, logs, and databases; open repo ships the environment manager and MCP server.",
+      "how_found": "closed-source orchestration survey; found to be AGPL-3.0 open source"
+    },
+    {
+      "repo": "enowdev/enowx",
+      "name": "enowX",
+      "category": "desktop",
+      "origin": "discovered",
+      "list_description": "",
+      "source_note": null,
+      "description": "Native app running Claude Code, Codex, and 40+ other agents in parallel git worktrees, locally or on your own server, with fan-out, compare-and-keep, and pipelines.",
+      "how_found": "closed-source orchestration survey; found to be MIT open source"
+    },
+    {
       "repo": "5dive-ai/5dive",
       "name": "5dive",
       "category": "swarms",
@@ -3556,6 +3841,69 @@
       "how_found": "erson/awesome-coding-agent-orchestration"
     },
     {
+      "id": "capy",
+      "name": "Capy",
+      "category": "swarms",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://capy.ai/",
+      "license": "Proprietary",
+      "description": "Hosted agent-swarm platform whose Captains split work across parallel cloud or paired-machine threads, read reports, and coordinate pull requests.",
+      "features": [
+        "Sandbox / VM",
+        "Desktop app",
+        "Web UI",
+        "Mobile",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "alan",
+      "name": "Alan",
+      "category": "swarms",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://tryalan.ai/",
+      "license": "Proprietary",
+      "description": "Hosted software-factory workspace that coordinates Claude Code, Codex, Cursor, and other agents across planning, implementation, review, and approval.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode",
+        "Sandbox / VM",
+        "Desktop app",
+        "Web UI",
+        "Kanban / task board"
+      ]
+    },
+    {
+      "id": "factory",
+      "name": "Factory",
+      "category": "swarms",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://factory.com/",
+      "license": "Proprietary",
+      "description": "Factory's agent-native software development platform coordinates Droids through multi-phase missions, validation, review, and delivery workflows.",
+      "features": [
+        "Desktop app",
+        "Web UI",
+        "Mobile",
+        "MCP"
+      ]
+    },
+    {
+      "repo": "mkltxo/rex-orchestrator",
+      "name": "rex-orchestrator",
+      "category": "swarms",
+      "origin": "discovered",
+      "list_description": "",
+      "source_note": null,
+      "description": "CLI and agent skill letting any coding agent launch, brief, and supervise child agents in Rex panes with keystroke guardrails.",
+      "how_found": "tier-list comparison image shared by the user"
+    },
+    {
       "repo": "sipyourdrink-ltd/bernstein",
       "name": "bernstein",
       "category": "loops",
@@ -4404,6 +4752,809 @@
       "how_found": "GitHub repository search: agent orchestration, parallel coding agents, and multi-agent coordination"
     },
     {
+      "id": "reason",
+      "name": "Reason",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://reasonmachines.com/",
+      "license": "Proprietary",
+      "description": "Reason Machines' autonomous software engineer runs tasks through web, desktop, API, and Slack sessions, coordinates subagents and external coding agents, and returns evidence-backed pull requests.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Desktop app",
+        "Web UI",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "devin",
+      "name": "Devin",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://devin.ai/",
+      "license": "Proprietary",
+      "description": "Cognition's autonomous software engineering platform; Devin Bots and managed Devins coordinate parallel child sessions in isolated cloud VMs.",
+      "features": [
+        "Sandbox / VM",
+        "Web UI",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "hoplite",
+      "name": "Hoplite",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://hoplite.sh/",
+      "license": "Proprietary",
+      "description": "Cloud coding-agent platform that decomposes work across orchestrated subagents in isolated sandboxes and returns pull requests.",
+      "features": [
+        "Sandbox / VM",
+        "Desktop app",
+        "Mobile",
+        "MCP"
+      ]
+    },
+    {
+      "id": "replicas",
+      "name": "Replicas",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://replicas.dev/",
+      "license": "Proprietary",
+      "description": "Cloud platform running Claude Code, Codex, OpenCode, and other agents in isolated VMs, with managers coordinating parallel work to pull requests.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "OpenCode",
+        "Sandbox / VM",
+        "Desktop app",
+        "Web UI",
+        "Mobile",
+        "Scheduled runs",
+        "MCP"
+      ]
+    },
+    {
+      "id": "tembo",
+      "name": "Tembo",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.tembo.io/",
+      "license": "Proprietary",
+      "description": "Hosted or self-hosted platform that turns repository, tracker, alert, and chat events into parallel isolated agent sessions and pull requests.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode",
+        "Sandbox / VM",
+        "Desktop app",
+        "Web UI",
+        "Mobile",
+        "Scheduled runs",
+        "MCP"
+      ]
+    },
+    {
+      "id": "vorflux",
+      "name": "Vorflux",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://vorflux.com/",
+      "license": "Proprietary",
+      "description": "Cloud AutoBot platform for assigning ongoing engineering responsibilities to Slack-native agents, with scheduled or event-triggered sessions and desktop, web, and mobile review surfaces.",
+      "features": [
+        "Desktop app",
+        "Web UI",
+        "Mobile",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "copilot-coding-agent",
+      "name": "Copilot cloud agent",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://github.com/features/copilot",
+      "license": "Proprietary",
+      "description": "GitHub's coding agent: assign issues or tasks and it works in a cloud environment, opening pull requests or returning plans; steerable from web, mobile, Slack, or IDE, with parallel task sessions.",
+      "features": [
+        "Sandbox / VM",
+        "Desktop app",
+        "Web UI",
+        "Mobile",
+        "MCP",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "zencoder",
+      "name": "Zencoder",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://zencoder.ai/",
+      "license": "Proprietary",
+      "description": "Multi-model coding-agent platform with parallel runs, multi-repo context, and goal-driven automations across Jira, Slack, and other tools.",
+      "features": [
+        "Git worktrees",
+        "Sandbox / VM",
+        "Desktop app",
+        "Web UI",
+        "MCP",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "cosine",
+      "name": "Cosine",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://cosine.sh/",
+      "license": "Proprietary",
+      "description": "Sovereign AI coding platform for regulated environments: parallel worktree-based tasks with diff review across CLI, desktop, and cloud surfaces.",
+      "features": [
+        "Git worktrees",
+        "Sandbox / VM",
+        "Desktop app",
+        "Web UI",
+        "TUI",
+        "MCP"
+      ]
+    },
+    {
+      "id": "jetbrains-air",
+      "name": "JetBrains Air",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.jetbrains.com/air/",
+      "license": "Proprietary",
+      "description": "JetBrains' multi-agent workspace: parallel agent sessions in separate git worktrees with a review panel, as a desktop app, IDE plugin, and browser workspace.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Copilot",
+        "Cursor",
+        "Git worktrees",
+        "ACP",
+        "Desktop app",
+        "Web UI",
+        "IDE extension"
+      ]
+    },
+    {
+      "id": "vibeide",
+      "name": "VibeiDE",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://vibeide.dev/",
+      "license": "Proprietary",
+      "description": "Desktop workspace that queues tasks per project and runs Claude Code, Codex, and OpenCode in parallel within provider limits.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Desktop app"
+      ]
+    },
+    {
+      "id": "enjoy",
+      "name": "Enjoy",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://enjoy.dev/",
+      "license": "Proprietary",
+      "description": "Desktop, mobile, and encrypted web workspace for parallel agent conversations in worktrees, with scheduled workflows and mid-conversation agent switching.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Git worktrees",
+        "Desktop app",
+        "Web UI",
+        "Mobile",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "clairvoyance",
+      "name": "Clairvoyance",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://clairvoyanceai.com/",
+      "license": "Proprietary",
+      "description": "Stardock's multi-agent workspace: parallel Staff agents with persistent workspaces and memory across Claude Code, Copilot, Gemini, and local models.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "Copilot",
+        "Cursor",
+        "Desktop app",
+        "Web UI",
+        "Mobile"
+      ]
+    },
+    {
+      "id": "continuum",
+      "name": "Continuum",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://continuumcode.ai/",
+      "license": "Proprietary",
+      "description": "Free closed-source app spawning multi-provider agents into managed worktrees, with plan approval, PR review, and sessions movable across hosts.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode",
+        "Git worktrees",
+        "Desktop app",
+        "Web UI",
+        "Mobile"
+      ]
+    },
+    {
+      "id": "codeagentswarm",
+      "name": "CodeAgentSwarm",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://codeagentswarm.com/",
+      "license": "Proprietary",
+      "description": "Desktop workspace supervising up to 50 parallel agent CLIs, with a coordinator agent splitting work and an MCP-updated task board.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Cursor",
+        "Copilot",
+        "Git worktrees",
+        "Desktop app",
+        "MCP",
+        "Kanban / task board"
+      ]
+    },
+    {
+      "id": "hangarai",
+      "name": "HangarAI",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://hangarai.dev/",
+      "license": "Proprietary",
+      "description": "Native Rust workspace running orchestrator-and-worker agent teams in git worktrees, with shared board memory over MCP and reviewer agents.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Git worktrees",
+        "Desktop app",
+        "MCP",
+        "Kanban / task board"
+      ]
+    },
+    {
+      "id": "atrium",
+      "name": "atrium",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://getatrium.dev/",
+      "license": "Proprietary",
+      "description": "Tiling workspace running many agents across rooms and machines, with cross-agent messaging and sessions that survive reboots.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode",
+        "Desktop app"
+      ]
+    },
+    {
+      "id": "gitkraken-kepler",
+      "name": "GitKraken Kepler",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.gitkraken.com/kepler",
+      "license": "Proprietary",
+      "description": "GitKraken's agent orchestration app: pick agent and model per task, run several in isolated worktrees, and watch the live Agent Graph.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Git worktrees",
+        "Desktop app"
+      ]
+    },
+    {
+      "id": "aiden",
+      "name": "AIDEN",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://aidenapp.org/",
+      "license": "Proprietary",
+      "description": "macOS workspace orchestrating parallel agents across boards, specs, branches, and pull requests with automatic worktrees.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Git worktrees",
+        "Desktop app",
+        "Kanban / task board"
+      ]
+    },
+    {
+      "id": "lanes",
+      "name": "Lanes",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://lanes.sh/",
+      "license": "Proprietary",
+      "description": "macOS Kanban where every card carries a live agent session, with concurrent runs, queue management, and a worktree per task.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Git worktrees",
+        "Desktop app",
+        "Kanban / task board"
+      ]
+    },
+    {
+      "id": "papagent",
+      "name": "PapAgent",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://papagent.com/",
+      "license": "Proprietary",
+      "description": "Kanban command center for coding agents: parallel agents in isolated worktrees, cross-model review, and inter-agent handoff messaging.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "OpenCode",
+        "Git worktrees",
+        "Desktop app",
+        "Kanban / task board"
+      ]
+    },
+    {
+      "id": "defract",
+      "name": "defract",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://defract.dev/",
+      "license": "Proprietary",
+      "description": "Process-first workspace running agents through a gated story-to-release lifecycle, each in its own git worktree, with agents reviewing agents.",
+      "features": [
+        "Claude Code",
+        "Git worktrees",
+        "Desktop app"
+      ]
+    },
+    {
+      "id": "morphy",
+      "name": "Morphy",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://appmorphy.com/",
+      "license": "Proprietary",
+      "description": "Canvas workspace running several agents side by side, chaining chats into Flows, with remote phone control.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Copilot",
+        "OpenCode",
+        "ACP",
+        "Desktop app",
+        "Mobile"
+      ]
+    },
+    {
+      "id": "bridgemind",
+      "name": "BridgeMind",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://bridgemind.ai/",
+      "license": "Proprietary",
+      "description": "Multi-mode desktop workspace: named agents on scheduled routines, parallel terminal panes, and assignable, reviewable tasks.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "Copilot",
+        "OpenCode",
+        "Amp",
+        "Desktop app",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "yolo-studio",
+      "name": "YOLO Studio",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://yolo.studio/",
+      "license": "Proprietary",
+      "description": "Hosted workspace where Kanban-driven agents build in isolated lanes inside cloud VM sandboxes, with inter-agent messaging over MCP.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "OpenCode",
+        "Sandbox / VM",
+        "Web UI",
+        "MCP",
+        "Kanban / task board"
+      ]
+    },
+    {
+      "id": "clor",
+      "name": "Clor",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://clor.com/",
+      "license": "Proprietary",
+      "description": "Agent multiplexer running agents in parallel across your machines and cloud runners, each task isolated in container-backed spaces.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Containers",
+        "Web UI"
+      ]
+    },
+    {
+      "id": "agents-keeper",
+      "name": "Agents Keeper",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://agentskeeper.com/",
+      "license": "Proprietary",
+      "description": "Supervises many parallel Claude Code and Codex sessions, including ones started elsewhere, with statuses, attention inbox, and cost meters.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Desktop app"
+      ]
+    },
+    {
+      "id": "windsurf",
+      "name": "Devin Desktop",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://windsurf.com/",
+      "license": "Proprietary",
+      "description": "Cognition's desktop IDE, formerly Windsurf: parallel agent sessions in separate git worktrees, with Devin Local as the successor to Cascade.",
+      "features": [
+        "Git worktrees",
+        "Desktop app",
+        "MCP"
+      ]
+    },
+    {
+      "id": "kiro",
+      "name": "Kiro",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://kiro.dev/",
+      "license": "Proprietary",
+      "description": "AWS's agentic IDE: parallel independent sessions across workspaces, with spec-driven workflows and parallel agent steps.",
+      "features": [
+        "Desktop app",
+        "Web UI",
+        "Mobile",
+        "MCP"
+      ]
+    },
+    {
+      "id": "mistral-vibe",
+      "name": "Mistral Vibe Desktop",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://mistral.ai/products/vibe",
+      "license": "Proprietary",
+      "description": "Mistral's desktop app for handing its Vibe agent several tasks at once, reviewing diffs side by side, with local and cloud sandbox sessions.",
+      "features": [
+        "Git worktrees",
+        "Sandbox / VM",
+        "Desktop app",
+        "Web UI",
+        "Mobile"
+      ]
+    },
+    {
+      "id": "delta",
+      "name": "Delta",
+      "category": "desktop",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://delta.dev/",
+      "license": "Proprietary",
+      "description": "Zed Industries' closed agent app: parallel agents in isolated checkouts with a coordinator agent, shared team threads, and personal or cloud runners.",
+      "features": [
+        "Claude Code",
+        "Desktop app",
+        "Web UI"
+      ]
+    },
+    {
+      "id": "ellipsis",
+      "name": "Ellipsis",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://ellipsis.dev/",
+      "license": "Proprietary",
+      "description": "Managed cloud agents platform: define agents as code and spawn Claude Code, Codex, or Gemini sessions via API, cron, or integration events.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "Containers",
+        "Sandbox / VM",
+        "Web UI",
+        "MCP",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "niteshift",
+      "name": "Niteshift",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://niteshift.dev/",
+      "license": "Proprietary",
+      "description": "Cloud coding agents in per-task environments: intake from Slack, Linear, GitHub, or web, cron automations, and agents that spawn sub-sandboxes.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode",
+        "Sandbox / VM",
+        "Web UI",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "cord",
+      "name": "Cord",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.runcord.com/",
+      "license": "Proprietary",
+      "description": "Cloud sandboxes for coding agents triggered from Slack, Linear, GitHub, CLI, or phone, with preview URLs, browser verification, and suspend/resume.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Sandbox / VM",
+        "Web UI",
+        "Mobile",
+        "MCP"
+      ]
+    },
+    {
+      "id": "superconductor",
+      "name": "Superconductor",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.superconductor.com/",
+      "license": "Proprietary",
+      "description": "Multiplayer workspace running many coding agents in parallel cloud sandboxes, with fast snapshots, egress sandboxing, and per-ticket parallel implementations.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode",
+        "Amp",
+        "Sandbox / VM",
+        "Web UI"
+      ]
+    },
+    {
+      "id": "clickup-cloud-agents",
+      "name": "ClickUp Cloud Agents",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://clickup.com/brain/cloud-agents",
+      "license": "Proprietary",
+      "description": "Assigned tasks run in the cloud against GitHub and return pull requests in-thread, with live plans, durable transcripts, and human merge approval.",
+      "features": [
+        "Sandbox / VM",
+        "Web UI"
+      ]
+    },
+    {
+      "id": "ona",
+      "name": "Ona",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://ona.com/",
+      "license": "Proprietary",
+      "description": "OpenAI's enterprise software factory, formerly Gitpod: background agents in isolated cloud environments, task in, pull request out, with automations and VPC deployment.",
+      "features": [
+        "Sandbox / VM",
+        "Web UI",
+        "Mobile",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "openhands-cloud",
+      "name": "OpenHands Cloud",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://app.all-hands.dev/",
+      "license": "Proprietary",
+      "description": "Hosted cloud for OpenHands: GitHub issues or Slack mentions dispatch agents into hosted sandboxes that open pull requests, with parallel agents; proprietary service over the MIT core.",
+      "features": [
+        "Sandbox / VM",
+        "Web UI"
+      ]
+    },
+    {
+      "id": "augment-cloud-agents",
+      "name": "Augment Cloud Agents",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.augmentcode.com/product/cloud-agents",
+      "license": "Proprietary",
+      "description": "Tickets, alerts, reviews, and fixes run in sandboxed cloud VMs and return pull requests, with parallel agents across repositories and Slack, Linear, or GitHub triggers.",
+      "features": [
+        "Sandbox / VM",
+        "Web UI"
+      ]
+    },
+    {
+      "id": "blackbox-agents",
+      "name": "Blackbox Agents",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.blackbox.ai/agents",
+      "license": "Proprietary",
+      "description": "Browser or API dispatch of coding tasks into isolated cloud sandboxes, returning branches and pull requests; parallel tasks and same-task races across harnesses.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "Sandbox / VM",
+        "Web UI",
+        "Mobile"
+      ]
+    },
+    {
+      "id": "replit-agents",
+      "name": "Replit Cloud Agents",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://replit.com/",
+      "license": "Proprietary",
+      "description": "Replit's cloud agents modify GitHub or GitLab repositories in isolated microVMs, browser-test changes, and open pull requests with screenshots; parallel workers from web, mobile, or Slack.",
+      "features": [
+        "Sandbox / VM",
+        "Web UI",
+        "Mobile"
+      ]
+    },
+    {
+      "id": "warp-oz",
+      "name": "Warp Oz",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.warp.dev/oz",
+      "license": "Proprietary",
+      "description": "Proprietary orchestration platform for cloud coding agents: hundreds of parallel agents in Docker sandboxes, triggered from schedules, API, CLI, Slack, Linear, issues, or CI.",
+      "features": [
+        "Sandbox / VM",
+        "Web UI",
+        "Scheduled runs",
+        "MCP"
+      ]
+    },
+    {
+      "id": "rovo-dev",
+      "name": "Atlassian Rovo Dev",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.atlassian.com/software/rovo-dev",
+      "license": "Proprietary",
+      "description": "Jira items spawn parallel cloud sandbox sessions that plan, code, test, and create merge-ready pull requests, with automation support.",
+      "features": [
+        "Sandbox / VM",
+        "Web UI",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "inspect",
+      "name": "Inspect",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://inspect.com/",
+      "license": "Proprietary",
+      "description": "Ramp's cloud coding agent: tasks from web, Slack, Linear, GitHub, email, or API run in isolated VM sandboxes with browser testing, multiplayer steering, and pull-request follow-up.",
+      "features": [
+        "Sandbox / VM",
+        "Web UI"
+      ]
+    },
+    {
+      "id": "coderabbit-agent",
+      "name": "CodeRabbit Coding Agent",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://www.coderabbit.ai/",
+      "license": "Proprietary",
+      "description": "Review findings, requests, or failing CI become durable cloud tasks in isolated sandboxes, delivered as commits or stacked pull requests.",
+      "features": [
+        "Sandbox / VM",
+        "Web UI"
+      ]
+    },
+    {
+      "id": "twill",
+      "name": "Twill",
+      "category": "tasks",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://twill.ai/",
+      "license": "Proprietary",
+      "description": "Runs Claude Code, Codex, or OpenCode in per-task isolated cloud copies and returns verified pull requests; intake from Slack, Linear, GitHub, web, CLI, or phone, with schedules.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Sandbox / VM",
+        "Web UI",
+        "Mobile",
+        "Scheduled runs"
+      ]
+    },
+    {
       "repo": "agentmessaging/protocol",
       "name": "Agent Messaging Protocol",
       "category": "infra",
@@ -5198,6 +6349,152 @@
       "source_note": null,
       "description": "Python harness for staged coding workflows with resumable sessions and tool controls.",
       "how_found": "erson/awesome-coding-agent-orchestration"
+    },
+    {
+      "id": "boxes",
+      "name": "Boxes",
+      "category": "infra",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://boxes.dev/",
+      "license": "Proprietary",
+      "description": "Cloud development environments for coding agents, with each Claude Code or Codex thread in an isolated Linux VM forked from a project devbox.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Sandbox / VM",
+        "Desktop app",
+        "Web UI",
+        "Mobile",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "repo": "reason-machines/reason-network",
+      "name": "Reason Network",
+      "category": "infra",
+      "origin": "discovered",
+      "list_description": "",
+      "source_note": null,
+      "description": "End-to-end encrypted peer-to-peer daemon that lets teammates' coding agents see and message each other.",
+      "how_found": "tier-list comparison image shared by the user"
+    },
+    {
+      "id": "cloudcli",
+      "name": "CloudCLI",
+      "category": "infra",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://cloudcli.ai/",
+      "license": "Proprietary",
+      "description": "Persistent cloud containers with Claude Code, Codex, Cursor, and OpenCode preinstalled, startable from phone, web, API, or automation webhooks.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode",
+        "Containers",
+        "Web UI",
+        "Mobile"
+      ]
+    },
+    {
+      "id": "clustercode",
+      "name": "ClusterCode",
+      "category": "infra",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://clustercode.io/",
+      "license": "Proprietary",
+      "description": "Fleet orchestration for coding agents: disposable devboxes on your own hardware or cloud workers, with multi-agent runs, schedules, and approval gates.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Copilot",
+        "Sandbox / VM",
+        "Web UI",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "aosplane",
+      "name": "AOSplane",
+      "category": "infra",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://aosplane.io/",
+      "license": "Proprietary",
+      "description": "Control plane for cloud coding agents: one sandbox per run, intake from Linear, Jira, Slack, or API, with budgets, approval gates, and audit trail.",
+      "features": [
+        "Sandbox / VM",
+        "Web UI",
+        "Mobile",
+        "Scheduled runs"
+      ]
+    },
+    {
+      "id": "compiler-box",
+      "name": "compiler.dev box",
+      "category": "infra",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://compiler.dev/box",
+      "license": "Proprietary",
+      "description": "Persistent cloud Linux box for coding agents: bring-your-own-key Claude Code or Codex, up to three parallel agents in worktrees, phone access, auto-sleep.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Git worktrees",
+        "Sandbox / VM",
+        "Web UI",
+        "Mobile"
+      ]
+    },
+    {
+      "id": "runloop",
+      "name": "Runloop",
+      "category": "infra",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://runloop.ai/",
+      "license": "Proprietary",
+      "description": "Agent-compute infrastructure: devboxes, snapshots, and an MCP hub for running coding agents at scale.",
+      "features": [
+        "Sandbox / VM",
+        "MCP"
+      ]
+    },
+    {
+      "id": "northflank-agents",
+      "name": "Northflank Cloud Agents",
+      "category": "infra",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://northflank.com/product/cloud-agents",
+      "license": "Proprietary",
+      "description": "Cloud platform running Claude Code, Codex, or Cursor per microVM with persistent workspaces, reachable from any device.",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Sandbox / VM",
+        "Web UI"
+      ]
+    },
+    {
+      "id": "sprites",
+      "name": "Sprites",
+      "category": "infra",
+      "origin": "manual",
+      "source_type": "closed",
+      "url": "https://fly.io/sprites",
+      "license": "Proprietary",
+      "description": "Fly.io's persistent hardware-isolated Linux computers for agents, with checkpoints, MCP, and Claude preinstalled.",
+      "features": [
+        "Claude Code",
+        "Sandbox / VM",
+        "MCP"
+      ]
     },
     {
       "repo": "kcosr/assistant",

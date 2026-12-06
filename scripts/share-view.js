@@ -1,4 +1,4 @@
-// Shared views reference repository names so links survive changes to the catalog order.
+// Shared views reference repository names or manual ids so links survive changes to the catalog order.
 const shareControls = ['search', 'category', 'status', 'feature', 'language', 'sort', 'dimension'];
 function viewParameters() {
     const params = new URLSearchParams();
@@ -10,7 +10,7 @@ function viewParameters() {
     }
     if (volume) params.set('volume', volume);
     if (page) params.set('page', String(page + 1));
-    for (const repo of selected) params.append('compare', repo);
+    for (const key of selected) params.append('compare', key);
     const mapState = projectMap.exportState();
     if (mapState) params.set('map', mapState);
     return params;
@@ -26,9 +26,9 @@ function restoreView() {
             control.value = value;
         }
     }
-    const names = new Set(projects.map(p => p.repo));
-    for (const repo of params.getAll('compare')) {
-        if (names.has(repo) && selected.size < 4) selected.add(repo);
+    const names = new Set(projects.map(p => p.key));
+    for (const key of params.getAll('compare')) {
+        if (names.has(key) && selected.size < 4) selected.add(key);
     }
     volume = ranges.includes(params.get('volume')) ? params.get('volume') : '';
     const requestedPage = Number(params.get('page'));

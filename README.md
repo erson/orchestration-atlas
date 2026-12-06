@@ -7,16 +7,16 @@ Find tools for running, coordinating, and supervising AI agents. Start with the 
 Filter by task, feature, language, or activity and compare up to four projects side by side. Inspect a project against category peers, select a region of the project map, or copy a link to your comparison. The downloadable edition also works offline.
 
 ```text
-+----- [ INDEX SNAPSHOT ] ----+
-|                             |
-|  Available projects   639   |
-|  Active in 30 days    452   |
-|  Combined stars       3.8M  |
-|                             |
-+-----------------------------+
++---- [ INDEX SNAPSHOT ] ----+
+|                            |
+|  Indexed projects    722   |
+|  Active in 30 days   459   |
+|  Combined stars      3.8M  |
+|                            |
++----------------------------+
 ```
 
-*Metrics collected 2026-11-22 to 2026-11-28 (UTC). The index tracks 645 projects across 9 categories.*
+*Repository metrics collected 2026-11-22 to 2026-11-29 (UTC). The index tracks 722 projects across 9 categories, including 69 manually curated closed-source products.*
 
 ## Choose a task
 
@@ -26,12 +26,12 @@ Filter by task, feature, language, or activity and compare up to four projects s
 
 | I want to… | Indexed | Commit within 90 days |
 |---|---:|---:|
-| [Run parallel coding sessions in a terminal](#parallel-coding-agents--terminal-tuicli) | 61 | 52 |
-| [Manage coding agents in a desktop or web UI](#parallel-coding-agents--desktop--web) | 192 | 169 |
-| [Coordinate a team of agents](#multi-agent-swarms) | 116 | 88 |
+| [Run parallel coding sessions in a terminal](#parallel-coding-agents--terminal-tuicli) | 67 | 55 |
+| [Manage coding agents in a desktop or web UI](#parallel-coding-agents--desktop--web) | 227 | 172 |
+| [Coordinate a team of agents](#multi-agent-swarms) | 120 | 89 |
 | [Repeat an agent loop until a condition is met](#autonomous-loop-runners) | 31 | 22 |
-| [Delegate a task to an autonomous runner](#autonomous-task-runners) | 58 | 46 |
-| [Build on orchestration infrastructure](#agent-infrastructure--primitives) | 84 | 72 |
+| [Delegate a task to an autonomous runner](#autonomous-task-runners) | 81 | 46 |
+| [Build on orchestration infrastructure](#agent-infrastructure--primitives) | 93 | 73 |
 | [Set up a personal assistant](#personal-assistants) | 58 | 49 |
 | [Explore the resting collection](#resting) | 17 | 1 |
 | [Build with a general-purpose agent SDK](#adjacent-frameworks-general-purpose-agent-sdks) | 28 | 22 |
@@ -44,27 +44,27 @@ Use **last commit** for recency, **latest release** for shipping cadence, and **
 
 | Projects tracked | Total stars | Median contributors | Median days since last commit |
 |:-:|:-:|:-:|:-:|
-| **645** | **3,760,257** | **7** | **3** |
+| **722** | **3,828,723** | **7** | **3** |
 
-| 🟢 Active | 🟡 Recent | 🟠 Slow | 🔴 Stale | 📦 Archived | ⚫ Unavailable |
-|:-:|:-:|:-:|:-:|:-:|:-:|
-| **452** | **69** | **110** | **2** | **6** | **6** |
+| 🟢 Active | 🟡 Recent | 🟠 Slow | 🔴 Stale | 📦 Archived | ⚫ Unavailable | 🔒 Closed source |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| **459** | **70** | **110** | **2** | **6** | **6** | **69** |
 
-Status is the age of the last commit on the default branch: Active up to 30 days, Recent up to 90, Slow up to a year, Stale beyond that. See [Methodology](#methodology).
+Status is the age of the last commit on the default branch: Active up to 30 days, Recent up to 90, Slow up to a year, Stale beyond that. 🔒 Closed-source entries are manually curated and are not part of the GitHub measurements. See [Methodology](#methodology).
 
 </details>
 
 <details><summary>Features</summary>
 
-Share of the 639 projects whose README, description, or topics mention each feature. Keyword matching, so treat it as a rough guide; see [Methodology](#methodology). Per-project features are in the interactive explorer and in `data/projects.csv`.
+Share of the 716 projects whose README, description, topics, or curated entry mention each feature. Keyword matching for repository-backed projects, so treat it as a rough guide; see [Methodology](#methodology). Per-project features are in the interactive explorer and in `data/projects.csv`.
 
 | Group | Mentioned by |
 |---|---|
-| **Agents** | Claude Code **78%** · Codex **74%** · OpenCode **49%** · Cursor **39%** · Copilot **26%** · Gemini CLI **23%** · Qwen Code **8%** · Kiro **8%** · Aider **7%** · Cline **7%** · Goose **5%** · Amp **3%** |
-| **Isolation** | Git worktrees **45%** · Containers **42%** · Sandbox / VM **38%** · tmux **22%** |
-| **Interface** | Desktop app **34%** · Web UI **30%** · TUI **25%** · Mobile **15%** · IDE extension **2%** |
-| **Protocols** | MCP **56%** · ACP **15%** · A2A **5%** |
-| **Workflow** | Scheduled runs **21%** · Kanban / task board **17%** |
+| **Agents** | Claude Code **77%** · Codex **73%** · OpenCode **48%** · Cursor **38%** · Copilot **24%** · Gemini CLI **23%** · Qwen Code **7%** · Kiro **7%** · Aider **7%** · Cline **6%** · Goose **5%** · Amp **3%** |
+| **Isolation** | Git worktrees **43%** · Sandbox / VM **40%** · Containers **39%** · tmux **19%** |
+| **Interface** | Desktop app **37%** · Web UI **33%** · TUI **23%** · Mobile **18%** · IDE extension **2%** |
+| **Protocols** | MCP **53%** · ACP **14%** · A2A **4%** |
+| **Workflow** | Scheduled runs **22%** · Kanban / task board **17%** |
 
 </details>
 
@@ -72,10 +72,10 @@ Share of the 639 projects whose README, description, or topics mention each feat
 
 | Main language | Projects | Share | |
 |---|--:|--:|---|
-| TypeScript | 296 | 47% | `████████████████████` |
-| Python | 110 | 17% | `███████░░░░░░░░░░░░░` |
-| Rust | 75 | 12% | `█████░░░░░░░░░░░░░░░` |
-| Go | 60 | 9% | `████░░░░░░░░░░░░░░░░` |
+| TypeScript | 297 | 46% | `████████████████████` |
+| Python | 111 | 17% | `███████░░░░░░░░░░░░░` |
+| Rust | 80 | 12% | `█████░░░░░░░░░░░░░░░` |
+| Go | 61 | 9% | `████░░░░░░░░░░░░░░░░` |
 | JavaScript | 34 | 5% | `██░░░░░░░░░░░░░░░░░░` |
 | Shell | 22 | 3% | `█░░░░░░░░░░░░░░░░░░░` |
 | Swift | 15 | 2% | `█░░░░░░░░░░░░░░░░░░░` |
@@ -99,11 +99,11 @@ Share of the 639 projects whose README, description, or topics mention each feat
 | 8 | [ruflo](https://github.com/ruvnet/ruflo) | Swarms | 82,577 | 87 | 🟢 Active |
 | 9 | [MetaGPT](https://github.com/FoundationAgents/MetaGPT) | Adjacent frameworks | 71,431 | 116 | 🟠 Slow |
 | 10 | [OmO](https://github.com/code-yeongyu/oh-my-openagent) _(new)_ | Swarms | 71,107 | 333 | 🟢 Active |
-| 11 | [AutoGen](https://github.com/microsoft/autogen) | Adjacent frameworks | 61,973 | 440 | 📦 Archived |
-| 12 | [crewAI](https://github.com/crewAIInc/crewAI) | Swarms | 61,254 | 367 | 🟢 Active |
-| 13 | [multica](https://github.com/multica-ai/multica) | Task runners | 58,183 | 406 | 🟢 Active |
-| 14 | [herdr](https://github.com/herdrdev/herdr) | Terminal | 52,999 | 87 | 🟢 Active |
-| 15 | [nanobot](https://github.com/HKUDS/nanobot) | Assistants | 50,287 | 394 | 🟢 Active |
+| 11 | [Warp](https://github.com/warpdotdev/warp) _(new)_ | Terminal | 66,170 | 166 | 🟢 Active |
+| 12 | [AutoGen](https://github.com/microsoft/autogen) | Adjacent frameworks | 61,973 | 440 | 📦 Archived |
+| 13 | [crewAI](https://github.com/crewAIInc/crewAI) | Swarms | 61,254 | 367 | 🟢 Active |
+| 14 | [multica](https://github.com/multica-ai/multica) | Task runners | 58,183 | 406 | 🟢 Active |
+| 15 | [herdr](https://github.com/herdrdev/herdr) | Terminal | 52,999 | 87 | 🟢 Active |
 
 </details>
 
@@ -111,21 +111,21 @@ Share of the 639 projects whose README, description, or topics mention each feat
 
 | # | Project | Category | Last commit | Commits (90d) | Status |
 |--:|---|---|---|--:|---|
-| 1 | [t3code](https://github.com/pingdotgg/t3code) | Desktop & web | 2026-11-28 | 11,903 | 🟢 Active |
-| 2 | [row-bot](https://github.com/siddsachar/row-bot) | Assistants | 2026-11-28 | 4,020 | 🟢 Active |
-| 3 | [Speakeasy control plane](https://github.com/speakeasy-api/gram) | Infrastructure | 2026-11-28 | 2,796 | 🟢 Active |
-| 4 | [Superagent](https://github.com/pungme/superagent-desktop) | Desktop & web | 2026-11-28 | 949 | 🟢 Active |
-| 5 | [bernstein](https://github.com/sipyourdrink-ltd/bernstein) | Loop runners | 2026-11-28 | 1,859 | 🟢 Active |
-| 6 | [paperclip](https://github.com/paperclipai/paperclip) | Swarms | 2026-11-28 | 4,696 | 🟢 Active |
-| 7 | [Termic](https://github.com/simion/termic) _(new)_ | Desktop & web | 2026-11-28 | 978 | 🟢 Active |
-| 8 | [Claudexor](https://github.com/razzant/claudexor) | Infrastructure | 2026-11-28 | 1,909 | 🟢 Active |
-| 9 | [switch](https://github.com/sandbox-quantum/switch) _(new)_ | Assistants | 2026-11-28 | 2,601 | 🟢 Active |
-| 10 | [MulmoTerminal](https://github.com/receptron/mulmoterminal) | Desktop & web | 2026-11-28 | 4,134 | 🟢 Active |
-| 11 | [Codeg](https://github.com/spacering-net/codeg) _(new)_ | Desktop & web | 2026-11-28 | 2,136 | 🟢 Active |
-| 12 | [Althar](https://github.com/AltharIDE/althar) _(new)_ | Desktop & web | 2026-11-28 | 952 | 🟢 Active |
-| 13 | [Happy](https://github.com/slopus/happy) | Desktop & web | 2026-11-28 | 2,778 | 🟢 Active |
-| 14 | [Sesori](https://github.com/sesori-ai/sesori_apps_monorepo) | Desktop & web | 2026-11-28 | 1,698 | 🟢 Active |
-| 15 | [AI4Kanban](https://github.com/wildcrane-ai/wildcrane) | Desktop & web | 2026-11-28 | 108 | 🟢 Active |
+| 1 | [Vespin](https://github.com/ReviewStage/vespin) _(new)_ | Desktop & web | 2026-11-29 | 10,093 | 🟢 Active |
+| 2 | [Warp](https://github.com/warpdotdev/warp) _(new)_ | Terminal | 2026-11-28 | 475 | 🟢 Active |
+| 3 | [t3code](https://github.com/pingdotgg/t3code) | Desktop & web | 2026-11-28 | 11,903 | 🟢 Active |
+| 4 | [row-bot](https://github.com/siddsachar/row-bot) | Assistants | 2026-11-28 | 4,020 | 🟢 Active |
+| 5 | [Speakeasy control plane](https://github.com/speakeasy-api/gram) | Infrastructure | 2026-11-28 | 2,796 | 🟢 Active |
+| 6 | [Superagent](https://github.com/pungme/superagent-desktop) | Desktop & web | 2026-11-28 | 949 | 🟢 Active |
+| 7 | [bernstein](https://github.com/sipyourdrink-ltd/bernstein) | Loop runners | 2026-11-28 | 1,859 | 🟢 Active |
+| 8 | [paperclip](https://github.com/paperclipai/paperclip) | Swarms | 2026-11-28 | 4,696 | 🟢 Active |
+| 9 | [Termic](https://github.com/simion/termic) _(new)_ | Desktop & web | 2026-11-28 | 978 | 🟢 Active |
+| 10 | [Claudexor](https://github.com/razzant/claudexor) | Infrastructure | 2026-11-28 | 1,909 | 🟢 Active |
+| 11 | [switch](https://github.com/sandbox-quantum/switch) _(new)_ | Assistants | 2026-11-28 | 2,601 | 🟢 Active |
+| 12 | [MulmoTerminal](https://github.com/receptron/mulmoterminal) | Desktop & web | 2026-11-28 | 4,134 | 🟢 Active |
+| 13 | [Codeg](https://github.com/spacering-net/codeg) _(new)_ | Desktop & web | 2026-11-28 | 2,136 | 🟢 Active |
+| 14 | [Althar](https://github.com/AltharIDE/althar) _(new)_ | Desktop & web | 2026-11-28 | 952 | 🟢 Active |
+| 15 | [Happy](https://github.com/slopus/happy) | Desktop & web | 2026-11-28 | 2,778 | 🟢 Active |
 
 </details>
 
@@ -150,7 +150,7 @@ Share of the 639 projects whose README, description, or topics mention each feat
 
 Run and supervise several agent sessions side by side from a terminal — tmux panes, git worktrees, and TUI dashboards.
 
-<details><summary>Browse 61 projects by name</summary>
+<details><summary>Browse 67 projects by name</summary>
 
 | Project | Activity | Main language |
 |---|---|---|
@@ -170,6 +170,7 @@ Run and supervise several agent sessions side by side from a terminal — tmux p
 | [ai-devkit](https://github.com/codeaholicguy/ai-devkit) | 🟢 Active | TypeScript |
 | [amux](https://github.com/andyrewlee/amux) | 🟢 Active | Go |
 | [amux (mixpeek)](https://github.com/mixpeek/amux) | 🟢 Active | Rust |
+| [Axel](https://github.com/lgalabru/axel) _(new)_ | 🟢 Active | Rust |
 | [Calyx](https://github.com/yuuichieguchi/Calyx) | 🟢 Active | Swift |
 | [Claude Code tmux Orchestration](https://github.com/primeline-ai/claude-tmux-orchestration) _(new)_ | 🟠 Slow | Shell |
 | [claude-squad](https://github.com/smtg-ai/claude-squad) | 🟢 Active | Go |
@@ -201,10 +202,13 @@ Run and supervise several agent sessions side by side from a terminal — tmux p
 | [Prowl](https://github.com/onevcat/Prowl) | 🟢 Active | Swift |
 | [ReevesAgents](https://github.com/mertkayacs/reevesagents) | 🟢 Active | TypeScript |
 | [repomon](https://github.com/AliHamzaAzam/repomon) | 🟡 Recent | Rust |
+| [Rex](https://www.superlogical.com/rex/) | 🔒 Closed source | — |
 | [Rove](https://github.com/Sma1lboy/rove) | 🟢 Active | TypeScript |
 | [Rune](https://github.com/unstablebuild/rune) _(new)_ | 🟢 Active | Go |
+| [Superterm](https://superterm.dev/) | 🔒 Closed source | — |
 | [taskpods](https://github.com/yanairon/taskpods) | 🟡 Recent | Python |
 | [termany](https://github.com/thinkany-ai/termany) | 🟢 Active | TypeScript |
+| [Termary](https://www.termary.com/) | 🔒 Closed source | — |
 | [Termio](https://github.com/termio-sh/termio) | 🟢 Active | Swift |
 | [thurbox](https://github.com/Thurbeen/thurbox) | 🟢 Active | Rust |
 | [tmux-agent-sidebar](https://github.com/hiroppy/tmux-agent-sidebar) _(new)_ | 🟢 Active | Rust |
@@ -214,6 +218,8 @@ Run and supervise several agent sessions side by side from a terminal — tmux p
 | [Toad](https://github.com/batrachianai/toad) _(new)_ | 🟠 Slow | Python |
 | [tuios](https://github.com/Gaurav-Gosain/tuios) _(new)_ | 🟢 Active | Go |
 | [Vigil](https://github.com/butterlatte-zhang/vigil) | 🟢 Active | Swift |
+| [Warp](https://github.com/warpdotdev/warp) _(new)_ | 🟢 Active | Rust |
+| [Workrex](https://github.com/kong109/workrex) _(new)_ | 🟢 Active | Rust |
 | [YYLO](https://github.com/yylo-dev/yylo) | 🟡 Recent | Python |
 
 </details>
@@ -224,7 +230,7 @@ Run and supervise several agent sessions side by side from a terminal — tmux p
 
 The same parallel-sessions workflow as a desktop app or browser/mobile dashboard, with diff review and merge.
 
-<details><summary>Browse 192 projects by name</summary>
+<details><summary>Browse 227 projects by name</summary>
 
 | Project | Activity | Main language |
 |---|---|---|
@@ -234,11 +240,13 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [Agent Flow](https://github.com/patoles/agent-flow) _(new)_ | 🟢 Active | TypeScript |
 | [agent-session-manager-desktop](https://github.com/izll/agent-session-manager-desktop) | 🟢 Active | Go |
 | [agent-squid](https://github.com/agent-squid/squid) | 🟢 Active | Python |
+| [Agentastic](https://www.agentastic.dev/) | 🔒 Closed source | — |
 | [Agentbox](https://github.com/savannahfeder/agentbox) | 🟢 Active | TypeScript |
 | [agentglass](https://github.com/SirAllap/agentglass) | 🟢 Active | TypeScript |
 | [AgentHub](https://github.com/jamesrochabrun/AgentHub) _(new)_ | 🟠 Slow | Swift |
 | [AgentOS](https://github.com/SapienXai/AgentOS) _(new)_ | 🟢 Active | TypeScript |
 | [Agentrove](https://github.com/Mng-dev-ai/agentrove) _(new)_ | 🟢 Active | TypeScript |
+| [Agents Keeper](https://agentskeeper.com/) | 🔒 Closed source | — |
 | [AgentWire](https://github.com/dotdevdotdev/agentwire-dev) _(new)_ | 🟢 Active | Python |
 | [Agetor](https://github.com/alamops/agetor) | 🟢 Active | TypeScript |
 | [AGNT](https://github.com/agnt-gg/agnt) _(new)_ | 🟢 Active | JavaScript |
@@ -246,26 +254,33 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [AGX](https://github.com/ramarlina/agx) | 🟠 Slow | TypeScript |
 | [ai-maestro](https://github.com/23blocks-OS/ai-maestro) | 🟢 Active | TypeScript |
 | [AI4Kanban](https://github.com/wildcrane-ai/wildcrane) | 🟢 Active | TypeScript |
+| [AIDEN](https://aidenapp.org/) | 🔒 Closed source | — |
 | [AionUi](https://github.com/iOfficeAI/AionUi) _(new)_ | 🟢 Active | TypeScript |
 | [aizen](https://github.com/vivy-company/aizen) | 🟠 Slow | Swift |
 | [alas](https://github.com/mrmans0n/alas) | 🟢 Active | Swift |
 | [Alchemist Coder](https://github.com/Alekla0126/alchemist-coder) | 🟢 Active | TypeScript |
 | [Alethe](https://github.com/Kc1t/alethe-agents) | 🟢 Active | TypeScript |
 | [Althar](https://github.com/AltharIDE/althar) _(new)_ | 🟢 Active | TypeScript |
+| [Amp](https://ampcode.com/) | 🔒 Closed source | — |
+| [Antigravity](https://antigravity.google/) | 🔒 Closed source | — |
 | [Antumi](https://github.com/flyhero/antumi) | 🟢 Active | TypeScript |
 | [Aperant](https://github.com/AndyMik90/Aperant) | 🟠 Slow | TypeScript |
 | [Arbor](https://github.com/penso/arbor) _(new)_ | 🟡 Recent | Rust |
 | [Async Code Agent](https://github.com/ObservedObserver/async-code) _(new)_ | 🔴 Stale | TypeScript |
 | [ateam](https://github.com/clawnify/ateam) | 🟢 Active | TypeScript |
 | [Atlas](https://github.com/tryatlas/atlas) _(new)_ | 🟢 Active | TypeScript |
+| [atrium](https://getatrium.dev/) | 🔒 Closed source | — |
 | [automaker](https://github.com/AutoMaker-Org/automaker) | 🟠 Slow | TypeScript |
 | [bb](https://github.com/get-bb/bb) | 🟢 Active | TypeScript |
 | [Berd](https://github.com/block/berd) | 🟢 Active | TypeScript |
+| [BridgeMind](https://bridgemind.ai/) | 🔒 Closed source | — |
 | [Caprock](https://github.com/dspv/caprock) | 🟢 Active | TypeScript |
 | [Cate](https://github.com/0-AI-UG/cate) _(new)_ | 🟢 Active | TypeScript |
 | [cc-haha](https://github.com/NanmiCoder/cc-haha) _(new)_ | 🟢 Active | TypeScript |
 | [Cezar](https://github.com/open-mercato/cezar) _(new)_ | 🟢 Active | TypeScript |
 | [ChatML](https://github.com/chatml/chatml) _(new)_ | 🟠 Slow | TypeScript |
+| [Clairvoyance](https://clairvoyanceai.com/) | 🔒 Closed source | — |
+| [Claude Code desktop](https://claude.com/download) | 🔒 Closed source | — |
 | [Claude Command Center (CCC)](https://github.com/amirfish1/claude-command-center) | 🟢 Active | Python |
 | [Claude Control](https://github.com/sverrirsig/claude-control) _(new)_ | 🟡 Recent | TypeScript |
 | [Claudette](https://github.com/utensils/claudette) | 🟢 Active | TypeScript |
@@ -274,21 +289,33 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [ClawSuite](https://github.com/outsourc-e/clawsuite) _(new)_ | 🟠 Slow | TypeScript |
 | [ClawX](https://github.com/ValueCell-ai/ClawX) _(new)_ | 🟢 Active | TypeScript |
 | [clideck](https://github.com/rustykuntz/clideck) | 🟢 Active | JavaScript |
+| [Clor](https://clor.com/) | 🔒 Closed source | — |
 | [Cloudroom](https://github.com/davidondrej/cloudroom) | 🟢 Active | TypeScript |
+| [CodeAgentSwarm](https://codeagentswarm.com/) | 🔒 Closed source | — |
 | [Codeg](https://github.com/spacering-net/codeg) _(new)_ | 🟢 Active | Rust |
 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) | 🟢 Active | TypeScript |
+| [Codex app](https://openai.com/codex/) | 🔒 Closed source | — |
 | [collaborator](https://github.com/collabs-inc/collab-public) | 🟠 Slow | TypeScript |
 | [Collie](https://github.com/AltanS/collie) _(new)_ | 🟢 Active | TypeScript |
+| [Conductor](https://conductor.build/) | 🔒 Closed source | — |
 | [constellagent](https://github.com/owengretzinger/constellagent) | 🟠 Slow | TypeScript |
+| [Continuum](https://continuumcode.ai/) | 🔒 Closed source | — |
+| [Cosine](https://cosine.sh/) | 🔒 Closed source | — |
 | [Crystal](https://github.com/stravu/crystal) _(new)_ | 🟠 Slow | TypeScript |
+| [Cursor](https://cursor.com/) | 🔒 Closed source | — |
+| [defract](https://defract.dev/) | 🔒 Closed source | — |
 | [Delegatus](https://github.com/Latand/delegatus) | 🟢 Active | TypeScript |
+| [Delta](https://delta.dev/) | 🔒 Closed source | — |
 | [dev-3.0](https://github.com/h0x91b/dev-3.0) | 🟢 Active | TypeScript |
+| [Devin Desktop](https://windsurf.com/) | 🔒 Closed source | — |
 | [diri](https://github.com/cristicretu/diri) | 🟢 Active | Rust |
 | [DockTerm](https://github.com/munvard/dockterm) | 🟡 Recent | TypeScript |
 | [dorothy](https://github.com/Charlie85270/Dorothy) | 🟡 Recent | TypeScript |
 | [Dray](https://github.com/monorepo-labs/dray) | 🟢 Active | Rust |
 | [Ekko Studio](https://github.com/EKKOLearnAI/ekko-studio) _(new)_ | 🟢 Active | TypeScript |
 | [Emdash](https://github.com/generalaction/emdash) | 🟢 Active | TypeScript |
+| [Enjoy](https://enjoy.dev/) | 🔒 Closed source | — |
+| [enowX](https://github.com/enowdev/enowx) _(new)_ | 🟢 Active | Go |
 | [EvoFlux](https://github.com/evoelsewhere/evo-harness) | 🟢 Active | Rust |
 | [FleetCode](https://github.com/built-by-as/FleetCode) _(new)_ | 🟠 Slow | TypeScript |
 | [Fletch](https://github.com/fwdai/fletch) | 🟢 Active | Rust |
@@ -297,9 +324,11 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [Garcon](https://github.com/cfal/garcon) | 🟢 Active | TypeScript |
 | [Gas Town GUI](https://github.com/web3dev1337/gastown-gui) _(new)_ | 🟡 Recent | JavaScript |
 | [Ghostex](https://github.com/maddada/Ghostex) | 🟢 Active | Rust |
+| [GitKraken Kepler](https://www.gitkraken.com/kepler) | 🔒 Closed source | — |
 | [Gold Band](https://github.com/diodeme/Gold-Band) _(new)_ | 🟢 Active | Rust |
 | [GraphCode](https://github.com/scgopi/GraphCode) | 🟢 Active | Swift |
 | [Grasp](https://github.com/cocofhu/grasp) _(new)_ | 🟢 Active | TypeScript |
+| [HangarAI](https://hangarai.dev/) | 🔒 Closed source | — |
 | [Happier](https://github.com/happier-dev/happier) | 🟢 Active | TypeScript |
 | [Happy](https://github.com/slopus/happy) | 🟢 Active | Swift |
 | [Harness by Autonomous](https://github.com/autonomous-ai/openharness) | 🟢 Active | TypeScript |
@@ -318,6 +347,7 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [iPolloWork](https://github.com/Devin-AXIS/iPolloWork) _(new)_ | 🟢 Active | TypeScript |
 | [ivy-tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) | 🟢 Active | C# |
 | [jean](https://github.com/coollabsio/jean) | 🟢 Active | TypeScript |
+| [JetBrains Air](https://www.jetbrains.com/air/) | 🔒 Closed source | — |
 | [JockeyUI](https://github.com/recailai/jockey) _(new)_ | 🟡 Recent | Rust |
 | [Kanban](https://github.com/cline/kanban) _(new)_ | 🟢 Active | TypeScript |
 | [Kander](https://github.com/dualface/kander) | 🟢 Active | Go |
@@ -325,15 +355,20 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [Kangentic](https://github.com/Kangentic/kangentic) | 🟢 Active | TypeScript |
 | [KanVibe](https://github.com/rookedsysc/kanvibe) _(new)_ | 🟢 Active | TypeScript |
 | [Kimaki](https://github.com/remorses/kimaki) _(new)_ | 🟢 Active | TypeScript |
+| [Kiro](https://kiro.dev/) | 🔒 Closed source | — |
+| [Lanes](https://lanes.sh/) | 🔒 Closed source | — |
 | [Ling Stack](https://github.com/ling-stack-org/ling-stack) _(new)_ | 🟢 Active | TypeScript |
 | [Lookout for VS Code](https://github.com/nimrod-teich/lookout) | 🟢 Active | TypeScript |
 | [Luvus](https://github.com/RizRiyz/luvus) _(new)_ | 🟢 Active | Rust |
 | [Maestro](https://github.com/RunMaestro/Maestro) _(new)_ | 🟢 Active | TypeScript |
 | [Meldwork](https://github.com/Ryder-Sun/Meldwork) _(new)_ | 🟢 Active | JavaScript |
 | [Mexus](https://github.com/yofine/Mexus) _(new)_ | 🟠 Slow | TypeScript |
+| [microManager](https://micromanager.win/) | 🔒 Closed source | — |
+| [Mistral Vibe Desktop](https://mistral.ai/products/vibe) | 🔒 Closed source | — |
 | [Monet](https://github.com/zenolab124/monet) _(new)_ | 🟢 Active | Rust |
 | [MonoCode](https://github.com/hardbeat920/monocode) | 🟢 Active | Rust |
 | [Moonfold](https://github.com/Mr-Dark-debug/Moonfold) | 🟢 Active | TypeScript |
+| [Morphy](https://appmorphy.com/) | 🔒 Closed source | — |
 | [MulmoTerminal](https://github.com/receptron/mulmoterminal) | 🟢 Active | TypeScript |
 | [MultiCC](https://github.com/lsjwzh/MultiCC) | 🟢 Active | JavaScript |
 | [muxel](https://github.com/ProjectHax/muxel) | 🟢 Active | Rust |
@@ -361,6 +396,7 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [Orchestrator.inc](https://github.com/OrchestratorInc/agent-orchestrator) | 🟢 Active | TypeScript |
 | [Ouijit](https://github.com/ouijit/ouijit) | 🟢 Active | TypeScript |
 | [PandaCode](https://github.com/aicodeking/pandacode) | 🟢 Active | TypeScript |
+| [PapAgent](https://papagent.com/) | 🔒 Closed source | — |
 | [Paradev](https://github.com/ParadevAI/Paradev) | 🟢 Active | TypeScript |
 | [parallel-code](https://github.com/johannesjo/parallel-code) | 🟢 Active | TypeScript |
 | [Paseo](https://github.com/getpaseo/paseo) | 🟢 Active | TypeScript |
@@ -371,6 +407,7 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [Podium ADE](https://github.com/madeinorbit/podium) | 🟢 Active | TypeScript |
 | [Polpo](https://github.com/pugliatechs/polpo) _(new)_ | 🟢 Active | JavaScript |
 | [Poracode](https://github.com/Porabuild/Poracode) | 🟢 Active | TypeScript |
+| [PortBay](https://github.com/portbay-app/portbay) _(new)_ | 🟡 Recent | Rust |
 | [Pragma](https://github.com/pragma-sh/pragma) | 🟢 Active | TypeScript |
 | [Proliferate](https://github.com/proliferate-ai/proliferate) | ⚫ Unavailable | — |
 | [Prometeu](https://github.com/prometeucorp/prometeu) | 🟢 Active | Rust |
@@ -387,6 +424,7 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [SpaceApp](https://github.com/oll4com/spaceapp) | 🟢 Active | TypeScript |
 | [stagewise](https://github.com/stagewise-io/stagewise) _(new)_ | 🟢 Active | TypeScript |
 | [supacode](https://github.com/supabitapp/supacode) | 🟢 Active | Swift |
+| [super.engineering](https://super.engineering/) | 🔒 Closed source | — |
 | [Superagent](https://github.com/pungme/superagent-desktop) | 🟢 Active | TypeScript |
 | [synara](https://github.com/Emanuele-web04/synara) | 🟢 Active | TypeScript |
 | [t3code](https://github.com/pingdotgg/t3code) | 🟢 Active | TypeScript |
@@ -403,8 +441,10 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [TUICommander](https://github.com/sstraus/tuicommander) _(new)_ | 🟢 Active | Rust |
 | [UpComputer](https://github.com/krl-gr/upcomputer) | 🟢 Active | TypeScript |
 | [Verde](https://github.com/JonathanRiche/verde) | 🟢 Active | Zig |
+| [Vespin](https://github.com/ReviewStage/vespin) _(new)_ | 🟢 Active | TypeScript |
 | [vibe-tree](https://github.com/sahithvibudhi/vibe-tree) | 🟠 Slow | TypeScript |
 | [vibecraft](https://github.com/rayzhudev/vibecraft) | 🟢 Active | TypeScript |
+| [VibeiDE](https://vibeide.dev/) | 🔒 Closed source | — |
 | [vibepanel](https://github.com/jiangmuran/vibepanel) _(new)_ | 🟢 Active | Go |
 | [Vibex](https://github.com/vibex-ai/vibex) _(new)_ | 🟢 Active | Rust |
 | [Vibeyard](https://github.com/elirantutia/vibeyard) _(new)_ | 🟢 Active | TypeScript |
@@ -417,6 +457,7 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [Yao Agents](https://github.com/YaoApp/yao) _(new)_ | 🟢 Active | Go |
 | [Yardlet](https://github.com/zzunkie/yardlet) | 🟢 Active | Swift |
 | [Yardsort](https://github.com/joaoh82/yardsort) | 🟢 Active | Rust |
+| [YOLO Studio](https://yolo.studio/) | 🔒 Closed source | — |
 | [Zaivern Code](https://github.com/tacyan/zaivern-code) | 🟡 Recent | Rust |
 | [Zeron](https://github.com/zeronsh/zeron) | 🟢 Active | Rust |
 | [zuse](https://github.com/swarajbachu/zuse) | 🟢 Active | TypeScript |
@@ -429,7 +470,7 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 
 Systems where multiple specialized agents actively coordinate, communicate, and delegate toward a shared goal.
 
-<details><summary>Browse 116 projects by name</summary>
+<details><summary>Browse 120 projects by name</summary>
 
 | Project | Activity | Main language |
 |---|---|---|
@@ -447,10 +488,12 @@ Systems where multiple specialized agents actively coordinate, communicate, and 
 | [Agora](https://github.com/CaffeinatedSoftwareLLC/agora) | 🟢 Active | TypeScript |
 | [Agystack](https://github.com/jtaroreh/agystack) _(new)_ | 🟢 Active | Python |
 | [AI Dev Team](https://github.com/CelaenoIndustry/OpenSepia) _(new)_ | 🟠 Slow | Python |
+| [Alan](https://tryalan.ai/) | 🔒 Closed source | — |
 | [Alook](https://github.com/alookai/alook) | 🟢 Active | TypeScript |
 | [auto-co](https://github.com/NikitaDmitrieff/auto-co-meta) _(new)_ | 🟠 Slow | TypeScript |
 | [Batty](https://github.com/battysh/batty) _(new)_ | 🟠 Slow | Rust |
 | [buzz](https://github.com/block/buzz) | 🟢 Active | Rust |
+| [Capy](https://capy.ai/) | 🔒 Closed source | — |
 | [ccswarm](https://github.com/nwiizo/ccswarm) _(new)_ | 🟢 Active | Rust |
 | [Chorus](https://github.com/Chorus-AIDLC/Chorus) _(new)_ | 🟢 Active | TypeScript |
 | [Claude Code Agent Farm](https://github.com/Dicklesworthstone/claude_code_agent_farm) _(new)_ | 🟡 Recent | Shell |
@@ -474,6 +517,7 @@ Systems where multiple specialized agents actively coordinate, communicate, and 
 | [Crewly](https://github.com/stevehuang0115/crewly) | 🟢 Active | TypeScript |
 | [Edict](https://github.com/cft0808/edict) _(new)_ | 🟠 Slow | Python |
 | [FacadeCode](https://github.com/y5ez3g/facadecode) _(new)_ | 🟢 Active | TypeScript |
+| [Factory](https://factory.com/) | 🔒 Closed source | — |
 | [FrontierAgent](https://github.com/ApodexAI/FrontierAgent) _(new)_ | 🟢 Active | Python |
 | [Full Self Coding](https://github.com/NO-CHATBOT-REVOLUTION/full-self-coding) _(new)_ | 🟠 Slow | TypeScript |
 | [Fusion](https://github.com/Runfusion/Fusion) | 🟢 Active | TypeScript |
@@ -527,6 +571,7 @@ Systems where multiple specialized agents actively coordinate, communicate, and 
 | [pi-teams](https://github.com/burggraf/pi-teams) _(new)_ | 🟠 Slow | TypeScript |
 | [pi-workflow](https://github.com/AgwaB/pi-workflow) _(new)_ | 🟢 Active | JavaScript |
 | [Raven](https://github.com/EverMind-AI/Raven) | 🟢 Active | Python |
+| [rex-orchestrator](https://github.com/mkltxo/rex-orchestrator) _(new)_ | 🟢 Active | Python |
 | [Ringer](https://github.com/NateBJones-Projects/ringer) _(new)_ | 🟢 Active | Python |
 | [Routa](https://github.com/phodal/routa) _(new)_ | 🟡 Recent | TypeScript |
 | [Rovai AI](https://github.com/murray17/rovai-ai) | 🟢 Active | Rust |
@@ -602,7 +647,7 @@ The "keep running until done" pattern — a single goal driven through a retry-u
 
 Unattended agents driven by an external source — an issue queue, a work board, or a schedule — that run and sync state back without side-by-side supervision.
 
-<details><summary>Browse 58 projects by name</summary>
+<details><summary>Browse 81 projects by name</summary>
 
 | Project | Activity | Main language |
 |---|---|---|
@@ -613,9 +658,12 @@ Unattended agents driven by an external source — an issue queue, a work board,
 | [AgentConnect](https://github.com/agentconnect-md/agentconnect) _(new)_ | 🟢 Active | TypeScript |
 | [AgentRQ](https://github.com/agentrq/agentrq) _(new)_ | 🟢 Active | Go |
 | [Airut](https://github.com/airutorg/airut) _(new)_ | 🟢 Active | Python |
+| [Atlassian Rovo Dev](https://www.atlassian.com/software/rovo-dev) | 🔒 Closed source | — |
+| [Augment Cloud Agents](https://www.augmentcode.com/product/cloud-agents) | 🔒 Closed source | — |
 | [Autensa](https://github.com/crshdn/mission-control) _(new)_ | 🟠 Slow | TypeScript |
 | [background-agents](https://github.com/open-inspect/background-agents) | 🟢 Active | TypeScript |
 | [Baton](https://github.com/mraza007/baton) _(new)_ | 🟠 Slow | Python |
+| [Blackbox Agents](https://www.blackbox.ai/agents) | 🔒 Closed source | — |
 | [CAR (codex-autorunner)](https://github.com/Git-on-my-level/codex-autorunner) _(new)_ | 🟢 Active | Python |
 | [centaur](https://github.com/paradigmxyz/centaur) | 🟢 Active | Rust |
 | [Claude GitHub Webhook](https://github.com/claude-did-this/claude-hub) _(new)_ | 📦 Archived | TypeScript |
@@ -623,17 +671,25 @@ Unattended agents driven by an external source — an issue queue, a work board,
 | [Claude Threads](https://github.com/anneschuth/claude-threads) _(new)_ | 🟢 Active | TypeScript |
 | [claude-code-action](https://github.com/anthropics/claude-code-action) | 🟢 Active | TypeScript |
 | [Claw-Kanban](https://github.com/GreenSheep01201/Claw-Kanban) _(new)_ | 🟠 Slow | TypeScript |
+| [ClickUp Cloud Agents](https://clickup.com/brain/cloud-agents) | 🔒 Closed source | — |
 | [Code Conductor](https://github.com/ryanmac/code-conductor) _(new)_ | 🟠 Slow | Python |
 | [CodeAF](https://github.com/Agent-Field/CodeAF) _(new)_ | 🟢 Active | Go |
+| [CodeRabbit Coding Agent](https://www.coderabbit.ai/) | 🔒 Closed source | — |
 | [codex-action](https://github.com/openai/codex-action) | 🟢 Active | JavaScript |
 | [Coding Agent Template](https://github.com/vercel-labs/coding-agent-template) _(new)_ | 🟠 Slow | TypeScript |
 | [Contrabass](https://github.com/junhoyeo/contrabass) | 🟠 Slow | Go |
+| [Copilot cloud agent](https://github.com/features/copilot) | 🔒 Closed source | — |
+| [Cord](https://www.runcord.com/) | 🔒 Closed source | — |
 | [cyrus](https://github.com/cyrusagents/cyrus) | 🟢 Active | TypeScript |
+| [Devin](https://devin.ai/) | 🔒 Closed source | — |
 | [dsh-action](https://github.com/Lixiaoyiao/DSH-action) | 🟢 Active | TypeScript |
+| [Ellipsis](https://ellipsis.dev/) | 🔒 Closed source | — |
 | [Frink](https://github.com/benord-labs/frink) | 🟢 Active | TypeScript |
 | [Genie](https://github.com/automagik-si/genie) _(new)_ | 🟢 Active | TypeScript |
 | [gh-aw](https://github.com/github/gh-aw) | 🟢 Active | Go |
 | [Hive](https://github.com/hivecommons/hive) _(new)_ | 🟢 Active | Go |
+| [Hoplite](https://hoplite.sh/) | 🔒 Closed source | — |
+| [Inspect](https://inspect.com/) | 🔒 Closed source | — |
 | [kanban-md](https://github.com/antopolskiy/kanban-md) _(new)_ | 🟢 Active | Go |
 | [Kraft](https://github.com/itsOmidKarami/kraft) | 🟢 Active | Python |
 | [lalph](https://github.com/tim-smart/lalph) | 🟡 Recent | TypeScript |
@@ -641,29 +697,41 @@ Unattended agents driven by an external source — an issue queue, a work board,
 | [MindFlock](https://github.com/MindFlock/MindFlock) | 🟢 Active | Python |
 | [multica](https://github.com/multica-ai/multica) | 🟢 Active | Go |
 | [NEEDLE](https://github.com/jedarden/NEEDLE) | 🟢 Active | Rust |
+| [Niteshift](https://niteshift.dev/) | 🔒 Closed source | — |
 | [no_human](https://github.com/no-human-ai/no_human) | 🟡 Recent | Python |
 | [oh-my-multica](https://github.com/xiaohei-info/oh-my-multica) _(new)_ | 🟢 Active | Python |
+| [Ona](https://ona.com/) | 🔒 Closed source | — |
 | [open-swe](https://github.com/langchain-ai/open-swe) | 🟢 Active | Python |
 | [OpenASE](https://github.com/PacificStudio/openase) _(new)_ | 🟠 Slow | Go |
 | [OpenHands](https://github.com/OpenHands/OpenHands) | 🟢 Active | TypeScript |
+| [OpenHands Cloud](https://app.all-hands.dev/) | 🔒 Closed source | — |
 | [OpenSwarm](https://github.com/Intrect-io/OpenSwarm) _(new)_ | 🟢 Active | TypeScript |
 | [Optio](https://github.com/jonwiggins/optio) _(new)_ | 🟢 Active | TypeScript |
 | [Orbi](https://github.com/orbi-build/orbi) | 🟢 Active | Python |
 | [Paca](https://github.com/Paca-AI/paca) _(new)_ | 🟢 Active | Go |
 | [pi-dispatch](https://github.com/edgehero/pi-dispatch) _(new)_ | 🟢 Active | JavaScript |
+| [Reason](https://reasonmachines.com/) | 🔒 Closed source | — |
 | [remote-swe-agents](https://github.com/aws-samples/remote-swe-agents) | 🟡 Recent | TypeScript |
+| [Replicas](https://replicas.dev/) | 🔒 Closed source | — |
+| [Replit Cloud Agents](https://replit.com/) | 🔒 Closed source | — |
 | [run-gemini-cli](https://github.com/google-github-actions/run-gemini-cli) | 🟢 Active | TypeScript |
 | [Sleepless Agent](https://github.com/context-machine-lab/sleepless-agent) _(new)_ | 🟠 Slow | Python |
 | [sortie](https://github.com/sortie-ai/sortie) | 🟢 Active | Go |
 | [sudocode](https://github.com/sudocode-ai/sudocode) _(new)_ | 🟠 Slow | TypeScript |
+| [Superconductor](https://www.superconductor.com/) | 🔒 Closed source | — |
 | [SuperPlane](https://github.com/superplanehq/superplane) | 🟢 Active | Go |
 | [symphony](https://github.com/openai/symphony) | 🟡 Recent | Elixir |
 | [Tale](https://github.com/tale-project/tale) | 🟢 Active | TypeScript |
 | [Taskuary](https://github.com/ldbumble/taskuary) | 🟢 Active | Python |
+| [Tembo](https://www.tembo.io/) | 🔒 Closed source | — |
 | [Terragon](https://github.com/terragon-labs/terragon-oss) _(new)_ | 🟠 Slow | TypeScript |
 | [tsk-tsk](https://github.com/dtormoen/tsk-tsk) _(new)_ | 🟠 Slow | Rust |
+| [Twill](https://twill.ai/) | 🔒 Closed source | — |
 | [Vigilante](https://github.com/aliengiraffe/vigilante) _(new)_ | 🟢 Active | Go |
+| [Vorflux](https://vorflux.com/) | 🔒 Closed source | — |
 | [Wallfacer](https://github.com/changkun/wallfacer) _(new)_ | 🟢 Active | Go |
+| [Warp Oz](https://www.warp.dev/oz) | 🔒 Closed source | — |
+| [Zencoder](https://zencoder.ai/) | 🔒 Closed source | — |
 
 </details>
 
@@ -673,7 +741,7 @@ Unattended agents driven by an external source — an issue queue, a work board,
 
 Control planes, coordination protocols, harness adapters, and runtimes — the layer beneath your agents rather than the surface you work in.
 
-<details><summary>Browse 84 projects by name</summary>
+<details><summary>Browse 93 projects by name</summary>
 
 | Project | Activity | Main language |
 |---|---|---|
@@ -691,10 +759,12 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [aGiTrack](https://github.com/core-aix/agitrack) | 🟢 Active | Python |
 | [AIOS](https://github.com/agiresearch/AIOS) _(new)_ | 🟠 Slow | Python |
 | [AIWG](https://github.com/jmagly/aiwg) | 🟢 Active | TypeScript |
+| [AOSplane](https://aosplane.io/) | 🔒 Closed source | — |
 | [Archon](https://github.com/coleam00/Archon) | 🟢 Active | TypeScript |
 | [aweb](https://github.com/awebai/aweb) _(new)_ | 🟢 Active | Python |
 | [AX](https://github.com/google/ax) | 🟢 Active | Go |
 | [Babysitter](https://github.com/a5c-ai/babysitter) _(new)_ | 🟡 Recent | JavaScript |
+| [Boxes](https://boxes.dev/) | 🔒 Closed source | — |
 | [Citadel](https://github.com/SethGammon/Citadel) _(new)_ | 🟢 Active | JavaScript |
 | [claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) | 🟢 Active | JavaScript |
 | [ClaudeCTL](https://github.com/mercurialsolo/claudectl) _(new)_ | 🟢 Active | Rust |
@@ -702,8 +772,11 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [Claw Orchestrator](https://github.com/Enderfga/claw-orchestrator) _(new)_ | 🟢 Active | TypeScript |
 | [ClawFleet](https://github.com/clawfleet/ClawFleet) _(new)_ | 🟠 Slow | Go |
 | [ClawManager](https://github.com/Yuan-lab-LLM/ClawManager) _(new)_ | 🟢 Active | Go |
+| [CloudCLI](https://cloudcli.ai/) | 🔒 Closed source | — |
+| [ClusterCode](https://clustercode.io/) | 🔒 Closed source | — |
 | [codecast](https://github.com/codecast-sh/codecast) | 🟢 Active | TypeScript |
 | [Cognipeer Agent SDK](https://github.com/Cognipeer/agent-sdk) | 🟢 Active | TypeScript |
+| [compiler.dev box](https://compiler.dev/box) | 🔒 Closed source | — |
 | [CompozyOS](https://github.com/compozy/compozy) _(new)_ | 🟢 Active | Go |
 | [Concord MCP](https://github.com/Get-Concord-AI/concord-mcp) | 🟢 Active | TypeScript |
 | [Cotal](https://github.com/Cotal-AI/Cotal) | 🟢 Active | TypeScript |
@@ -737,6 +810,7 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [Mnemoverse](https://github.com/mnemoverse/mcp-memory-server) | 🟢 Active | TypeScript |
 | [NemoClaw](https://github.com/NVIDIA/NemoClaw) | 🟢 Active | TypeScript |
 | [neuralyzer](https://github.com/gintasz/neuralyzer) | 🟠 Slow | TypeScript |
+| [Northflank Cloud Agents](https://northflank.com/product/cloud-agents) | 🔒 Closed source | — |
 | [NullBoiler](https://github.com/nullclaw/nullboiler) _(new)_ | 🟡 Recent | Zig |
 | [NullHub](https://github.com/nullclaw/nullhub) _(new)_ | 🟡 Recent | Zig |
 | [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | 🟢 Active | TypeScript |
@@ -751,11 +825,14 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [ox](https://github.com/sageox/ox) | 🟢 Active | Go |
 | [PAL MCP](https://github.com/BeehiveInnovations/pal-mcp-server) _(new)_ | 🟠 Slow | Python |
 | [Puppetmaster](https://github.com/professorpalmer/Puppetmaster) _(new)_ | 🟢 Active | Python |
+| [Reason Network](https://github.com/reason-machines/reason-network) _(new)_ | 🟢 Active | Rust |
 | [Rivet Agents](https://github.com/rivet-dev/agents) | 🟢 Active | TypeScript |
+| [Runloop](https://runloop.ai/) | 🔒 Closed source | — |
 | [sandcastle](https://github.com/mattpocock/sandcastle) | 🟢 Active | TypeScript |
 | [Scalekit](https://github.com/scalekit-inc/scalekit-sdk-python) | 🟢 Active | Python |
 | [skillfold](https://github.com/byronxlg/skillfold) | 🟢 Active | TypeScript |
 | [Speakeasy control plane](https://github.com/speakeasy-api/gram) | 🟢 Active | Go |
+| [Sprites](https://fly.io/sprites) | 🔒 Closed source | — |
 | [sub-agents-skills](https://github.com/shinpr/sub-agents-skills) | 🟡 Recent | Python |
 | [Sympozium](https://github.com/sympozium-ai/sympozium) _(new)_ | 🟢 Active | Go |
 | [SynapseOrch](https://github.com/synapseorch-ai/synapse-ai) _(new)_ | 🟢 Active | Python |
@@ -910,27 +987,27 @@ General-purpose agent SDKs and frameworks, not limited to coding. Included becau
 
 ## Methodology
 
-**Source.** Projects start from [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) (CC0-1.0). Projects marked _(new)_ were found by GitHub search, the source's own references, and web search, and were not in that list. Each new project had to meet the same scope: it orchestrates, supervises, or coordinates several AI agents or agent sessions; it is open source or source-available; and it is active. Adjacent frameworks are general-purpose agent SDKs. They are listed separately because many teams use them for multi-agent orchestration. New candidates are found with saved GitHub searches (`data/discovery.json`) and reviewed by hand before they are added.
+**Source.** Projects start from [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) (CC0-1.0). Projects marked _(new)_ were found by GitHub search, the source's own references, and web search, and were not in that list. Each project has to orchestrate, supervise, or coordinate several AI agents or agent sessions. Repository-backed entries must be open source or source-available and active. Significant closed-source products are included for comparison; they are manually curated, marked 🔒 **Closed source**, and are not fetched from GitHub. Adjacent frameworks are general-purpose agent SDKs. They are listed separately because many teams use them for multi-agent orchestration. New candidates are found with saved GitHub searches (`data/discovery.json`) and reviewed by hand before they are added.
 
-**Data.** GitHub GraphQL API for repository metadata, commits, releases, issues, pull requests, languages, and READMEs; GitHub REST API for contributors, which GraphQL does not expose. Both go through the GitHub CLI, collected on the date shown above (UTC). Repository figures refer to the default branch. Statuses and day counts are judged as of each project's collection date. Contributor lists are refreshed every 30 days, other figures every 7. The daily run fetches about a seventh of the projects, oldest first, so collection dates within one snapshot differ by up to a week.
+**Data.** For repository-backed projects, GitHub GraphQL supplies repository metadata, commits, releases, issues, pull requests, languages, and READMEs; GitHub REST supplies contributors, which GraphQL does not expose. Both go through the GitHub CLI, collected on the date shown above (UTC). Repository figures refer to the default branch. Statuses and day counts are judged as of each project's collection date. Contributor lists are refreshed every 30 days, other figures every 7. The daily run fetches about a seventh of the repository-backed projects, oldest first, so collection dates within one snapshot differ by up to a week. Closed-source entries are manually curated in `data/projects.json`; their descriptions, licenses, links, and feature labels are not live measurements.
 
 | Column | Definition |
 |---|---|
 | Stars, Forks | Repository metadata. |
 | Language | Share of the repository's code by bytes, as GitHub's linguist detects it. Languages under 5% are left out of the tables. |
-| Features | Agents, isolation, interfaces, protocols, and workflow features found by keyword in the README, the GitHub description, and topics (`data/features.json`). It is a heuristic: a passing mention also counts, and a feature the README does not name is missed. |
+| Features | Agents, isolation, interfaces, protocols, and workflow features found by keyword in the README, the GitHub description, and topics (`data/features.json`). It is a heuristic: a passing mention also counts, and a feature the README does not name is missed. Closed-source entries use manually curated labels from `data/projects.json`. |
 | License | The SPDX id GitHub detects. Check the license file before reuse; detection can be wrong. "None" means no license was detected, so default copyright applies. |
 | Contributors | GitHub accounts (type `User`) with at least one commit on the default branch. Bots are excluded and counted separately in `data/metrics.json`. |
 | Commits (90d) | Commits on the default branch in the 90 days before the snapshot. |
 | Last commit | Committer date of the newest default-branch commit. `pushed_at` is not used, because it also changes when other branches are pushed. |
-| Status | 🟢 **Active**: last commit within 30 days. 🟡 **Recent**: 31 to 90 days. 🟠 **Slow**: 91 to 365 days. 🔴 **Stale**: older than a year, or no commits. 📦 **Archived**: archived on GitHub. ⚫ **Unavailable**: the repository no longer exists, or the API call failed and there is no earlier snapshot. Unavailable projects are excluded from the available-project count. When a fetch fails temporarily, the previous snapshot is kept. |
+| Status | 🟢 **Active**: last commit within 30 days. 🟡 **Recent**: 31 to 90 days. 🟠 **Slow**: 91 to 365 days. 🔴 **Stale**: older than a year, or no commits. 📦 **Archived**: archived on GitHub. ⚫ **Unavailable**: the repository no longer exists, or the API call failed and there is no earlier snapshot. 🔒 **Closed source**: a manually curated proprietary product; GitHub activity is not collected. When a fetch fails temporarily, the previous snapshot is kept. |
 | Latest release | Newest non-draft GitHub Release, pre-releases included. Projects that only push tags show "—". |
 | Open and closed issues | Aggregate GitHub issue totals. Pull requests are counted separately. |
 | Issue responsiveness | Rotating sample, targeting a two-day refresh when budget permits, of up to six external human reports aged 7–90 days among the 30 newest issues, and up to six recent closures among the 30 most recently updated closed issues. Reports are spread across each eligible list. Only replies by a human owner, member, or collaborator other than the reporter count. We read metadata for the first five comments. Truncated threads with an unresolved seven-day window are unknown. Timing medians require three observations. Closed as completed is the maintainer’s recorded reason. |
 
-**Also in `data/projects.csv`.** Top-author share (the top human contributor's share of human contributions; values near 100% mean one person does almost all of the work), commits across all time on the default branch, releases in the last 12 months, stars per month since creation, age in months, every detected language with its share, and the detected features. A value that starts with `=`, `+`, `-`, or `@` (some release tags do) carries a leading apostrophe, so a spreadsheet does not run it as a formula.
+**Also in `data/projects.csv`.** Top-author share (the top human contributor's share of human contributions; values near 100% mean one person does almost all of the work), commits across all time on the default branch, releases in the last 12 months, stars per month since creation, age in months, every detected language with its share, and the detected features. The `source_type` column is `github` for repository-backed entries and `closed` for manually curated proprietary products; closed entries use `id` rather than `repo`, and GitHub metric fields are blank. A value that starts with `=`, `+`, `-`, or `@` (some release tags do) carries a leading apostrophe, so a spreadsheet does not run it as a formula.
 
-**Limitations.** Stars are a popularity signal, not a quality measure, and can be inflated. Contributor counts cover GitHub accounts only, so commits made under unlinked emails are not counted. Feature detection reads text, not code. Stale does not mean unusable; many small tools are finished. All figures are a point-in-time snapshot.
+**Limitations.** Stars are a popularity signal, not a quality measure, and can be inflated. Contributor counts cover GitHub accounts only, so commits made under unlinked emails are not counted. Feature detection reads text, not code. Stale does not mean unusable; many small tools are finished. Closed-source product metadata can drift because it is manual rather than fetched. All figures are a point-in-time snapshot.
 
 ## Keeping it current
 
@@ -944,7 +1021,7 @@ python3 scripts/update.py --discover     # search GitHub for new projects; resul
 python3 scripts/update.py --check        # validate the data files without writing anything
 ```
 
-The script needs the GitHub CLI (`gh`) signed in. It runs GraphQL queries one at a time, and waits when GitHub's rate limits run low. To add a project, append an entry to `data/projects.json` with `repo`, `name`, `category`, `origin`, and `description`, then run the script. To stop a reviewed candidate from coming back, add it to `rejected` in `data/discovery.json`. Feature keywords live in `data/features.json`.
+The script needs the GitHub CLI (`gh`) signed in. It runs GraphQL queries one at a time, and waits when GitHub's rate limits run low. To add a repository-backed project, append an entry to `data/projects.json` with `repo`, `name`, `category`, `origin`, and `description`, then run the script. To add a closed-source product, use a lowercase `id` instead of `repo`, set `source_type` to `closed` and `origin` to `manual`, and provide `url`, `license`, `description`, and curated `features`. To stop a reviewed candidate from coming back, add it to `rejected` in `data/discovery.json`. Feature keywords live in `data/features.json`.
 
 A GitHub Actions workflow (`.github/workflows/update.yml`) refreshes about a seventh of the projects every day (`--spread`) and commits the result. Every Monday it runs discovery and rewrites the open issue labelled `candidates` with the projects to review. Projects that moved or disappeared are listed in the issue labelled `maintenance`. The Monday discovery summary also counts moved, unavailable, and archived repositories using the latest daily snapshots. The daily job summary shows successful refreshes, seven-day coverage, and the age of the oldest snapshot. Weekly discovery resumes interrupted searches and samples older, recently active repositories once a month within the same eight-minute budget. The candidates issue lists new finds first and shows each candidate’s matching searches, evidence, and last observation. The discovery summary counts candidates found by each query, candidates found only by that query, and review outcomes. A weekly one-page README search and a monthly rotating search share the existing discovery budget. Acceptance rates use reviewed candidates only. Historical results cover the query matches still present when tracking began. Before pushing, the bot validates the generated files against the local cache. Pull requests that touch the data, script, or workflows run offline validation and show a README and CSV preview in the job summary.
 

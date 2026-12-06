@@ -104,7 +104,8 @@ def main():
     day = now.date().isoformat()
     data = json.loads(STORE.read_text()) if STORE.exists() else {}
     metrics = json.loads((ROOT/"data/metrics.json").read_text())["repos"]
-    names = [p["repo"].lower() for p in json.loads((ROOT/"data/projects.json").read_text())["projects"]]
+    names = [p["repo"].lower() for p in json.loads((ROOT/"data/projects.json").read_text())["projects"]
+             if p.get("repo") and p.get("source_type", "github") != "closed"]
     cutoff = (now.date() - timedelta(days=REFRESH_DAYS)).isoformat()
     due = [name for name in names if not metrics.get(name, {}).get("error")
            and data.get(name, {}).get("date", "") <= cutoff]

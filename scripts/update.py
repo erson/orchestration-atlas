@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch GitHub metrics for every project in data/projects.json, then render README.md and data/projects.csv.
+"""Fetch GitHub metrics for repository-backed projects in data/projects.json, then render README.md and data/projects.csv.
 
 Needs the GitHub CLI (gh), signed in with read access to public repositories. Repository data comes from the
 GraphQL API in batches; contributors come from the REST API, because GraphQL does not expose them.
@@ -27,6 +27,7 @@ import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 if __package__:
     from . import discovery_stats, history, readme_editor
@@ -69,9 +70,9 @@ GAP_FIELDS = {
                  "releases_12m_capped"],
     "readme": ["features", "readme_found"],
 }
-STATUSES = ["Active", "Recent", "Slow", "Stale", "Archived", "Unavailable", "Not fetched"]
+STATUSES = ["Active", "Recent", "Slow", "Stale", "Archived", "Unavailable", "Closed source", "Not fetched"]
 STATUS_ICON = {"Active": "🟢", "Recent": "🟡", "Slow": "🟠", "Stale": "🔴", "Archived": "📦", "Unavailable": "⚫",
-               "Not fetched": "⚪"}
+               "Closed source": "🔒", "Not fetched": "⚪"}
 SHORT = {
     "terminal": "Terminal",
     "desktop": "Desktop & web",
@@ -89,46 +90,48 @@ CSV_FIELDS = [
     "last_commit_at", "days_since_commit", "created_at", "age_months", "stars_per_month",
     "latest_release_tag", "latest_release_at", "releases_12m", "open_issues", "open_prs",
     "license", "language", "languages", "features", "homepage", "archived", "topics", "url", "description",
+    "id", "source_type",
 ]
 TITLE = "Orchestration Atlas"
 INTRO = (
     "Before you write another orchestrator, check whether someone already has. This repo indexes "
-    "{total} open-source and source-available tools that run, supervise, or coordinate AI agents: "
+    "{total} open-source, source-available, and closed-source tools that run, supervise, or coordinate AI agents: "
     "parallel coding agents, multi-agent swarms, loop and task runners, infrastructure, and personal assistants. "
-    "{active} of them had a commit in the last 30 days.\n\n"
+    "{active} repository-backed projects had a commit in the last 30 days.\n\n"
     "Most of these projects are doing the same few things: running several agent sessions side by side, "
     "isolating them in worktrees or containers, and routing tasks between them. The gap is rarely another "
     "orchestrator. It is maturity: more contributors, releases, docs, and tests. Pick one that is close to "
     "what you need and contribute to it, or fork it. If you still build your own, use this list to see what "
     "already exists and say what yours does differently.\n\n"
-    "Every project has live GitHub metrics: stars, contributors, commit activity, releases, open work, license, "
-    "languages, and how recently it was updated, plus the agents, isolation, and interfaces its README mentions. "
+    "Repository-backed projects have live GitHub metrics: stars, contributors, commit activity, releases, open work, license, "
+    "languages, and how recently they were updated, plus the agents, isolation, and interfaces their READMEs mention. "
+    "Closed-source products use curated metadata and are marked as such. "
     "The [Single-maintainer risk](#single-maintainer-risk) table shows projects that depend on one person. "
     "Figures are a snapshot; see [Methodology](#methodology)."
 )
 METHOD = """## Methodology
 
-**Source.** Projects start from [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) (CC0-1.0). Projects marked _(new)_ were found by GitHub search, the source's own references, and web search, and were not in that list. Each new project had to meet the same scope: it orchestrates, supervises, or coordinates several AI agents or agent sessions; it is open source or source-available; and it is active. Adjacent frameworks are general-purpose agent SDKs. They are listed separately because many teams use them for multi-agent orchestration. New candidates are found with saved GitHub searches (`data/discovery.json`) and reviewed by hand before they are added.
+**Source.** Projects start from [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) (CC0-1.0). Projects marked _(new)_ were found by GitHub search, the source's own references, and web search, and were not in that list. Each project has to orchestrate, supervise, or coordinate several AI agents or agent sessions. Repository-backed entries must be open source or source-available and active. Significant closed-source products are included for comparison; they are manually curated, marked 🔒 **Closed source**, and are not fetched from GitHub. Adjacent frameworks are general-purpose agent SDKs. They are listed separately because many teams use them for multi-agent orchestration. New candidates are found with saved GitHub searches (`data/discovery.json`) and reviewed by hand before they are added.
 
-**Data.** GitHub GraphQL API for repository metadata, commits, releases, issues, pull requests, languages, and READMEs; GitHub REST API for contributors, which GraphQL does not expose. Both go through the GitHub CLI, collected on the date shown above (UTC). Repository figures refer to the default branch. Statuses and day counts are judged as of each project's collection date. Contributor lists are refreshed every 30 days, other figures every 7. The daily run fetches about a seventh of the projects, oldest first, so collection dates within one snapshot differ by up to a week.
+**Data.** For repository-backed projects, GitHub GraphQL supplies repository metadata, commits, releases, issues, pull requests, languages, and READMEs; GitHub REST supplies contributors, which GraphQL does not expose. Both go through the GitHub CLI, collected on the date shown above (UTC). Repository figures refer to the default branch. Statuses and day counts are judged as of each project's collection date. Contributor lists are refreshed every 30 days, other figures every 7. The daily run fetches about a seventh of the repository-backed projects, oldest first, so collection dates within one snapshot differ by up to a week. Closed-source entries are manually curated in `data/projects.json`; their descriptions, licenses, links, and feature labels are not live measurements.
 
 | Column | Definition |
 |---|---|
 | Stars, Forks | Repository metadata. |
 | Language | Share of the repository's code by bytes, as GitHub's linguist detects it. Languages under 5% are left out of the tables. |
-| Features | Agents, isolation, interfaces, protocols, and workflow features found by keyword in the README, the GitHub description, and topics (`data/features.json`). It is a heuristic: a passing mention also counts, and a feature the README does not name is missed. |
+| Features | Agents, isolation, interfaces, protocols, and workflow features found by keyword in the README, the GitHub description, and topics (`data/features.json`). It is a heuristic: a passing mention also counts, and a feature the README does not name is missed. Closed-source entries use manually curated labels from `data/projects.json`. |
 | License | The SPDX id GitHub detects. Check the license file before reuse; detection can be wrong. "None" means no license was detected, so default copyright applies. |
 | Contributors | GitHub accounts (type `User`) with at least one commit on the default branch. Bots are excluded and counted separately in `data/metrics.json`. |
 | Commits (90d) | Commits on the default branch in the 90 days before the snapshot. |
 | Last commit | Committer date of the newest default-branch commit. `pushed_at` is not used, because it also changes when other branches are pushed. |
-| Status | 🟢 **Active**: last commit within 30 days. 🟡 **Recent**: 31 to 90 days. 🟠 **Slow**: 91 to 365 days. 🔴 **Stale**: older than a year, or no commits. 📦 **Archived**: archived on GitHub. ⚫ **Unavailable**: the repository no longer exists, or the API call failed and there is no earlier snapshot. Unavailable projects are excluded from the available-project count. When a fetch fails temporarily, the previous snapshot is kept. |
+| Status | 🟢 **Active**: last commit within 30 days. 🟡 **Recent**: 31 to 90 days. 🟠 **Slow**: 91 to 365 days. 🔴 **Stale**: older than a year, or no commits. 📦 **Archived**: archived on GitHub. ⚫ **Unavailable**: the repository no longer exists, or the API call failed and there is no earlier snapshot. 🔒 **Closed source**: a manually curated proprietary product; GitHub activity is not collected. When a fetch fails temporarily, the previous snapshot is kept. |
 | Latest release | Newest non-draft GitHub Release, pre-releases included. Projects that only push tags show "—". |
 | Open and closed issues | Aggregate GitHub issue totals. Pull requests are counted separately. |
 | Issue responsiveness | Rotating sample, targeting a two-day refresh when budget permits, of up to six external human reports aged 7–90 days among the 30 newest issues, and up to six recent closures among the 30 most recently updated closed issues. Reports are spread across each eligible list. Only replies by a human owner, member, or collaborator other than the reporter count. We read metadata for the first five comments. Truncated threads with an unresolved seven-day window are unknown. Timing medians require three observations. Closed as completed is the maintainer’s recorded reason. |
 
-**Also in `data/projects.csv`.** Top-author share (the top human contributor's share of human contributions; values near 100% mean one person does almost all of the work), commits across all time on the default branch, releases in the last 12 months, stars per month since creation, age in months, every detected language with its share, and the detected features. A value that starts with `=`, `+`, `-`, or `@` (some release tags do) carries a leading apostrophe, so a spreadsheet does not run it as a formula.
+**Also in `data/projects.csv`.** Top-author share (the top human contributor's share of human contributions; values near 100% mean one person does almost all of the work), commits across all time on the default branch, releases in the last 12 months, stars per month since creation, age in months, every detected language with its share, and the detected features. The `source_type` column is `github` for repository-backed entries and `closed` for manually curated proprietary products; closed entries use `id` rather than `repo`, and GitHub metric fields are blank. A value that starts with `=`, `+`, `-`, or `@` (some release tags do) carries a leading apostrophe, so a spreadsheet does not run it as a formula.
 
-**Limitations.** Stars are a popularity signal, not a quality measure, and can be inflated. Contributor counts cover GitHub accounts only, so commits made under unlinked emails are not counted. Feature detection reads text, not code. Stale does not mean unusable; many small tools are finished. All figures are a point-in-time snapshot.
+**Limitations.** Stars are a popularity signal, not a quality measure, and can be inflated. Contributor counts cover GitHub accounts only, so commits made under unlinked emails are not counted. Feature detection reads text, not code. Stale does not mean unusable; many small tools are finished. Closed-source product metadata can drift because it is manual rather than fetched. All figures are a point-in-time snapshot.
 """
 MAINTAIN = """## Keeping it current
 
@@ -142,7 +145,7 @@ python3 scripts/update.py --discover     # search GitHub for new projects; resul
 python3 scripts/update.py --check        # validate the data files without writing anything
 ```
 
-The script needs the GitHub CLI (`gh`) signed in. It runs GraphQL queries one at a time, and waits when GitHub's rate limits run low. To add a project, append an entry to `data/projects.json` with `repo`, `name`, `category`, `origin`, and `description`, then run the script. To stop a reviewed candidate from coming back, add it to `rejected` in `data/discovery.json`. Feature keywords live in `data/features.json`.
+The script needs the GitHub CLI (`gh`) signed in. It runs GraphQL queries one at a time, and waits when GitHub's rate limits run low. To add a repository-backed project, append an entry to `data/projects.json` with `repo`, `name`, `category`, `origin`, and `description`, then run the script. To add a closed-source product, use a lowercase `id` instead of `repo`, set `source_type` to `closed` and `origin` to `manual`, and provide `url`, `license`, `description`, and curated `features`. To stop a reviewed candidate from coming back, add it to `rejected` in `data/discovery.json`. Feature keywords live in `data/features.json`.
 
 A GitHub Actions workflow (`.github/workflows/update.yml`) refreshes about a seventh of the projects every day (`--spread`) and commits the result. Every Monday it runs discovery and rewrites the open issue labelled `candidates` with the projects to review. Projects that moved or disappeared are listed in the issue labelled `maintenance`. The Monday discovery summary also counts moved, unavailable, and archived repositories using the latest daily snapshots. The daily job summary shows successful refreshes, seven-day coverage, and the age of the oldest snapshot. Weekly discovery resumes interrupted searches and samples older, recently active repositories once a month within the same eight-minute budget. The candidates issue lists new finds first and shows each candidate’s matching searches, evidence, and last observation. The discovery summary counts candidates found by each query, candidates found only by that query, and review outcomes. A weekly one-page README search and a monthly rotating search share the existing discovery budget. Acceptance rates use reviewed candidates only. Historical results cover the query matches still present when tracking began. Before pushing, the bot validates the generated files against the local cache. Pull requests that touch the data, script, or workflows run offline validation and show a README and CSV preview in the job summary.
 
@@ -770,7 +773,22 @@ def weekly_link_summary(projects, cache):
 # --- Validation --------------------------------------------------------------------------------------------------
 
 REPO_NAME = re.compile(r"^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$")
-ORIGINS = {"awesome-list", "discovered", "adjacent"}
+ID_NAME = re.compile(r"^[a-z0-9][a-z0-9.-]*$")
+ORIGINS = {"awesome-list", "discovered", "adjacent", "manual"}
+
+
+def project_key(p):
+    """Stable identity used in comparisons and shared views: GitHub repo when present, otherwise a manual id."""
+    for key in ("repo", "id"):
+        value = p.get(key)
+        if isinstance(value, str) and value:
+            return value
+    return ""
+
+
+def tracked_projects(projects):
+    """Projects backed by a public GitHub repository. Closed-source entries are rendered but not fetched."""
+    return [p for p in projects if p.get("repo") and p.get("source_type", "github") != "closed"]
 
 
 def check_data(doc):
@@ -792,18 +810,52 @@ def check_data(doc):
     for dup in sorted({i for i in ids if ids.count(i) > 1}):
         problems.append(f"data/projects.json: category id `{dup}` appears more than once")
     seen = {}
+    indexed_repos = set()
     for n, p in enumerate(doc.get("projects") or [], 1):
-        where = f"data/projects.json: project {n} ({p.get('repo', '?')})"
-        repo = p.get("repo")
-        if not isinstance(repo, str) or not REPO_NAME.match(repo):
-            problems.append(f"{where}: `repo` must look like owner/name")
-        elif repo.lower() in seen:
-            problems.append(f"{where}: duplicate of project {seen[repo.lower()]}")
+        key = project_key(p)
+        where = f"data/projects.json: project {n} ({key or '?'})"
+        source_type = p.get("source_type", "github")
+        if source_type not in ("github", "closed"):
+            problems.append(f"{where}: `source_type` must be github or closed")
+        if source_type == "github":
+            repo = p.get("repo")
+            if not isinstance(repo, str) or not REPO_NAME.match(repo):
+                problems.append(f"{where}: `repo` must look like owner/name")
+            else:
+                indexed_repos.add(repo.lower())
+            if p.get("id") is not None:
+                problems.append(f"{where}: `id` is only for closed-source entries")
         else:
-            seen[repo.lower()] = n
-        for key in ("name", "description"):
-            if not isinstance(p.get(key), str) or not p[key].strip():
-                problems.append(f"{where}: `{key}` is missing or empty")
+            if p.get("repo") is not None:
+                problems.append(f"{where}: closed-source entries must use `id`, not `repo`")
+            if p.get("origin") != "manual":
+                problems.append(f"{where}: closed-source `origin` must be manual")
+            ident = p.get("id")
+            if not isinstance(ident, str) or not ID_NAME.fullmatch(ident):
+                problems.append(f"{where}: closed-source `id` must use lowercase letters, digits, dots, or dashes")
+            for key2 in ("url", "license"):
+                if not isinstance(p.get(key2), str) or not p[key2].strip():
+                    problems.append(f"{where}: closed-source `{key2}` is missing or empty")
+            url = p.get("url")
+            if isinstance(url, str):
+                try:
+                    parsed = urlsplit(url)
+                    parsed.port  # Accessing the port validates its numeric range and syntax.
+                    host = parsed.hostname or ""
+                    valid_host = bool(re.fullmatch(r"[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?", host)) and ".." not in host
+                    valid_url = (parsed.scheme == "https" and valid_host and url == url.strip()
+                                 and url.isascii() and not any(ch.isspace() or ord(ch) < 32 or ch in '<>"' for ch in url))
+                except ValueError:
+                    valid_url = False
+                if not valid_url:
+                    problems.append(f"{where}: closed-source `url` must be a valid ASCII https URL with a host")
+        if key and key.lower() in seen:
+            problems.append(f"{where}: duplicate of project {seen[key.lower()]}")
+        elif key:
+            seen[key.lower()] = n
+        for key2 in ("name", "description"):
+            if not isinstance(p.get(key2), str) or not p[key2].strip():
+                problems.append(f"{where}: `{key2}` is missing or empty")
         if "guide_task" in p and (not isinstance(p["guide_task"], str) or not p["guide_task"].strip()):
             problems.append(f"{where}: `guide_task` must be a non-empty string")
         if p.get("category") not in ids:
@@ -839,7 +891,7 @@ def check_data(doc):
     for repo in cfg.get("rejected", []):
         if not isinstance(repo, str) or not REPO_NAME.match(repo):
             problems.append(f"data/discovery.json: rejected entry `{repo}` must look like owner/name")
-        elif repo.lower() in seen:
+        elif repo.lower() in indexed_repos:
             problems.append(f"data/discovery.json: `{repo}` is rejected but also listed in data/projects.json")
     return problems
 
@@ -940,7 +992,7 @@ def discover(doc, cache, features, days, report=None):
     days = days or cfg.get("window_days", 30)
     start = (TODAY - timedelta(days=days)).isoformat()
     filters = f"stars:>={cfg.get('min_stars', 10)} fork:false archived:false"
-    project_keys = {p["repo"].lower() for p in doc["projects"]}
+    project_keys = {p["repo"].lower() for p in tracked_projects(doc["projects"])}
     indexed = project_keys | {m["full_name"].lower() for key, m in cache.items()
                              if key in project_keys and m.get("full_name")}
     rejected = {r.lower() for r in cfg.get("rejected", [])}
@@ -1118,14 +1170,21 @@ def status_of(m):
 def build_rows(projects, cache):
     rows = []
     for p in projects:
-        m = cache.get(p["repo"].lower(), {})
-        row = {**p, **m, "status": status_of(m)}
-        last = m.get("last_commit_at")
-        row["days_since_commit"] = (as_of(m) - parse_ts(last).date()).days if last else None
-        created = m.get("created_at")
-        months = max((as_of(m) - parse_ts(created).date()).days / 30.44, 1.0) if created else None
-        row["age_months"] = round(months, 1) if months else None
-        row["stars_per_month"] = round(m.get("stars", 0) / months, 1) if months else None
+        source_type = p.get("source_type", "github")
+        if source_type == "closed":
+            curated = ("id", "name", "category", "origin", "source_type", "url", "license", "description",
+                       "features", "guide_task", "notes")
+            row = {key: p[key] for key in curated if key in p}
+            row.update(repo="", status="Closed source", source_type="closed")
+        else:
+            m = cache.get(p["repo"].lower(), {})
+            row = {**p, **m, "status": status_of(m), "source_type": "github", "id": ""}
+            last = m.get("last_commit_at")
+            row["days_since_commit"] = (as_of(m) - parse_ts(last).date()).days if last else None
+            created = m.get("created_at")
+            months = max((as_of(m) - parse_ts(created).date()).days / 30.44, 1.0) if created else None
+            row["age_months"] = round(months, 1) if months else None
+            row["stars_per_month"] = round(m.get("stars", 0) / months, 1) if months else None
         rows.append(row)
     return rows
 
@@ -1193,10 +1252,15 @@ def day(ts):
     return ts[:10] if ts else "—"
 
 
+def markdown_url(url):
+    # Parentheses are valid in URLs but terminate a Markdown inline link destination unless encoded.
+    return url.replace("(", "%28").replace(")", "%29").replace("|", "%7C")
+
+
 def name_link(row):
     url = row.get("url") or f"https://github.com/{row['repo']}"
     tag = " _(new)_" if row["origin"] == "discovered" else ""
-    return f"[{cell(row['name'])}]({url}){tag}"
+    return f"[{cell(row['name'])}]({markdown_url(url)}){tag}"
 
 
 def license_label(row):
@@ -1271,7 +1335,8 @@ def glance_table(rows):
         "| " + " | ".join(f"**{counts[s]:,}**" for s in shown) + " |",
         "",
         "Status is the age of the last commit on the default branch: Active up to 30 days, Recent up to 90, "
-        "Slow up to a year, Stale beyond that. See [Methodology](#methodology).",
+        "Slow up to a year, Stale beyond that. 🔒 Closed-source entries are manually curated and are not part "
+        "of the GitHub measurements. See [Methodology](#methodology).",
     ])
 
 
@@ -1284,11 +1349,13 @@ def category_overview(categories, rows):
         members = [r for r in rows if r["category"] == cat["id"]]
         if not members:
             continue
-        active = sum(r["status"] in ("Active", "Recent") for r in members)
-        stale = sum(r["status"] in ("Stale", "Archived") for r in members)
+        tracked = [r for r in members if r.get("source_type") != "closed"]
+        active = sum(r["status"] in ("Active", "Recent") for r in tracked)
+        stale = sum(r["status"] in ("Stale", "Archived") for r in tracked)
         stars = sum(r.get("stars") or 0 for r in members)
+        share = active / len(tracked) if tracked else 0
         lines.append(f"| [{SHORT.get(cat['id'], cat['id'])}](#{anchor(cat['title'])}) | {len(members)} | {stars:,} "
-                     f"| {active} ({active / len(members):.0%}) | {stale} |")
+                     f"| {active} ({share:.0%}) | {stale} |")
     return "\n".join(lines)
 
 
@@ -1310,8 +1377,8 @@ def feature_overview(rows, features):
     if not checked:
         return "_Not collected yet._"
     lines = [
-        f"Share of the {len(checked)} projects whose README, description, or topics mention each feature. "
-        "Keyword matching, so treat it as a rough guide; see [Methodology](#methodology). "
+        f"Share of the {len(checked)} projects whose README, description, topics, or curated entry mention each feature. "
+        "Keyword matching for repository-backed projects, so treat it as a rough guide; see [Methodology](#methodology). "
         "Per-project features are in the interactive explorer and in `data/projects.csv`.", "",
         "| Group | Mentioned by |", "|---|---|",
     ]
@@ -1325,7 +1392,8 @@ def feature_overview(rows, features):
 
 
 def top_by_stars(rows):
-    top = sorted(rows, key=lambda r: -(r.get("stars") or 0))[:15]
+    measured = [r for r in rows if r.get("stars") is not None]
+    top = sorted(measured, key=lambda r: -r["stars"])[:15]
     lines = ["| # | Project | Category | Stars | Contributors | Status |", "|--:|---|---|--:|--:|---|"]
     for i, r in enumerate(top, 1):
         lines.append(f"| {i} | {name_link(r)} | {SHORT.get(r['category'], r['category'])} | {fmt_int(r.get('stars'))} | {fmt_int(r.get('contributors'))} | {status_label(r['status'])} |")
@@ -1366,14 +1434,14 @@ HISTORY_FILE = ROOT / "data" / "weekly-history.json"
 
 
 def render_explorer(doc, rows, weeks=None):
-    keys = ("repo", "name", "category", "status", "language", "stars", "features", "description",
+    keys = ("repo", "id", "source_type", "url", "name", "category", "status", "language", "stars", "features", "description",
             "contributors", "commits_90d", "latest_release_at", "last_commit_at", "license",
             "top_author_share", "releases_12m", "fetched_at", "commits_all_time", "open_issues", "closed_issues")
     entries = [{k: r.get(k) for k in keys} for r in rows]
     sample_file = ROOT / "data/issue-samples.json"
     samples = json.loads(sample_file.read_text()) if sample_file.exists() else {}
     for entry in entries:
-        sample = samples.get(entry["repo"].lower())
+        sample = samples.get(entry["repo"].lower()) if entry["repo"] else None
         if sample:
             entry["issues"] = {k: v for k, v in sample.items() if k != "cache"}
         for key in ("latest_release_at", "last_commit_at", "fetched_at"):
@@ -1396,11 +1464,11 @@ def render_readme(doc, rows, features):
     cats = doc["categories"]
     dates = sorted({as_of(r).isoformat() for r in rows if r.get("fetched_at")})
     snapshot = dates[0] if len(dates) == 1 else f"{dates[0]} to {dates[-1]}" if dates else TODAY.isoformat()
-    live = [r for r in rows if r["status"] != "Unavailable"]
-    active = sum(r["status"] == "Active" for r in live)
+    active = sum(r["status"] == "Active" for r in rows)
+    closed = sum(r.get("source_type") == "closed" for r in rows)
     editorial = json.loads(readme_editor.STATE.read_text()) if readme_editor.STATE.exists() else {}
-    metrics = [("Available projects", f"{len(live):,}"), ("Active in 30 days", f"{active:,}"),
-               ("Combined stars", short_num(sum(r.get("stars") or 0 for r in live)))]
+    metrics = [("Indexed projects", f"{len(rows):,}"), ("Active in 30 days", f"{active:,}"),
+               ("Combined stars", short_num(sum(r.get("stars") or 0 for r in rows)))]
     parts = [
         f"# {TITLE}", "",
         "Find tools for running, coordinating, and supervising AI agents. Start with the task you need to do, "
@@ -1411,7 +1479,8 @@ def render_readme(doc, rows, features):
         "and compare up to four projects side by side. Inspect a project against category peers, "
         "select a region of the project map, or copy a link to your comparison. The downloadable edition also works offline.", "",
         readme_editor.snapshot_figure(metrics, editorial.get("snapshot", "spec")), "",
-        f"*Metrics collected {snapshot} (UTC). The index tracks {len(rows)} projects across {len(cats)} categories.*", "",
+        (f"*Repository metrics collected {snapshot} (UTC). The index tracks {len(rows)} projects across {len(cats)} categories"
+         + (f", including {closed} manually curated closed-source products.*" if closed else ".*")), "",
         *([readme_editor.render(editorial), ""] if editorial else []),
         "## Choose a task", "",
         *(f"- {name_link(r)} — {untrusted(r['guide_task'])}" for r in rows
@@ -1520,6 +1589,21 @@ def check(generated=False):
     except (OSError, json.JSONDecodeError, KeyError, AttributeError, re.error) as err:
         problems.append(f"data/features.json: {err}")
         features = None
+    if features is not None:
+        labels = {label for _, label, _ in features}
+        entries = doc.get("projects") if isinstance(doc, dict) else None
+        if isinstance(entries, list):
+            for n, project in enumerate(entries, 1):
+                if not isinstance(project, dict) or project.get("source_type") != "closed":
+                    continue
+                where = f"data/projects.json: project {n} ({project_key(project) or '?'})"
+                values = project.get("features")
+                if not isinstance(values, list) or not all(isinstance(v, str) for v in values):
+                    problems.append(f"{where}: closed-source `features` must be a list of strings")
+                else:
+                    for value in values:
+                        if value not in labels:
+                            problems.append(f"{where}: unknown curated feature `{value}`")
     if problems:
         sys.exit("\n".join(["data check failed:", *(f"  {p}" for p in problems)]))
     cache = {}
@@ -1537,8 +1621,10 @@ def check(generated=False):
         for path, expected in outputs:
             if not path.is_file() or path.read_bytes() != expected.encode("utf-8"):
                 sys.exit(f"{path.relative_to(ROOT)} differs from the cached data; run --render-only")
-    missing = sum(p["repo"].lower() not in cache for p in doc["projects"])
-    print(f"data check passed: {len(doc['projects'])} projects, {len(doc['categories'])} categories"
+    tracked = tracked_projects(doc["projects"])
+    missing = sum(p["repo"].lower() not in cache for p in tracked)
+    print(f"data check passed: {len(doc['projects'])} projects ({len(tracked)} repository-backed), "
+          f"{len(doc['categories'])} categories"
           + (f"; {missing} not fetched yet (the next daily run fetches them)" if missing else ""))
 
 
@@ -1589,14 +1675,14 @@ def main():
     if args.discover:
         if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
             with open(summary, "a", encoding="utf-8") as output:
-                print(weekly_link_summary(doc["projects"], cache), file=output)
+                print(weekly_link_summary(tracked_projects(doc["projects"]), cache), file=output)
         discover(doc, cache, features, args.days, args.report)
         return
 
     stopped = None
     if not args.render_only:
         previous = cache.copy()  # collect replaces records and retains older snapshots on transient errors.
-        targets = doc["projects"]
+        targets = tracked_projects(doc["projects"])
         if args.only:
             wanted = {r.lower() for r in args.only}
             targets = [p for p in targets if p["repo"].lower() in wanted]
@@ -1611,17 +1697,17 @@ def main():
             stopped = str(err)
         if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
             with open(summary, "a", encoding="utf-8") as output:
-                output.write(freshness_summary(doc["projects"], cache, previous))
+                output.write(freshness_summary(tracked_projects(doc["projects"]), cache, previous))
 
-    report(doc["projects"], cache)
+    report(tracked_projects(doc["projects"]), cache)
     if args.maintenance:
-        write_atomic(Path(args.maintenance), maintenance_markdown(doc["projects"], cache))
+        write_atomic(Path(args.maintenance), maintenance_markdown(tracked_projects(doc["projects"]), cache))
     rows = build_rows(doc["projects"], cache)
     weekly = history.load(HISTORY_FILE)
     observed_at = NOW.isoformat(timespec="seconds")
     if not args.render_only and not args.only and not stopped:
         updated = any(r.get("fetched_at") == observed_at and not r.get("error") for r in rows)
-        if updated and history.observe(weekly, rows, observed_at):
+        if updated and history.observe(weekly, [r for r in rows if r.get("repo")], observed_at):
             write_atomic(HISTORY_FILE, json.dumps(weekly, indent=2, ensure_ascii=False) + "\n")
     write_atomic(EXPLORER_FILE, render_explorer(doc, rows, weekly["weeks"]))
     write_atomic(CSV_FILE, render_csv(rows))

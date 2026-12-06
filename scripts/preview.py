@@ -13,7 +13,13 @@ def git(*args):
 
 
 def projects(contents):
-    return {row["repo"].lower(): row for row in csv.DictReader(io.StringIO(contents, newline=""))}
+    rows = {}
+    for row in csv.DictReader(io.StringIO(contents, newline="")):
+        # CSVs written before the source-type schema did not carry these columns; empty values mean the same.
+        row.setdefault("id", "")
+        row.setdefault("source_type", "github")
+        rows[(row.get("repo") or row.get("id") or "").lower()] = row
+    return rows
 
 
 def preview(base):

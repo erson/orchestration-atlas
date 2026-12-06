@@ -67,12 +67,14 @@ def render(state):
 
 
 def facts(today, baseline):
-    indexed = {p["repo"].lower(): p["repo"] for p in load("projects.json")["projects"]}
+    indexed = {p["repo"].lower(): p["repo"] for p in load("projects.json")["projects"]
+               if p.get("repo") and p.get("source_type", "github") != "closed"}
     cutoff = today - timedelta(days=6)
     added = []
     if baseline:
         old = json.loads(git("show", f"{baseline}:data/projects.json"))
-        prior = {p["repo"].lower() for p in old["projects"]}
+        prior = {p["repo"].lower() for p in old["projects"]
+                 if p.get("repo") and p.get("source_type", "github") != "closed"}
         added = [{"kind": "added", "repo": indexed[k]} for k in sorted(indexed.keys() - prior)]
     pending = [{"kind": "pending", "repo": c["repo"]} for c in load("candidates.json")["candidates"]
                if cutoff.isoformat() <= c["first_seen"] <= today.isoformat() and c["repo"].lower() not in indexed]

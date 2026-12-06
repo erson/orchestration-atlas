@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:21:45+00:00",
+  "generated_at": "2026-11-29T10:31:00+00:00",
   "repos": {
     "0-ai-ug/cate": {
       "archived": false,
@@ -15774,6 +15774,102 @@
       ],
       "url": "https://github.com/eneskirca/nodeterm"
     },
+    "enowdev/enowx": {
+      "archived": false,
+      "bots": 0,
+      "closed_issues": 8,
+      "commits_90d": 1446,
+      "commits_all_time": 1446,
+      "contributors": 6,
+      "contributors_fetched_at": "2026-11-29T10:31:00+00:00",
+      "created_at": "2026-10-22T02:58:01Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "Cursor",
+        "Aider",
+        "OpenCode",
+        "Copilot",
+        "Goose",
+        "Cline",
+        "Qwen Code",
+        "Kiro",
+        "Git worktrees",
+        "Containers",
+        "Desktop app",
+        "Mobile",
+        "MCP"
+      ],
+      "fetched_at": "2026-11-29T10:31:00+00:00",
+      "fork": false,
+      "forks": 14,
+      "full_name": "enowdev/enowx",
+      "github_description": "Run and control every coding agent from one desktop app: Claude Code, Codex, OpenCode and more, across your Mac and servers, with GOD of Agents on top.",
+      "homepage": "https://enowx.ai",
+      "language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "share": 0.996
+        },
+        {
+          "name": "Shell",
+          "share": 0.001
+        },
+        {
+          "name": "JavaScript",
+          "share": 0.001
+        },
+        {
+          "name": "HTML",
+          "share": 0.001
+        },
+        {
+          "name": "Python",
+          "share": 0.0
+        },
+        {
+          "name": "Makefile",
+          "share": 0.0
+        },
+        {
+          "name": "Dockerfile",
+          "share": 0.0
+        }
+      ],
+      "last_commit_at": "2026-11-26T13:15:03Z",
+      "latest_release_at": "2026-11-26T14:09:11Z",
+      "latest_release_prerelease": false,
+      "latest_release_tag": "v0.7.5",
+      "license": "MIT",
+      "open_issues": 5,
+      "open_prs": 2,
+      "pushed_at": "2026-11-26T13:15:45Z",
+      "readme_found": true,
+      "releases_12m": 22,
+      "repo": "enowdev/enowx",
+      "stars": 43,
+      "top_author_share": 0.951,
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "desktop-app",
+        "developer-tools",
+        "golang",
+        "linux",
+        "macos",
+        "opencode",
+        "self-hosted",
+        "terminal",
+        "windows"
+      ],
+      "url": "https://github.com/enowdev/enowx"
+    },
     "evanzhang008/open-walnut": {
       "archived": false,
       "bots": 1,
@@ -24280,6 +24376,75 @@
       ],
       "url": "https://github.com/KnoxOps/agent-runbook"
     },
+    "kong109/workrex": {
+      "archived": false,
+      "bots": 0,
+      "closed_issues": 11,
+      "commits_90d": 697,
+      "commits_all_time": 2903,
+      "contributors": 47,
+      "contributors_fetched_at": "2026-11-29T10:14:22+00:00",
+      "created_at": "2026-11-02T20:29:54Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Git worktrees",
+        "Containers",
+        "Sandbox / VM"
+      ],
+      "fetched_at": "2026-11-29T10:14:22+00:00",
+      "fork": true,
+      "forks": 0,
+      "full_name": "kong109/workrex",
+      "github_description": "workmux for Rex: git worktrees + AI agents in Rex sessions. Fork of raine/workmux.",
+      "homepage": "https://kong109.github.io/workrex/",
+      "language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "share": 0.795
+        },
+        {
+          "name": "Python",
+          "share": 0.18
+        },
+        {
+          "name": "TypeScript",
+          "share": 0.016
+        },
+        {
+          "name": "Shell",
+          "share": 0.008
+        },
+        {
+          "name": "Lua",
+          "share": 0.001
+        },
+        {
+          "name": "Just",
+          "share": 0.001
+        },
+        {
+          "name": "Nix",
+          "share": 0.0
+        }
+      ],
+      "last_commit_at": "2026-11-23T21:54:48Z",
+      "latest_release_at": "2026-11-23T22:03:06Z",
+      "latest_release_prerelease": false,
+      "latest_release_tag": "v0.1.284-rex.1",
+      "license": "MIT",
+      "open_issues": 20,
+      "open_prs": 0,
+      "pushed_at": "2026-11-23T21:54:50Z",
+      "readme_found": true,
+      "releases_12m": 10,
+      "repo": "kong109/workrex",
+      "stars": 4,
+      "top_author_share": 0.822,
+      "topics": [],
+      "url": "https://github.com/kong109/workrex"
+    },
     "krl-gr/upcomputer": {
       "archived": false,
       "bots": 5,
@@ -25329,6 +25494,96 @@
         "vscode"
       ],
       "url": "https://github.com/LeulAria/volt"
+    },
+    "lgalabru/axel": {
+      "archived": false,
+      "bots": 0,
+      "closed_issues": 10,
+      "commits_90d": 105,
+      "commits_all_time": 169,
+      "contributors": 5,
+      "contributors_fetched_at": "2026-11-29T10:14:22+00:00",
+      "created_at": "2026-01-29T17:22:08Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode",
+        "Goose",
+        "Git worktrees",
+        "ACP"
+      ],
+      "fetched_at": "2026-11-29T10:14:22+00:00",
+      "fork": false,
+      "forks": 22,
+      "full_name": "lgalabru/axel",
+      "github_description": "Agent orchestration, designed for Rex.",
+      "homepage": "https://axel.md",
+      "language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "share": 0.844
+        },
+        {
+          "name": "TypeScript",
+          "share": 0.076
+        },
+        {
+          "name": "CSS",
+          "share": 0.044
+        },
+        {
+          "name": "MDX",
+          "share": 0.018
+        },
+        {
+          "name": "JavaScript",
+          "share": 0.012
+        },
+        {
+          "name": "Lua",
+          "share": 0.002
+        },
+        {
+          "name": "Shell",
+          "share": 0.002
+        },
+        {
+          "name": "Nix",
+          "share": 0.001
+        },
+        {
+          "name": "Python",
+          "share": 0.001
+        },
+        {
+          "name": "HTML",
+          "share": 0.0
+        }
+      ],
+      "last_commit_at": "2026-11-27T21:14:26Z",
+      "latest_release_at": "2026-11-27T21:28:43Z",
+      "latest_release_prerelease": false,
+      "latest_release_tag": "v0.3.169",
+      "license": "Apache-2.0",
+      "open_issues": 6,
+      "open_prs": 2,
+      "pushed_at": "2026-11-27T21:28:43Z",
+      "readme_found": true,
+      "releases_12m": 44,
+      "repo": "lgalabru/axel",
+      "stars": 330,
+      "top_author_share": 0.905,
+      "topics": [
+        "claude-code",
+        "codex",
+        "git",
+        "llm",
+        "worktree-manager",
+        "rex"
+      ],
+      "url": "https://github.com/lgalabru/axel"
     },
     "ling-stack-org/ling-stack": {
       "archived": false,
@@ -28058,6 +28313,67 @@
         "typescript"
       ],
       "url": "https://github.com/mjasnikovs/pi-task"
+    },
+    "mkltxo/rex-orchestrator": {
+      "archived": false,
+      "bots": 0,
+      "closed_issues": 0,
+      "commits_90d": 2,
+      "commits_all_time": 2,
+      "contributors": 1,
+      "contributors_fetched_at": "2026-11-29T10:14:22+00:00",
+      "created_at": "2026-11-11T22:02:57Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Sandbox / VM"
+      ],
+      "fetched_at": "2026-11-29T10:14:22+00:00",
+      "fork": false,
+      "forks": 1,
+      "full_name": "mkltxo/rex-orchestrator",
+      "github_description": "Let any coding agent orchestrate other coding agents (Claude Code, Codex, Grok, Gemini) in Rex panes, safely",
+      "homepage": "https://www.superlogical.com/rex",
+      "language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "share": 0.61
+        },
+        {
+          "name": "Shell",
+          "share": 0.385
+        },
+        {
+          "name": "C",
+          "share": 0.004
+        }
+      ],
+      "last_commit_at": "2026-11-11T22:28:12Z",
+      "latest_release_at": "2026-11-11T22:03:42Z",
+      "latest_release_prerelease": false,
+      "latest_release_tag": "v0.1.0",
+      "license": "MIT",
+      "open_issues": 1,
+      "open_prs": 3,
+      "pushed_at": "2026-11-12T12:00:38Z",
+      "readme_found": true,
+      "releases_12m": 1,
+      "repo": "mkltxo/rex-orchestrator",
+      "stars": 2,
+      "top_author_share": 1.0,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "macos",
+        "orchestration",
+        "rex",
+        "superlogical",
+        "terminal"
+      ],
+      "url": "https://github.com/mkltxo/rex-orchestrator"
     },
     "mnemoverse/mcp-memory-server": {
       "archived": false,
@@ -36541,6 +36857,114 @@
       ],
       "url": "https://github.com/Porabuild/Poracode"
     },
+    "portbay-app/portbay": {
+      "archived": false,
+      "bots": 1,
+      "closed_issues": 0,
+      "commits_90d": 10,
+      "commits_all_time": 268,
+      "contributors": 1,
+      "contributors_fetched_at": "2026-11-29T10:31:00+00:00",
+      "created_at": "2026-05-22T04:09:30Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "Aider",
+        "OpenCode",
+        "Copilot",
+        "Containers",
+        "Sandbox / VM",
+        "Desktop app",
+        "MCP",
+        "Kanban / task board"
+      ],
+      "fetched_at": "2026-11-29T10:31:00+00:00",
+      "fork": false,
+      "forks": 0,
+      "full_name": "portbay-app/portbay",
+      "github_description": "The open-source, container-free local dev environment manager for macOS. One Play button per project — real HTTPS .test domains, managed DNS + reverse proxy, bundled databases. Run untrusted repos in a sandbox and drive it all from your AI agent over MCP. A Laravel Herd / Valet / MAMP alternative.",
+      "homepage": "https://try.portbay.app",
+      "language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "share": 0.528
+        },
+        {
+          "name": "Svelte",
+          "share": 0.299
+        },
+        {
+          "name": "TypeScript",
+          "share": 0.118
+        },
+        {
+          "name": "Swift",
+          "share": 0.018
+        },
+        {
+          "name": "HTML",
+          "share": 0.018
+        },
+        {
+          "name": "Shell",
+          "share": 0.012
+        },
+        {
+          "name": "JavaScript",
+          "share": 0.002
+        },
+        {
+          "name": "CSS",
+          "share": 0.002
+        },
+        {
+          "name": "Python",
+          "share": 0.002
+        },
+        {
+          "name": "Vue",
+          "share": 0.001
+        }
+      ],
+      "last_commit_at": "2026-09-08T07:31:46Z",
+      "latest_release_at": "2026-10-23T19:46:08Z",
+      "latest_release_prerelease": false,
+      "latest_release_tag": "v0.1.10",
+      "license": "AGPL-3.0",
+      "open_issues": 0,
+      "open_prs": 6,
+      "pushed_at": "2026-10-23T19:46:08Z",
+      "readme_found": true,
+      "releases_12m": 10,
+      "repo": "portbay-app/portbay",
+      "stars": 2,
+      "top_author_share": 1.0,
+      "topics": [
+        "caddy",
+        "developer-tools",
+        "devtools",
+        "dns",
+        "dx",
+        "https",
+        "local-development",
+        "localhost",
+        "macos",
+        "open-source",
+        "reverse-proxy",
+        "rust",
+        "self-hosted",
+        "svelte",
+        "tauri",
+        "mcp",
+        "nodejs",
+        "php",
+        "laravel-herd-alternative",
+        "local-https"
+      ],
+      "url": "https://github.com/portbay-app/portbay"
+    },
     "powerfooi/roamgate": {
       "archived": false,
       "bots": 2,
@@ -37978,6 +38402,83 @@
       "topics": [],
       "url": "https://github.com/rcortx/kiwiq"
     },
+    "reason-machines/reason-network": {
+      "archived": false,
+      "bots": 3,
+      "closed_issues": 33,
+      "commits_90d": 309,
+      "commits_all_time": 309,
+      "contributors": 13,
+      "contributors_fetched_at": "2026-11-29T10:14:22+00:00",
+      "created_at": "2026-10-16T15:34:34Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "Cursor",
+        "OpenCode",
+        "Copilot",
+        "MCP"
+      ],
+      "fetched_at": "2026-11-29T10:14:22+00:00",
+      "fork": false,
+      "forks": 163,
+      "full_name": "reason-machines/reason-network",
+      "github_description": "Reason Network: your team's coding agents, talking to each other. The engine behind `reason network`.",
+      "homepage": "https://reasonmachines.com",
+      "language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "share": 0.827
+        },
+        {
+          "name": "Python",
+          "share": 0.155
+        },
+        {
+          "name": "PowerShell",
+          "share": 0.008
+        },
+        {
+          "name": "TypeScript",
+          "share": 0.006
+        },
+        {
+          "name": "Shell",
+          "share": 0.004
+        }
+      ],
+      "last_commit_at": "2026-11-22T08:05:14Z",
+      "latest_release_at": "2026-10-30T01:50:51Z",
+      "latest_release_prerelease": false,
+      "latest_release_tag": "v0.12.17",
+      "license": "Apache-2.0",
+      "open_issues": 18,
+      "open_prs": 47,
+      "pushed_at": "2026-11-29T02:38:19Z",
+      "readme_found": true,
+      "releases_12m": 30,
+      "repo": "reason-machines/reason-network",
+      "stars": 1830,
+      "top_author_share": 0.845,
+      "topics": [
+        "coding-agents",
+        "iroh",
+        "mcp",
+        "peer-to-peer",
+        "reason",
+        "agent-to-agent",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "grok",
+        "mcp-server",
+        "multi-agent"
+      ],
+      "url": "https://github.com/reason-machines/reason-network"
+    },
     "recailai/jockey": {
       "archived": false,
       "bots": 0,
@@ -38363,6 +38864,86 @@
         "multi-agent"
       ],
       "url": "https://github.com/requix/kiro-team"
+    },
+    "reviewstage/vespin": {
+      "archived": false,
+      "bots": 4,
+      "closed_issues": 3,
+      "commits_90d": 10093,
+      "commits_all_time": 10632,
+      "contributors": 3,
+      "contributors_fetched_at": "2026-11-29T10:14:22+00:00",
+      "created_at": "2026-08-10T22:36:43Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Web UI",
+        "Kanban / task board"
+      ],
+      "fetched_at": "2026-11-29T10:14:22+00:00",
+      "fork": false,
+      "forks": 9,
+      "full_name": "ReviewStage/vespin",
+      "github_description": "An inbox for your coding agents.",
+      "homepage": "https://vespin.dev",
+      "language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "share": 0.951
+        },
+        {
+          "name": "PLpgSQL",
+          "share": 0.015
+        },
+        {
+          "name": "CSS",
+          "share": 0.012
+        },
+        {
+          "name": "Swift",
+          "share": 0.009
+        },
+        {
+          "name": "JavaScript",
+          "share": 0.005
+        },
+        {
+          "name": "MDX",
+          "share": 0.003
+        },
+        {
+          "name": "Shell",
+          "share": 0.003
+        },
+        {
+          "name": "HTML",
+          "share": 0.002
+        },
+        {
+          "name": "Python",
+          "share": 0.0
+        },
+        {
+          "name": "Ruby",
+          "share": 0.0
+        }
+      ],
+      "last_commit_at": "2026-11-29T09:41:42Z",
+      "latest_release_at": "2026-11-27T22:03:53Z",
+      "latest_release_prerelease": false,
+      "latest_release_tag": "v0.45.0",
+      "license": "Apache-2.0",
+      "open_issues": 2,
+      "open_prs": 108,
+      "pushed_at": "2026-11-29T10:13:55Z",
+      "readme_found": true,
+      "releases_12m": 80,
+      "repo": "ReviewStage/vespin",
+      "stars": 85,
+      "top_author_share": 0.641,
+      "topics": [],
+      "url": "https://github.com/ReviewStage/vespin"
     },
     "rightnow-ai/openfang": {
       "archived": false,
@@ -49179,6 +49760,94 @@
         "tinyclaw"
       ],
       "url": "https://github.com/warengonzaga/tinyclaw"
+    },
+    "warpdotdev/warp": {
+      "archived": false,
+      "bots": 8,
+      "closed_issues": 7166,
+      "commits_90d": 475,
+      "commits_all_time": 2746,
+      "contributors": 166,
+      "contributors_fetched_at": "2026-11-29T10:28:25+00:00",
+      "created_at": "2021-07-08T18:48:08Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI"
+      ],
+      "fetched_at": "2026-11-29T10:28:25+00:00",
+      "fork": false,
+      "forks": 5803,
+      "full_name": "warpdotdev/warp",
+      "github_description": "Warp is an agentic development environment, born out of the terminal.",
+      "homepage": "https://warp.dev",
+      "language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "share": 0.983
+        },
+        {
+          "name": "Shell",
+          "share": 0.007
+        },
+        {
+          "name": "Python",
+          "share": 0.004
+        },
+        {
+          "name": "Objective-C",
+          "share": 0.002
+        },
+        {
+          "name": "PowerShell",
+          "share": 0.001
+        },
+        {
+          "name": "HTML",
+          "share": 0.001
+        },
+        {
+          "name": "JavaScript",
+          "share": 0.0
+        },
+        {
+          "name": "Inno Setup",
+          "share": 0.0
+        },
+        {
+          "name": "Tree-sitter Query",
+          "share": 0.0
+        },
+        {
+          "name": "WGSL",
+          "share": 0.0
+        }
+      ],
+      "last_commit_at": "2026-11-28T19:53:35Z",
+      "latest_release_at": "2026-06-09T19:54:42Z",
+      "latest_release_prerelease": true,
+      "latest_release_tag": "v0.2026.06.09.19.54.dev_00",
+      "license": "AGPL-3.0",
+      "open_issues": 4064,
+      "open_prs": 1542,
+      "pushed_at": "2026-11-28T21:40:33Z",
+      "readme_found": true,
+      "releases_12m": 55,
+      "repo": "warpdotdev/warp",
+      "stars": 66170,
+      "top_author_share": 0.099,
+      "topics": [
+        "rust",
+        "linux",
+        "macos",
+        "terminal",
+        "bash",
+        "zsh",
+        "wasm",
+        "shell"
+      ],
+      "url": "https://github.com/warpdotdev/warp"
     },
     "waskosky/agent-cli-farm": {
       "archived": false,

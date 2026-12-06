@@ -32,19 +32,20 @@
 'use strict';
 const catalog=JSON.parse(document.getElementById('catalog').textContent);
 const projects=catalog.projects, selected=new Set(), pageSize=20;
+for(const p of projects)p.key=p.repo||p.id;
 let page=0, volume='';
 const el=id=>document.getElementById(id);
 function node(tag,text){const n=document.createElement(tag);if(text!=null)n.textContent=text;return n}
-function link(p){const a=node('a',p.name);a.href='https://github.com/'+p.repo;return a}
+function link(p){const a=node('a',p.name);a.href=p.url||'https://github.com/'+p.repo;return a}
 function fill(id,options){el(id).add(new Option('All',''));for(const [v,label] of options)el(id).add(new Option(label,v))}
 fill('category',Object.entries(catalog.categories));
 for(const key of ['status','language','feature']){
  const values=key==='feature'?projects.flatMap(p=>p.features||[]):projects.map(p=>p[key]);
  fill(key,[...new Set(values.filter(Boolean))].sort().map(v=>[v,v]));
 }
-el('snapshot').textContent=projects.length+' indexed projects · Metrics collected '+catalog.snapshot+' (UTC)';
+el('snapshot').textContent=projects.length+' indexed projects · Repository metrics collected '+catalog.snapshot+' (UTC)';
 function showComparison(){
- const picks=projects.filter(p=>selected.has(p.repo)),table=node('table'),head=node('tr');
+ const picks=projects.filter(p=>selected.has(p.key)),table=node('table'),head=node('tr');
  el('shortlist').hidden=!picks.length;
  head.append(node('th','Measure'));
  for(const p of picks){const th=node('th');th.append(link(p));head.append(th)}table.append(head);
@@ -62,7 +63,7 @@ function showComparison(){
  }
  el('comparison').replaceChildren(table);
 }
-const colors={Active:'#cef57e',Recent:'#61c7ad',Slow:'#85a7ee',Stale:'#cc9ae1',Archived:'#f3b274',Unavailable:'#a5aaa7','Not fetched':'#e4e8e6'};
+const colors={Active:'#cef57e',Recent:'#61c7ad',Slow:'#85a7ee',Stale:'#cc9ae1',Archived:'#f3b274',Unavailable:'#a5aaa7','Closed source':'#d8b46f','Not fetched':'#e4e8e6'};
 const taskNames={terminal:'Terminal',desktop:'Desktop & web',swarms:'Agent swarms',loops:'Loop runners',tasks:'Task runners',infra:'Infrastructure',assistants:'Assistants',resting:'Resting',adjacent:'Agent SDKs'};
 const ranges=['0','1–9','10–99','100–999','1k+','Unknown'];
 function bucket(n){
@@ -83,7 +84,7 @@ function matches(p,f,omit){
  }
  if(f.feature&&!(p.features||[]).includes(f.feature))return false;
  if(omit!=='volume'&&f.volume&&bucket(p.commits_90d)!==f.volume)return false;
- return !f.search||[p.repo,p.name,p.description,...(p.features||[])].join(' ').toLowerCase().includes(f.search);
+ return !f.search||[p.repo,p.id,p.name,p.description,...(p.features||[])].join(' ').toLowerCase().includes(f.search);
 }
 function frequencies(rows,key){
  const counts=new Map();
@@ -143,14 +144,14 @@ function draw(){
  const hits=projects.filter(p=>matches(p,f));charts(f);
  projectMap.render(projects.filter(p=>matches(p,f,'map')));drawMaintenance(hits);
  hits.sort((a,b)=>{if(order==='last_commit_at'){const diff=(b[order]||'').localeCompare(a[order]||'');if(diff)return diff}
- else if(order!=='name'){const diff=(b[order]??-1)-(a[order]??-1);if(diff)return diff}return a.name.localeCompare(b.name)||a.repo.localeCompare(b.repo)});
+ else if(order!=='name'){const diff=(b[order]??-1)-(a[order]??-1);if(diff)return diff}return a.name.localeCompare(b.name)||(a.key||'').localeCompare(b.key||'')});
  const pages=Math.ceil(hits.length/pageSize);page=Math.min(page,Math.max(0,pages-1));
  el('count').textContent=hits.length+' matching project'+(hits.length===1?'':'s');el('rows').replaceChildren();
  for(const p of hits.slice(page*pageSize,(page+1)*pageSize)){
   const tr=node('tr'),name=node('td');name.append(link(p),node('small',p.description));tr.append(name);
   for(const [label,val] of [['Activity',p.status],['Language',p.language],['Stars',p.stars?.toLocaleString('en-US')]]){const td=node('td',val||'—');td.dataset.label=label;tr.append(td)}
-  const td=node('td'),on=selected.has(p.repo),btn=node('button',on?'Remove':'Compare');btn.setAttribute('aria-label',(on?'Remove ':'Compare ')+p.name);btn.setAttribute('aria-pressed',on);btn.disabled=!on&&selected.size>=4;
-  btn.onclick=()=>{if(on)selected.delete(p.repo);else selected.add(p.repo);draw();[...el('rows').querySelectorAll('button')].find(b=>b.dataset.repo===p.repo)?.focus()};btn.dataset.repo=p.repo;const inspect=node('button','Inspect');inspect.onclick=()=>inspectProject(p);
+  const td=node('td'),on=selected.has(p.key),btn=node('button',on?'Remove':'Compare');btn.setAttribute('aria-label',(on?'Remove ':'Compare ')+p.name);btn.setAttribute('aria-pressed',on);btn.disabled=!on&&selected.size>=4;
+  btn.onclick=()=>{if(on)selected.delete(p.key);else selected.add(p.key);draw();[...el('rows').querySelectorAll('button')].find(b=>b.dataset.repo===p.key)?.focus()};btn.dataset.repo=p.key;const inspect=node('button','Inspect');inspect.onclick=()=>inspectProject(p);
   const actions=node('div');actions.className='row-actions';actions.append(btn,inspect);td.append(actions);tr.append(td);el('rows').append(tr);
  }
  el('page').textContent=pages?'Page '+(page+1)+' of '+pages:'No matches. Try removing a filter.';
