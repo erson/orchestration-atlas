@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:46:46+00:00",
+  "generated_at": "2026-12-07T15:52:00+00:00",
   "repos": {
     "0-ai-ug/cate": {
       "archived": false,
@@ -1159,9 +1159,9 @@
     "abilityai/trinity": {
       "archived": false,
       "bots": 1,
-      "closed_issues": 1550,
-      "commits_90d": 32,
-      "commits_all_time": 1679,
+      "closed_issues": 1562,
+      "commits_90d": 29,
+      "commits_all_time": 1681,
       "contributors": 10,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-12-10T19:58:27Z",
@@ -1175,9 +1175,9 @@
         "A2A",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 164,
+      "forks": 167,
       "full_name": "Abilityai/trinity",
       "github_description": "Self-hosted AI Agents Platform for AI Native companies. Claude Code, Codex, Gemini, OpenCode agents. Apache 2.0.  ",
       "homepage": "https://www.ability.ai/trinity",
@@ -1224,18 +1224,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-17T15:20:56Z",
-      "latest_release_at": "2026-11-17T13:47:42Z",
+      "last_commit_at": "2026-12-05T10:50:32Z",
+      "latest_release_at": "2026-12-05T11:25:30Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v1.0.5",
+      "latest_release_tag": "v1.0.6",
       "license": "Apache-2.0",
-      "open_issues": 642,
-      "open_prs": 60,
-      "pushed_at": "2026-11-30T14:47:17Z",
+      "open_issues": 687,
+      "open_prs": 82,
+      "pushed_at": "2026-12-07T14:56:22Z",
       "readme_found": true,
-      "releases_12m": 20,
+      "releases_12m": 22,
       "repo": "Abilityai/trinity",
-      "stars": 821,
+      "stars": 836,
       "top_author_share": 0.582,
       "topics": [
         "agent-orchestration",
@@ -1555,8 +1555,8 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 13,
-      "commits_90d": 17,
-      "commits_all_time": 17,
+      "commits_90d": 24,
+      "commits_all_time": 24,
       "contributors": 1,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-09-30T08:39:30Z",
@@ -1566,9 +1566,9 @@
         "Containers",
         "Desktop app"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 63,
+      "forks": 68,
       "full_name": "AFK-surf/Comma",
       "github_description": "Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.",
       "homepage": "https://comma.surf",
@@ -1576,23 +1576,23 @@
       "languages": [
         {
           "name": "Elixir",
-          "share": 0.451
+          "share": 0.47
         },
         {
           "name": "TypeScript",
-          "share": 0.337
+          "share": 0.323
         },
         {
           "name": "Swift",
-          "share": 0.053
+          "share": 0.054
         },
         {
           "name": "Kotlin",
-          "share": 0.048
+          "share": 0.047
         },
         {
           "name": "Lean",
-          "share": 0.038
+          "share": 0.034
         },
         {
           "name": "Go",
@@ -1604,29 +1604,29 @@
         },
         {
           "name": "Rust",
-          "share": 0.011
-        },
-        {
-          "name": "Java",
           "share": 0.01
         },
         {
+          "name": "Java",
+          "share": 0.009
+        },
+        {
           "name": "C",
-          "share": 0.008
+          "share": 0.009
         }
       ],
-      "last_commit_at": "2026-11-30T08:54:43Z",
+      "last_commit_at": "2026-12-06T18:42:31Z",
       "latest_release_at": "2026-11-30T08:54:50Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "android-v0.2.0-312",
       "license": "AGPL-3.0",
-      "open_issues": 13,
-      "open_prs": 1,
-      "pushed_at": "2026-11-30T08:54:45Z",
+      "open_issues": 14,
+      "open_prs": 2,
+      "pushed_at": "2026-12-06T18:42:35Z",
       "readme_found": true,
       "releases_12m": 4,
       "repo": "AFK-surf/Comma",
-      "stars": 768,
+      "stars": 821,
       "top_author_share": 1.0,
       "topics": [
         "agent",
@@ -1728,8 +1728,8 @@
       "archived": false,
       "bots": 2,
       "closed_issues": 255,
-      "commits_90d": 271,
-      "commits_all_time": 1901,
+      "commits_90d": 262,
+      "commits_all_time": 1906,
       "contributors": 68,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-11-05T02:04:44Z",
@@ -1738,15 +1738,13 @@
         "Codex",
         "Gemini CLI",
         "Cursor",
-        "Aider",
         "OpenCode",
         "Containers",
-        "MCP",
-        "Scheduled runs"
+        "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 453,
+      "forks": 461,
       "full_name": "Agent-Field/agentfield",
       "github_description": "Build, run and scale AI agents like API and microservices",
       "homepage": "http://www.agentfield.ai",
@@ -1793,18 +1791,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-27T18:55:04Z",
-      "latest_release_at": "2026-11-27T19:00:52Z",
-      "latest_release_prerelease": false,
-      "latest_release_tag": "v0.1.147",
+      "last_commit_at": "2026-12-03T18:45:26Z",
+      "latest_release_at": "2026-12-03T18:52:35Z",
+      "latest_release_prerelease": true,
+      "latest_release_tag": "v0.1.148-rc.1",
       "license": "Apache-2.0",
-      "open_issues": 32,
-      "open_prs": 21,
-      "pushed_at": "2026-11-27T18:55:08Z",
+      "open_issues": 36,
+      "open_prs": 22,
+      "pushed_at": "2026-12-07T15:43:08Z",
       "readme_found": true,
-      "releases_12m": 664,
+      "releases_12m": 650,
       "repo": "Agent-Field/agentfield",
-      "stars": 2673,
+      "stars": 2693,
       "top_author_share": 0.401,
       "topics": [
         "agent",
@@ -1833,9 +1831,9 @@
     "agent-field/codeaf": {
       "archived": false,
       "bots": 0,
-      "closed_issues": 561,
-      "commits_90d": 861,
-      "commits_all_time": 3283,
+      "closed_issues": 568,
+      "commits_90d": 656,
+      "commits_all_time": 3301,
       "contributors": 13,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-08-05T16:00:07Z",
@@ -1851,9 +1849,9 @@
         "Web UI",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 100,
+      "forks": 114,
       "full_name": "Agent-Field/CodeAF",
       "github_description": "Open-Source Software factory for Open Models",
       "homepage": "agentfield.ai/codeaf",
@@ -1861,7 +1859,7 @@
       "languages": [
         {
           "name": "Go",
-          "share": 0.97
+          "share": 0.972
         },
         {
           "name": "JavaScript",
@@ -1869,7 +1867,7 @@
         },
         {
           "name": "Python",
-          "share": 0.01
+          "share": 0.009
         },
         {
           "name": "Shell",
@@ -1896,18 +1894,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T15:14:38Z",
-      "latest_release_at": "2026-11-30T15:38:24Z",
+      "last_commit_at": "2026-12-07T15:35:47Z",
+      "latest_release_at": "2026-12-07T15:32:36Z",
       "latest_release_prerelease": true,
-      "latest_release_tag": "dev-20261130-7a27222525b2",
+      "latest_release_tag": "dev-20261207-4fef3d48cb23",
       "license": "Apache-2.0",
       "open_issues": 325,
-      "open_prs": 23,
-      "pushed_at": "2026-11-30T15:38:55Z",
+      "open_prs": 24,
+      "pushed_at": "2026-12-07T15:47:11Z",
       "readme_found": true,
       "releases_12m": 113,
       "repo": "Agent-Field/CodeAF",
-      "stars": 857,
+      "stars": 905,
       "top_author_share": 0.871,
       "topics": [
         "agent-fleet",
@@ -1936,7 +1934,7 @@
     "agent-field/swe-af": {
       "archived": false,
       "bots": 0,
-      "closed_issues": 48,
+      "closed_issues": 49,
       "commits_90d": 104,
       "commits_all_time": 337,
       "contributors": 16,
@@ -1951,9 +1949,9 @@
         "Containers",
         "Sandbox / VM"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 186,
+      "forks": 188,
       "full_name": "Agent-Field/SWE-AF",
       "github_description": "Autonomous software engineering fleet of AI agents for production-grade PRs on AgentField: plan, code, test, and ship.",
       "homepage": "https://agentfield.ai/",
@@ -1988,7 +1986,7 @@
       "readme_found": true,
       "releases_12m": 0,
       "repo": "Agent-Field/SWE-AF",
-      "stars": 1142,
+      "stars": 1150,
       "top_author_share": 0.569,
       "topics": [
         "agent-factory",
@@ -3666,8 +3664,8 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 1,
-      "commits_90d": 249,
-      "commits_all_time": 768,
+      "commits_90d": 301,
+      "commits_all_time": 920,
       "contributors": 1,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-06-07T17:18:41Z",
@@ -3677,7 +3675,7 @@
         "Sandbox / VM",
         "TUI"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 15,
       "full_name": "AgwaB/pi-workflow",
@@ -3687,23 +3685,35 @@
       "languages": [
         {
           "name": "JavaScript",
-          "share": 0.564
+          "share": 0.545
         },
         {
           "name": "TypeScript",
-          "share": 0.436
+          "share": 0.454
+        },
+        {
+          "name": "Python",
+          "share": 0.001
+        },
+        {
+          "name": "Shell",
+          "share": 0.0
+        },
+        {
+          "name": "C",
+          "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-11T16:19:45Z",
-      "latest_release_at": "2026-11-11T17:16:03Z",
+      "last_commit_at": "2026-12-04T14:35:22Z",
+      "latest_release_at": "2026-12-04T17:09:15Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.17.0",
+      "latest_release_tag": "v0.18.0",
       "license": "MIT",
       "open_issues": 3,
       "open_prs": 1,
-      "pushed_at": "2026-11-11T16:48:40Z",
+      "pushed_at": "2026-12-04T16:18:38Z",
       "readme_found": true,
-      "releases_12m": 37,
+      "releases_12m": 38,
       "repo": "AgwaB/pi-workflow",
       "stars": 391,
       "top_author_share": 1.0,
@@ -4132,7 +4142,7 @@
         "MCP",
         "ACP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 0,
       "full_name": "Alekla0126/alchemist-coder",
@@ -4163,8 +4173,8 @@
       "latest_release_tag": "v1.3.9",
       "license": "AGPL-3.0",
       "open_issues": 5,
-      "open_prs": 1,
-      "pushed_at": "2026-11-04T04:53:48Z",
+      "open_prs": 2,
+      "pushed_at": "2026-12-02T03:49:58Z",
       "readme_found": true,
       "releases_12m": 24,
       "repo": "Alekla0126/alchemist-coder",
@@ -4494,7 +4504,7 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 1,
-      "commits_90d": 496,
+      "commits_90d": 182,
       "commits_all_time": 1342,
       "contributors": 2,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -4511,7 +4521,7 @@
         "Desktop app",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 3,
       "full_name": "AliHamzaAzam/repomon",
@@ -4567,7 +4577,7 @@
       "license": "Apache-2.0",
       "open_issues": 2,
       "open_prs": 1,
-      "pushed_at": "2026-11-29T00:46:14Z",
+      "pushed_at": "2026-12-07T14:34:20Z",
       "readme_found": true,
       "releases_12m": 28,
       "repo": "AliHamzaAzam/repomon",
@@ -4701,26 +4711,28 @@
     "altans/collie": {
       "archived": false,
       "bots": 2,
-      "closed_issues": 308,
-      "commits_90d": 7093,
-      "commits_all_time": 8052,
+      "closed_issues": 321,
+      "commits_90d": 7243,
+      "commits_all_time": 8472,
       "contributors": 102,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-06-28T21:30:25Z",
       "features": [
         "Claude Code",
         "Codex",
+        "Gemini CLI",
         "OpenCode",
         "Git worktrees",
         "tmux",
         "Sandbox / VM",
         "TUI",
         "Web UI",
-        "Mobile"
+        "Mobile",
+        "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 226,
+      "forks": 224,
       "full_name": "AltanS/collie",
       "github_description": "Herdr and Rex mobile app for Android and iPhone. ColliePWA shows Claude Code, Codex, OpenCode or pi on your phone: read the chat or the screen, reply by text or voice, get push alerts. Self-hosted PWA, no account, no app store. Herdr is fully supported; Rex, tmux and zellij are experimental.",
       "homepage": "https://colliepwa.dev/",
@@ -4728,7 +4740,7 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.989
+          "share": 0.99
         },
         {
           "name": "Shell",
@@ -4759,18 +4771,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-28T23:10:19Z",
-      "latest_release_at": "2026-11-29T00:12:33Z",
-      "latest_release_prerelease": true,
-      "latest_release_tag": "v1.31.0-edge.2",
+      "last_commit_at": "2026-12-07T08:35:33Z",
+      "latest_release_at": "2026-12-06T22:07:44Z",
+      "latest_release_prerelease": false,
+      "latest_release_tag": "v1.32.0",
       "license": "MIT",
-      "open_issues": 17,
-      "open_prs": 16,
-      "pushed_at": "2026-11-29T00:08:59Z",
+      "open_issues": 16,
+      "open_prs": 9,
+      "pushed_at": "2026-12-07T08:35:33Z",
       "readme_found": true,
-      "releases_12m": 171,
+      "releases_12m": 175,
       "repo": "AltanS/collie",
-      "stars": 1729,
+      "stars": 1743,
       "top_author_share": 0.903,
       "topics": [
         "herdr",
@@ -4987,8 +4999,8 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 21,
-      "commits_90d": 21,
-      "commits_all_time": 65,
+      "commits_90d": 22,
+      "commits_all_time": 66,
       "contributors": 16,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-08-04T04:30:58Z",
@@ -5000,9 +5012,9 @@
         "Web UI",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 198,
+      "forks": 200,
       "full_name": "AMAP-ML/LongHorizon-Harness",
       "github_description": "The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods while preserving task state and making reliable progress on complex workflows. Features fresh-context execution, durable verified state, independent auditing, recoverable progress, and native Claude Code / Codex / OpenClaw integration.",
       "homepage": "https://lh-harness.pages.dev",
@@ -5041,18 +5053,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-11T09:40:18Z",
+      "last_commit_at": "2026-12-01T07:50:13Z",
       "latest_release_at": "2026-10-21T03:30:46Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v0.1.8",
       "license": "MIT",
       "open_issues": 12,
-      "open_prs": 11,
-      "pushed_at": "2026-11-11T09:40:18Z",
+      "open_prs": 12,
+      "pushed_at": "2026-12-01T07:50:15Z",
       "readme_found": true,
       "releases_12m": 9,
       "repo": "AMAP-ML/LongHorizon-Harness",
-      "stars": 1901,
+      "stars": 1918,
       "top_author_share": 0.349,
       "topics": [
         "agent",
@@ -5295,7 +5307,7 @@
         "Cursor",
         "Git worktrees"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 92,
       "full_name": "AnandChowdhary/continuous-claude",
@@ -5321,9 +5333,9 @@
       "open_prs": 0,
       "pushed_at": "2026-10-29T08:08:09Z",
       "readme_found": true,
-      "releases_12m": 29,
+      "releases_12m": 28,
       "repo": "AnandChowdhary/continuous-claude",
-      "stars": 1388,
+      "stars": 1386,
       "top_author_share": 0.992,
       "topics": [
         "ai",
@@ -5424,7 +5436,7 @@
     "andymik90/aperant": {
       "archived": false,
       "bots": 1,
-      "closed_issues": 683,
+      "closed_issues": 684,
       "commits_90d": 0,
       "commits_all_time": 1106,
       "contributors": 23,
@@ -5437,9 +5449,9 @@
         "Desktop app",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 1877,
+      "forks": 1874,
       "full_name": "AndyMik90/Aperant",
       "github_description": "Autonomous multi-session AI coding",
       "homepage": "https://aperant.com",
@@ -5472,7 +5484,7 @@
       "latest_release_tag": "v2.8.0-beta.6",
       "license": "AGPL-3.0",
       "open_issues": 16,
-      "open_prs": 2,
+      "open_prs": 0,
       "pushed_at": "2026-06-14T08:27:00Z",
       "readme_found": true,
       "releases_12m": 37,
@@ -5894,7 +5906,7 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 10,
-      "commits_90d": 120,
+      "commits_90d": 104,
       "commits_all_time": 177,
       "contributors": 22,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -5906,9 +5918,9 @@
         "MCP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 347,
+      "forks": 351,
       "full_name": "ApodexAI/FrontierAgent",
       "github_description": "🧩 FrontierAgent, our agent framework, open-sourced alongside it — native command-line TUI, ReAct and Agent Team modes, one command on macOS and Linux, no preinstall, no hard Docker dependency.",
       "homepage": "https://www.apodex.ai",
@@ -5942,12 +5954,12 @@
       "last_commit_at": "2026-11-17T06:29:25Z",
       "license": "Apache-2.0",
       "open_issues": 5,
-      "open_prs": 10,
-      "pushed_at": "2026-11-30T14:21:31Z",
+      "open_prs": 12,
+      "pushed_at": "2026-12-07T14:21:06Z",
       "readme_found": true,
       "releases_12m": 0,
       "repo": "ApodexAI/FrontierAgent",
-      "stars": 5453,
+      "stars": 5458,
       "top_author_share": 0.553,
       "topics": [
         "agent-orchestration",
@@ -6347,9 +6359,9 @@
         "tmux",
         "TUI"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 76,
+      "forks": 75,
       "full_name": "Ataraxy-Labs/opensessions",
       "github_description": "tmux sidebar for coding agents — Amp, Claude Code, Codex, OpenCode. Per-thread markers, local HTTP API, live session state.",
       "homepage": "https://ataraxy-labs.com/#opensessions",
@@ -6383,7 +6395,7 @@
       "readme_found": true,
       "releases_12m": 1,
       "repo": "Ataraxy-Labs/opensessions",
-      "stars": 1245,
+      "stars": 1246,
       "top_author_share": 0.55,
       "topics": [
         "tmux",
@@ -6511,9 +6523,9 @@
         "Desktop app",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 584,
+      "forks": 583,
       "full_name": "AutoMaker-Org/automaker",
       "github_description": "",
       "homepage": "https://automaker.app/",
@@ -6555,7 +6567,7 @@
       "readme_found": true,
       "releases_12m": 29,
       "repo": "AutoMaker-Org/automaker",
-      "stars": 3223,
+      "stars": 3221,
       "top_author_share": 0.4,
       "topics": [],
       "url": "https://github.com/AutoMaker-Org/automaker"
@@ -6671,7 +6683,7 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 1,
-      "commits_90d": 11,
+      "commits_90d": 5,
       "commits_all_time": 76,
       "contributors": 2,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -6682,7 +6694,7 @@
         "Containers",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 5,
       "full_name": "AutoResearch-Factory/Agon",
@@ -6703,7 +6715,7 @@
       "readme_found": true,
       "releases_12m": 0,
       "repo": "AutoResearch-Factory/Agon",
-      "stars": 57,
+      "stars": 58,
       "top_author_share": 0.895,
       "topics": [
         "agent-orchestration",
@@ -7516,7 +7528,7 @@
         "IDE extension",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 1039,
       "full_name": "BeehiveInnovations/pal-mcp-server",
@@ -7547,12 +7559,12 @@
       "latest_release_tag": "v9.8.2",
       "license": "NOASSERTION",
       "open_issues": 78,
-      "open_prs": 77,
+      "open_prs": 80,
       "pushed_at": "2026-11-23T06:46:29Z",
       "readme_found": true,
-      "releases_12m": 7,
+      "releases_12m": 6,
       "repo": "BeehiveInnovations/pal-mcp-server",
-      "stars": 11867,
+      "stars": 11887,
       "top_author_share": 0.764,
       "topics": [],
       "url": "https://github.com/BeehiveInnovations/pal-mcp-server"
@@ -7561,8 +7573,8 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 20,
-      "commits_90d": 1618,
-      "commits_all_time": 3584,
+      "commits_90d": 1459,
+      "commits_all_time": 3595,
       "contributors": 9,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-06-17T07:33:04Z",
@@ -7576,9 +7588,9 @@
         "Web UI",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 42,
+      "forks": 43,
       "full_name": "BennyKok/omg.dev",
       "github_description": "omg.dev — Remote control for claude, codex, cursor, opencode, pi, grok, jcode with mobile client",
       "homepage": "https://omg.dev",
@@ -7613,14 +7625,14 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T11:51:51Z",
+      "last_commit_at": "2026-12-06T20:03:45Z",
       "latest_release_at": "2026-11-28T09:21:40Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v0.7.14",
       "license": "MIT",
       "open_issues": 1,
       "open_prs": 0,
-      "pushed_at": "2026-11-30T11:51:54Z",
+      "pushed_at": "2026-12-06T20:03:45Z",
       "readme_found": true,
       "releases_12m": 800,
       "repo": "BennyKok/omg.dev",
@@ -7893,9 +7905,9 @@
     "bloopai/vibe-kanban": {
       "archived": false,
       "bots": 0,
-      "closed_issues": 511,
-      "commits_90d": 34,
-      "commits_all_time": 2104,
+      "closed_issues": 550,
+      "commits_90d": 43,
+      "commits_all_time": 2113,
       "contributors": 66,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-06-14T19:10:21Z",
@@ -7914,9 +7926,9 @@
         "MCP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 3074,
+      "forks": 3078,
       "full_name": "BloopAI/vibe-kanban",
       "github_description": "Get 10X more out of Claude Code, Codex or any coding agent",
       "homepage": "https://www.vibekanban.com/",
@@ -7959,18 +7971,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T07:54:50Z",
-      "latest_release_at": "2026-11-29T09:12:56Z",
+      "last_commit_at": "2026-12-05T10:39:51Z",
+      "latest_release_at": "2026-12-05T09:47:15Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.1.47.1795936102",
+      "latest_release_tag": "v0.1.48.1796459290",
       "license": "Apache-2.0",
-      "open_issues": 377,
-      "open_prs": 146,
-      "pushed_at": "2026-11-30T07:54:53Z",
+      "open_issues": 338,
+      "open_prs": 134,
+      "pushed_at": "2026-12-05T10:39:54Z",
       "readme_found": true,
-      "releases_12m": 159,
+      "releases_12m": 154,
       "repo": "BloopAI/vibe-kanban",
-      "stars": 28861,
+      "stars": 28931,
       "top_author_share": 0.465,
       "topics": [
         "agent",
@@ -8229,8 +8241,8 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 9,
-      "commits_90d": 101,
-      "commits_all_time": 101,
+      "commits_90d": 108,
+      "commits_all_time": 108,
       "contributors": 1,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-10-20T10:04:03Z",
@@ -8240,9 +8252,10 @@
         "Cursor",
         "Git worktrees",
         "Sandbox / VM",
-        "Desktop app"
+        "Desktop app",
+        "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 1,
       "full_name": "Breadstick-Crumbs/fanout",
@@ -8255,14 +8268,14 @@
           "share": 1.0
         }
       ],
-      "last_commit_at": "2026-11-26T05:25:38Z",
+      "last_commit_at": "2026-12-04T07:24:08Z",
       "latest_release_at": "2026-10-25T08:14:03Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v0.18.0",
       "license": "MIT",
       "open_issues": 0,
-      "open_prs": 1,
-      "pushed_at": "2026-11-26T05:25:42Z",
+      "open_prs": 0,
+      "pushed_at": "2026-12-04T07:24:08Z",
       "readme_found": true,
       "releases_12m": 1,
       "repo": "Breadstick-Crumbs/fanout",
@@ -8809,8 +8822,8 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 106,
-      "commits_90d": 971,
-      "commits_all_time": 1099,
+      "commits_90d": 1034,
+      "commits_all_time": 1162,
       "contributors": 2,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-02-15T03:41:39Z",
@@ -8827,7 +8840,7 @@
         "ACP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 3,
       "full_name": "CaffeinatedSoftwareLLC/agora",
@@ -8837,19 +8850,19 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.912
+          "share": 0.914
         },
         {
           "name": "Shell",
-          "share": 0.043
+          "share": 0.042
         },
         {
           "name": "PowerShell",
-          "share": 0.011
+          "share": 0.01
         },
         {
           "name": "JavaScript",
-          "share": 0.009
+          "share": 0.01
         },
         {
           "name": "Java",
@@ -8861,7 +8874,7 @@
         },
         {
           "name": "PLpgSQL",
-          "share": 0.005
+          "share": 0.004
         },
         {
           "name": "Swift",
@@ -8876,16 +8889,16 @@
           "share": 0.001
         }
       ],
-      "last_commit_at": "2026-11-26T02:31:03Z",
-      "latest_release_at": "2026-11-24T20:50:24Z",
-      "latest_release_prerelease": false,
-      "latest_release_tag": "v0.4.5",
+      "last_commit_at": "2026-12-05T19:51:05Z",
+      "latest_release_at": "2026-12-03T23:50:22Z",
+      "latest_release_prerelease": true,
+      "latest_release_tag": "agora-edge",
       "license": "AGPL-3.0",
-      "open_issues": 9,
-      "open_prs": 21,
-      "pushed_at": "2026-11-28T14:44:03Z",
+      "open_issues": 11,
+      "open_prs": 27,
+      "pushed_at": "2026-12-06T20:51:41Z",
       "readme_found": true,
-      "releases_12m": 22,
+      "releases_12m": 23,
       "repo": "CaffeinatedSoftwareLLC/agora",
       "stars": 6,
       "top_author_share": 0.985,
@@ -9135,7 +9148,7 @@
         "Kanban / task board",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 7,
       "full_name": "CelaenoIndustry/OpenSepia",
@@ -9548,7 +9561,7 @@
         "Kanban / task board",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 60,
       "full_name": "Charlie85270/Dorothy",
@@ -9690,7 +9703,7 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 43,
-      "commits_90d": 178,
+      "commits_90d": 131,
       "commits_all_time": 1014,
       "contributors": 8,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -9704,9 +9717,9 @@
         "MCP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 112,
+      "forks": 113,
       "full_name": "Chorus-AIDLC/Chorus",
       "github_description": "The Agent Harness for AI-Human Collaboration, inspired by the AI-DLC (AI-Driven Development Lifecycle)",
       "homepage": "https://chorus-ai.dev/",
@@ -9756,7 +9769,7 @@
       "readme_found": true,
       "releases_12m": 65,
       "repo": "Chorus-AIDLC/Chorus",
-      "stars": 1239,
+      "stars": 1241,
       "top_author_share": 0.917,
       "topics": [
         "ai-agents",
@@ -10768,14 +10781,14 @@
       "bots": 1,
       "closed_issues": 0,
       "commits_90d": 124,
-      "commits_all_time": 230,
+      "commits_all_time": 235,
       "contributors": 6,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-09-26T13:16:48Z",
       "features": [
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 0,
       "full_name": "Cognipeer/agent-sdk",
@@ -10800,16 +10813,16 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-24T06:57:49Z",
-      "latest_release_at": "2026-11-24T07:04:07Z",
+      "last_commit_at": "2026-12-06T11:03:55Z",
+      "latest_release_at": "2026-12-06T11:11:01Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.27.0",
+      "latest_release_tag": "v0.28.0",
       "license": "MIT",
       "open_issues": 1,
-      "open_prs": 1,
-      "pushed_at": "2026-11-24T14:00:25Z",
+      "open_prs": 2,
+      "pushed_at": "2026-12-06T11:11:00Z",
       "readme_found": true,
-      "releases_12m": 27,
+      "releases_12m": 28,
       "repo": "Cognipeer/agent-sdk",
       "stars": 7,
       "top_author_share": 0.807,
@@ -11011,7 +11024,7 @@
         "Web UI",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 9,
       "full_name": "CompanyHelm/companyhelm",
@@ -11234,7 +11247,7 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 5,
-      "commits_90d": 126,
+      "commits_90d": 78,
       "commits_all_time": 265,
       "contributors": 8,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -11250,9 +11263,9 @@
         "Sandbox / VM",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 190,
+      "forks": 191,
       "full_name": "Continuum-AI-Corp/OrcaReplay",
       "github_description": "OrcaReplay — Time travel for AI agents. Record, replay, fork, and debug any agent run with any model. Built by the OrcaRouter.ai team.",
       "homepage": "http://www.orcarouter.ai",
@@ -11283,7 +11296,7 @@
       "readme_found": true,
       "releases_12m": 0,
       "repo": "Continuum-AI-Corp/OrcaReplay",
-      "stars": 1257,
+      "stars": 1287,
       "top_author_share": 0.535,
       "topics": [
         "agent-debugging",
@@ -11473,7 +11486,7 @@
         "Kanban / task board",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 1,
       "full_name": "CorellisOrg/Corellis",
@@ -11523,9 +11536,9 @@
     "cotal-ai/cotal": {
       "archived": false,
       "bots": 2,
-      "closed_issues": 4078,
-      "commits_90d": 11954,
-      "commits_all_time": 17076,
+      "closed_issues": 4136,
+      "commits_90d": 12343,
+      "commits_all_time": 17929,
       "contributors": 19,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-06-02T02:52:25Z",
@@ -11541,9 +11554,9 @@
         "MCP",
         "A2A"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 56,
+      "forks": 55,
       "full_name": "Cotal-AI/Cotal",
       "github_description": "The open standard for agent coordination",
       "homepage": "https://cotal.ai",
@@ -11551,11 +11564,11 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.924
+          "share": 0.919
         },
         {
           "name": "JavaScript",
-          "share": 0.061
+          "share": 0.064
         },
         {
           "name": "Python",
@@ -11563,14 +11576,14 @@
         },
         {
           "name": "Rust",
+          "share": 0.004
+        },
+        {
+          "name": "Shell",
           "share": 0.002
         },
         {
           "name": "PowerShell",
-          "share": 0.002
-        },
-        {
-          "name": "Shell",
           "share": 0.002
         },
         {
@@ -11590,18 +11603,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T15:52:51Z",
-      "latest_release_at": "2026-11-30T14:41:21Z",
+      "last_commit_at": "2026-12-07T15:09:21Z",
+      "latest_release_at": "2026-12-07T12:39:52Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.190.0",
+      "latest_release_tag": "v0.199.0",
       "license": "Apache-2.0",
-      "open_issues": 231,
-      "open_prs": 122,
-      "pushed_at": "2026-11-30T15:52:51Z",
+      "open_issues": 434,
+      "open_prs": 126,
+      "pushed_at": "2026-12-07T15:50:46Z",
       "readme_found": true,
-      "releases_12m": 516,
+      "releases_12m": 526,
       "repo": "Cotal-AI/Cotal",
-      "stars": 414,
+      "stars": 421,
       "top_author_share": 0.95,
       "topics": [
         "agent-orchestration",
@@ -11742,44 +11755,52 @@
     "crewbeelab/crewbee": {
       "archived": false,
       "bots": 1,
-      "closed_issues": 0,
-      "commits_90d": 32,
-      "commits_all_time": 268,
+      "closed_issues": 1,
+      "commits_90d": 163,
+      "commits_all_time": 399,
       "contributors": 1,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-03-05T19:00:36Z",
       "features": [
         "OpenCode"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 6,
       "full_name": "CrewBeeLab/CrewBee",
       "github_description": "Build reusable AI Agent Teams for OpenCode with explicit roles, multi-agent coding workflows, independent review, validation, and evidence-backed completion.",
       "homepage": "https://www.crewbee.art",
-      "language": "TypeScript",
+      "language": "JavaScript",
       "languages": [
         {
-          "name": "TypeScript",
-          "share": 0.642
+          "name": "JavaScript",
+          "share": 0.565
         },
         {
-          "name": "JavaScript",
-          "share": 0.356
+          "name": "TypeScript",
+          "share": 0.407
+        },
+        {
+          "name": "Python",
+          "share": 0.026
         },
         {
           "name": "Batchfile",
-          "share": 0.002
+          "share": 0.001
+        },
+        {
+          "name": "PowerShell",
+          "share": 0.001
         }
       ],
-      "last_commit_at": "2026-11-30T04:53:02Z",
+      "last_commit_at": "2026-12-02T16:52:18Z",
       "latest_release_at": "2026-11-16T12:34:17Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v0.2.0",
       "license": "MIT",
-      "open_issues": 0,
-      "open_prs": 12,
-      "pushed_at": "2026-11-30T04:53:06Z",
+      "open_issues": 12,
+      "open_prs": 1,
+      "pushed_at": "2026-12-02T16:52:24Z",
       "readme_found": true,
       "releases_12m": 6,
       "repo": "CrewBeeLab/CrewBee",
@@ -12818,9 +12839,9 @@
     "deadwavewave/opencove": {
       "archived": false,
       "bots": 1,
-      "closed_issues": 86,
-      "commits_90d": 368,
-      "commits_all_time": 912,
+      "closed_issues": 126,
+      "commits_90d": 402,
+      "commits_all_time": 972,
       "contributors": 20,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-03-09T11:56:55Z",
@@ -12831,9 +12852,9 @@
         "Desktop app",
         "Web UI"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 150,
+      "forks": 151,
       "full_name": "DeadWaveWave/opencove",
       "github_description": "Your infinite canvas workspace for agents, tasks, knowledge, and research. An infinite canvas for Claude Code, Codex, terminals, tasks, and notes.",
       "homepage": "",
@@ -12841,15 +12862,15 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.945
+          "share": 0.946
         },
         {
           "name": "JavaScript",
-          "share": 0.032
+          "share": 0.033
         },
         {
           "name": "CSS",
-          "share": 0.021
+          "share": 0.02
         },
         {
           "name": "PowerShell",
@@ -12868,18 +12889,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T14:25:55Z",
-      "latest_release_at": "2026-11-30T02:03:00Z",
+      "last_commit_at": "2026-12-06T08:48:52Z",
+      "latest_release_at": "2026-12-07T01:59:46Z",
       "latest_release_prerelease": true,
-      "latest_release_tag": "v0.5.2-nightly.20261130.1",
+      "latest_release_tag": "v0.5.3-nightly.20261207.1",
       "license": "MIT",
-      "open_issues": 24,
-      "open_prs": 2,
-      "pushed_at": "2026-11-30T15:13:12Z",
+      "open_issues": 14,
+      "open_prs": 5,
+      "pushed_at": "2026-12-07T01:59:46Z",
       "readme_found": true,
-      "releases_12m": 142,
+      "releases_12m": 147,
       "repo": "DeadWaveWave/opencove",
-      "stars": 1656,
+      "stars": 1661,
       "top_author_share": 0.943,
       "topics": [
         "ai",
@@ -12901,7 +12922,7 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 35,
-      "commits_90d": 249,
+      "commits_90d": 170,
       "commits_all_time": 447,
       "contributors": 7,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -12916,7 +12937,7 @@
         "Cline",
         "Qwen Code"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 56,
       "full_name": "DeepMyst/Mysti",
@@ -12959,8 +12980,8 @@
       "latest_release_tag": "v2.0.3-beta.4",
       "license": "Apache-2.0",
       "open_issues": 1,
-      "open_prs": 0,
-      "pushed_at": "2026-11-10T10:29:46Z",
+      "open_prs": 3,
+      "pushed_at": "2026-12-01T16:38:39Z",
       "readme_found": true,
       "releases_12m": 6,
       "repo": "DeepMyst/Mysti",
@@ -13007,7 +13028,7 @@
         "MCP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 15,
       "full_name": "Dekelelz/let-them-talk",
@@ -13053,7 +13074,7 @@
         "Containers",
         "Web UI"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": true,
       "forks": 125,
       "full_name": "DenchHQ/DenchClaw",
@@ -13089,7 +13110,7 @@
       "readme_found": true,
       "releases_12m": 41,
       "repo": "DenchHQ/DenchClaw",
-      "stars": 1658,
+      "stars": 1660,
       "top_author_share": 0.696,
       "topics": [],
       "url": "https://github.com/DenchHQ/DenchClaw"
@@ -13204,8 +13225,8 @@
       "archived": false,
       "bots": 2,
       "closed_issues": 19,
-      "commits_90d": 12847,
-      "commits_all_time": 29684,
+      "commits_90d": 11411,
+      "commits_all_time": 29690,
       "contributors": 51,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-08-25T03:57:40Z",
@@ -13215,9 +13236,9 @@
         "OpenCode",
         "Web UI"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 1134,
+      "forks": 1136,
       "full_name": "Devin-AXIS/iPolloWork",
       "github_description": "An enterprise collaboration platform for people and multi-agent teams, built on the open-source DeepSeek Harness. Shared projects, plugins and Skills, integrated messaging, and editable code, documents, presentations, design, websites and video.",
       "homepage": "https://www.ipollo.ai/",
@@ -13225,23 +13246,23 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.752
+          "share": 0.753
         },
         {
           "name": "JavaScript",
-          "share": 0.122
+          "share": 0.125
         },
         {
           "name": "HTML",
-          "share": 0.058
+          "share": 0.056
         },
         {
           "name": "CSS",
-          "share": 0.029
+          "share": 0.028
         },
         {
           "name": "PowerShell",
-          "share": 0.013
+          "share": 0.012
         },
         {
           "name": "C++",
@@ -13249,7 +13270,7 @@
         },
         {
           "name": "Go",
-          "share": 0.008
+          "share": 0.007
         },
         {
           "name": "NSIS",
@@ -13260,22 +13281,22 @@
           "share": 0.003
         },
         {
-          "name": "Shell",
+          "name": "C#",
           "share": 0.001
         }
       ],
-      "last_commit_at": "2026-11-30T13:28:18Z",
+      "last_commit_at": "2026-12-04T08:45:52Z",
       "latest_release_at": "2026-11-27T07:16:00Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v1.0.23",
       "license": "NOASSERTION",
       "open_issues": 60,
       "open_prs": 33,
-      "pushed_at": "2026-11-30T13:28:18Z",
+      "pushed_at": "2026-12-04T08:45:52Z",
       "readme_found": true,
       "releases_12m": 71,
       "repo": "Devin-AXIS/iPolloWork",
-      "stars": 7551,
+      "stars": 7585,
       "top_author_share": 0.262,
       "topics": [
         "ai-agents",
@@ -13315,7 +13336,7 @@
         "Containers",
         "tmux"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 107,
       "full_name": "Dicklesworthstone/claude_code_agent_farm",
@@ -13354,9 +13375,9 @@
     "dicklesworthstone/mcp_agent_mail": {
       "archived": false,
       "bots": 0,
-      "closed_issues": 219,
-      "commits_90d": 29,
-      "commits_all_time": 892,
+      "closed_issues": 223,
+      "commits_90d": 31,
+      "commits_all_time": 897,
       "contributors": 1,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-10-23T03:42:36Z",
@@ -13370,7 +13391,7 @@
         "Mobile",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 229,
       "full_name": "Dicklesworthstone/mcp_agent_mail",
@@ -13380,11 +13401,11 @@
       "languages": [
         {
           "name": "Python",
-          "share": 0.81
+          "share": 0.809
         },
         {
           "name": "HTML",
-          "share": 0.126
+          "share": 0.125
         },
         {
           "name": "Shell",
@@ -13407,18 +13428,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T05:13:46Z",
+      "last_commit_at": "2026-12-03T05:16:00Z",
       "latest_release_at": "2026-11-22T09:25:24Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v0.3.5",
       "license": "NOASSERTION",
-      "open_issues": 4,
-      "open_prs": 1,
-      "pushed_at": "2026-11-30T05:19:04Z",
+      "open_issues": 0,
+      "open_prs": 0,
+      "pushed_at": "2026-12-03T05:16:03Z",
       "readme_found": true,
       "releases_12m": 10,
       "repo": "Dicklesworthstone/mcp_agent_mail",
-      "stars": 2244,
+      "stars": 2248,
       "top_author_share": 1.0,
       "topics": [
         "ai-agents",
@@ -13432,9 +13453,9 @@
     "dicklesworthstone/mcp_agent_mail_rust": {
       "archived": false,
       "bots": 0,
-      "closed_issues": 361,
-      "commits_90d": 2731,
-      "commits_all_time": 6764,
+      "closed_issues": 367,
+      "commits_90d": 2591,
+      "commits_all_time": 6847,
       "contributors": 4,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-02-05T05:33:42Z",
@@ -13451,11 +13472,11 @@
         "Web UI",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 51,
+      "forks": 53,
       "full_name": "Dicklesworthstone/mcp_agent_mail_rust",
-      "github_description": "Rust MCP server for multi-agent coordination: 45 tools and 25 resources, Git-backed archive, SQLite indexing, advisory file locks, a 16-screen TUI, a server-rendered web UI, and an agent-first robot CLI.",
+      "github_description": "Rust MCP server for coordinating AI coding agents: messaging, inboxes and threads, advisory file locks, a Git-backed archive with SQLite indexing, a TUI, a web UI, and an agent-first robot CLI.",
       "homepage": "",
       "language": "Rust",
       "languages": [
@@ -13492,18 +13513,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T14:00:39Z",
+      "last_commit_at": "2026-12-07T15:42:43Z",
       "latest_release_at": "2026-11-21T10:38:43Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v0.3.41",
       "license": "NOASSERTION",
-      "open_issues": 19,
+      "open_issues": 14,
       "open_prs": 0,
-      "pushed_at": "2026-11-30T14:01:24Z",
+      "pushed_at": "2026-12-07T15:43:25Z",
       "readme_found": true,
       "releases_12m": 78,
       "repo": "Dicklesworthstone/mcp_agent_mail_rust",
-      "stars": 290,
+      "stars": 302,
       "top_author_share": 0.998,
       "topics": [
         "ai-agents",
@@ -13517,9 +13538,9 @@
     "dicklesworthstone/ntm": {
       "archived": false,
       "bots": 0,
-      "closed_issues": 325,
-      "commits_90d": 1577,
-      "commits_all_time": 6383,
+      "closed_issues": 348,
+      "commits_90d": 1699,
+      "commits_all_time": 6558,
       "contributors": 2,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-12-10T07:02:48Z",
@@ -13533,25 +13554,33 @@
         "tmux",
         "TUI"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 75,
       "full_name": "Dicklesworthstone/ntm",
-      "github_description": "Named Tmux Manager: a Go control plane to spawn, tile, and coordinate multiple AI coding agents (Claude, Codex, Antigravity, omp, Grok) across tmux panes - graph-aware work triage, safety policy and approvals, Agent Mail coordination, checkpoints/timelines, and robot JSON + REST/SSE/WebSocket/OpenAPI surfaces.",
-      "homepage": "",
+      "github_description": "Named Tmux Manager: a Go control plane that spawns and coordinates Claude, Codex, Antigravity, omp, and Grok agents across tmux panes, with work triage, approvals, Agent Mail, and REST APIs.",
+      "homepage": "https://ntm-tool.com",
       "language": "Go",
       "languages": [
         {
           "name": "Go",
-          "share": 0.948
+          "share": 0.937
         },
         {
           "name": "TypeScript",
-          "share": 0.043
+          "share": 0.05
         },
         {
           "name": "Shell",
           "share": 0.009
+        },
+        {
+          "name": "CSS",
+          "share": 0.004
+        },
+        {
+          "name": "JavaScript",
+          "share": 0.0
         },
         {
           "name": "Makefile",
@@ -13560,28 +13589,20 @@
         {
           "name": "Dockerfile",
           "share": 0.0
-        },
-        {
-          "name": "CSS",
-          "share": 0.0
-        },
-        {
-          "name": "JavaScript",
-          "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T05:43:51Z",
-      "latest_release_at": "2026-11-28T02:08:26Z",
+      "last_commit_at": "2026-12-07T02:45:11Z",
+      "latest_release_at": "2026-12-06T18:20:24Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v1.40.0",
+      "latest_release_tag": "v1.41.0",
       "license": "NOASSERTION",
-      "open_issues": 14,
+      "open_issues": 21,
       "open_prs": 0,
-      "pushed_at": "2026-11-30T05:43:52Z",
+      "pushed_at": "2026-12-07T02:48:19Z",
       "readme_found": true,
-      "releases_12m": 64,
+      "releases_12m": 65,
       "repo": "Dicklesworthstone/ntm",
-      "stars": 471,
+      "stars": 473,
       "top_author_share": 0.994,
       "topics": [
         "ai-agents",
@@ -13607,9 +13628,9 @@
         "Desktop app",
         "Mobile"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 418,
+      "forks": 416,
       "full_name": "Dimillian/CodexMonitor",
       "github_description": "An app to monitor the (Codex) situation",
       "homepage": "https://www.codexmonitor.app",
@@ -13667,7 +13688,7 @@
       "readme_found": true,
       "releases_12m": 87,
       "repo": "Dimillian/CodexMonitor",
-      "stars": 4382,
+      "stars": 4386,
       "top_author_share": 0.81,
       "topics": [
         "ai",
@@ -13780,7 +13801,7 @@
         "Codex",
         "Web UI"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 5,
       "full_name": "Dmatut7/AgentHub",
@@ -15132,9 +15153,9 @@
     "ekkolearnai/ekko-studio": {
       "archived": false,
       "bots": 0,
-      "closed_issues": 1062,
-      "commits_90d": 588,
-      "commits_all_time": 1947,
+      "closed_issues": 1067,
+      "commits_90d": 554,
+      "commits_all_time": 1981,
       "contributors": 92,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-04-11T07:38:18Z",
@@ -15154,9 +15175,9 @@
         "Kanban / task board",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 1476,
+      "forks": 1481,
       "full_name": "EKKOLearnAI/ekko-studio",
       "github_description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web.",
       "homepage": "https://ekkostudio.xyz",
@@ -15164,15 +15185,15 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.736
+          "share": 0.739
         },
         {
           "name": "Vue",
-          "share": 0.182
+          "share": 0.179
         },
         {
           "name": "JavaScript",
-          "share": 0.031
+          "share": 0.03
         },
         {
           "name": "Python",
@@ -15180,18 +15201,18 @@
         },
         {
           "name": "C++",
-          "share": 0.024
+          "share": 0.023
         },
         {
           "name": "SCSS",
           "share": 0.002
         },
         {
-          "name": "NSIS",
+          "name": "Shell",
           "share": 0.0
         },
         {
-          "name": "Shell",
+          "name": "NSIS",
           "share": 0.0
         },
         {
@@ -15203,18 +15224,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T13:15:54Z",
-      "latest_release_at": "2026-11-30T05:56:59Z",
+      "last_commit_at": "2026-12-07T06:07:43Z",
+      "latest_release_at": "2026-12-05T11:03:27Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v1.1.1",
+      "latest_release_tag": "v0.8.39",
       "license": "NOASSERTION",
-      "open_issues": 438,
-      "open_prs": 179,
-      "pushed_at": "2026-11-30T13:15:55Z",
+      "open_issues": 448,
+      "open_prs": 163,
+      "pushed_at": "2026-12-07T06:07:44Z",
       "readme_found": true,
-      "releases_12m": 191,
+      "releases_12m": 199,
       "repo": "EKKOLearnAI/ekko-studio",
-      "stars": 11843,
+      "stars": 11866,
       "top_author_share": 0.727,
       "topics": [
         "ai-agent",
@@ -15485,9 +15506,9 @@
     "emanuele-web04/synara": {
       "archived": false,
       "bots": 4,
-      "closed_issues": 289,
-      "commits_90d": 2581,
-      "commits_all_time": 5686,
+      "closed_issues": 300,
+      "commits_90d": 2575,
+      "commits_all_time": 5745,
       "contributors": 140,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-03-27T21:15:39Z",
@@ -15500,9 +15521,9 @@
         "Desktop app",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 359,
+      "forks": 375,
       "full_name": "Emanuele-web04/synara",
       "github_description": "The best place to build with your AI sub",
       "homepage": "https://trysynara.com",
@@ -15510,7 +15531,7 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.97
+          "share": 0.971
         },
         {
           "name": "JavaScript",
@@ -15549,18 +15570,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T10:13:43Z",
-      "latest_release_at": "2026-11-29T15:07:31Z",
+      "last_commit_at": "2026-12-06T13:00:55Z",
+      "latest_release_at": "2026-12-03T16:23:13Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v1.7.0",
+      "latest_release_tag": "v1.7.5",
       "license": "MIT",
       "open_issues": 150,
-      "open_prs": 209,
-      "pushed_at": "2026-11-30T14:27:35Z",
+      "open_prs": 261,
+      "pushed_at": "2026-12-07T15:47:51Z",
       "readme_found": true,
-      "releases_12m": 126,
+      "releases_12m": 127,
       "repo": "Emanuele-web04/synara",
-      "stars": 2346,
+      "stars": 2428,
       "top_author_share": 0.579,
       "topics": [],
       "url": "https://github.com/Emanuele-web04/synara"
@@ -15568,9 +15589,9 @@
     "enderfga/claw-orchestrator": {
       "archived": false,
       "bots": 0,
-      "closed_issues": 38,
-      "commits_90d": 443,
-      "commits_all_time": 889,
+      "closed_issues": 39,
+      "commits_90d": 456,
+      "commits_all_time": 942,
       "contributors": 14,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-01-30T16:00:53Z",
@@ -15582,15 +15603,16 @@
         "Goose",
         "Cline",
         "Git worktrees",
+        "tmux",
         "Web UI",
         "MCP",
         "A2A",
         "ACP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 106,
+      "forks": 111,
       "full_name": "Enderfga/claw-orchestrator",
       "github_description": "Run Claude Code, Codex, Antigravity, Grok Build and OpenCode behind one runtime, and a run only counts as done when checks it didn't write pass. Cross-engine fan-out, councils, session handoff, spend caps, MCP server, ACP agent.",
       "homepage": "https://github.com/Enderfga/claw-orchestrator#readme",
@@ -15598,11 +15620,11 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.982
+          "share": 0.983
         },
         {
           "name": "HTML",
-          "share": 0.014
+          "share": 0.013
         },
         {
           "name": "JavaScript",
@@ -15613,18 +15635,18 @@
           "share": 0.001
         }
       ],
-      "last_commit_at": "2026-11-29T18:15:25Z",
-      "latest_release_at": "2026-11-29T18:22:01Z",
+      "last_commit_at": "2026-12-07T06:58:12Z",
+      "latest_release_at": "2026-12-07T07:05:04Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v8.0.3",
+      "latest_release_tag": "v8.5.0",
       "license": "MIT",
       "open_issues": 0,
       "open_prs": 0,
-      "pushed_at": "2026-11-29T18:21:59Z",
+      "pushed_at": "2026-12-07T07:05:03Z",
       "readme_found": true,
-      "releases_12m": 165,
+      "releases_12m": 174,
       "repo": "Enderfga/claw-orchestrator",
-      "stars": 625,
+      "stars": 645,
       "top_author_share": 0.775,
       "topics": [
         "ai-agent",
@@ -15667,7 +15689,7 @@
         "TUI",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 9,
       "full_name": "Endgame-Labs/goated",
@@ -15699,7 +15721,7 @@
       "readme_found": true,
       "releases_12m": 4,
       "repo": "Endgame-Labs/goated",
-      "stars": 46,
+      "stars": 53,
       "top_author_share": 0.554,
       "topics": [],
       "url": "https://github.com/Endgame-Labs/goated"
@@ -15815,8 +15837,8 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 6,
-      "commits_90d": 7913,
-      "commits_all_time": 9825,
+      "commits_90d": 9424,
+      "commits_all_time": 11491,
       "contributors": 3,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-02-24T01:55:43Z",
@@ -15832,9 +15854,9 @@
         "Kanban / task board",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 12,
+      "forks": 13,
       "full_name": "EvanZhang008/open-walnut",
       "github_description": "Claude Code on your laptop and remote dev boxes, in one web page. Sessions keep running when SSH drops (no tmux), each session's changes get their own diff, plus tasks, notes, and memory. Self-hosted.",
       "homepage": "https://openwalnut.dev",
@@ -15842,19 +15864,19 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.884
+          "share": 0.886
         },
         {
           "name": "Swift",
-          "share": 0.081
+          "share": 0.08
         },
         {
           "name": "CSS",
-          "share": 0.015
+          "share": 0.014
         },
         {
           "name": "JavaScript",
-          "share": 0.013
+          "share": 0.012
         },
         {
           "name": "Shell",
@@ -15881,18 +15903,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T15:35:57Z",
-      "latest_release_at": "2026-11-30T12:52:20Z",
+      "last_commit_at": "2026-12-07T15:45:40Z",
+      "latest_release_at": "2026-12-06T21:57:30Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.6.40",
+      "latest_release_tag": "v0.6.43",
       "license": "MIT",
       "open_issues": 0,
-      "open_prs": 2,
-      "pushed_at": "2026-11-30T15:52:12Z",
+      "open_prs": 1,
+      "pushed_at": "2026-12-07T15:49:20Z",
       "readme_found": true,
-      "releases_12m": 55,
+      "releases_12m": 58,
       "repo": "EvanZhang008/open-walnut",
-      "stars": 142,
+      "stars": 143,
       "top_author_share": 0.999,
       "topics": [
         "ai-agent",
@@ -15921,9 +15943,9 @@
     "evermind-ai/raven": {
       "archived": false,
       "bots": 1,
-      "closed_issues": 210,
-      "commits_90d": 1352,
-      "commits_all_time": 2242,
+      "closed_issues": 222,
+      "commits_90d": 1119,
+      "commits_all_time": 2302,
       "contributors": 52,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-05-21T08:45:07Z",
@@ -15936,9 +15958,9 @@
         "ACP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 285,
+      "forks": 291,
       "full_name": "EverMind-AI/Raven",
       "github_description": "The Harness of Harnesses • Super Agent: a trusted, persistent, self-evolving multi-agent ecosystem for all-domain collaboration.",
       "homepage": "https://raven.evermind.ai",
@@ -15946,11 +15968,11 @@
       "languages": [
         {
           "name": "Python",
-          "share": 0.771
+          "share": 0.774
         },
         {
           "name": "TypeScript",
-          "share": 0.194
+          "share": 0.192
         },
         {
           "name": "JavaScript",
@@ -15985,18 +16007,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T15:41:45Z",
-      "latest_release_at": "2026-11-17T14:06:54Z",
+      "last_commit_at": "2026-12-07T12:44:24Z",
+      "latest_release_at": "2026-12-01T10:02:02Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.2.8",
+      "latest_release_tag": "v0.2.9",
       "license": "Apache-2.0",
-      "open_issues": 32,
-      "open_prs": 26,
-      "pushed_at": "2026-11-30T15:41:46Z",
+      "open_issues": 35,
+      "open_prs": 33,
+      "pushed_at": "2026-12-07T15:23:28Z",
       "readme_found": true,
-      "releases_12m": 24,
+      "releases_12m": 25,
       "repo": "EverMind-AI/Raven",
-      "stars": 6379,
+      "stars": 6441,
       "top_author_share": 0.314,
       "topics": [
         "ai",
@@ -16423,9 +16445,9 @@
       "features": [
         "Containers"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 9134,
+      "forks": 9148,
       "full_name": "FoundationAgents/MetaGPT",
       "github_description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
       "homepage": "https://atoms.dev/",
@@ -16457,13 +16479,13 @@
       "latest_release_prerelease": false,
       "latest_release_tag": "v0.8.2",
       "license": "MIT",
-      "open_issues": 15,
-      "open_prs": 154,
+      "open_issues": 16,
+      "open_prs": 161,
       "pushed_at": "2026-01-21T10:12:33Z",
       "readme_found": true,
       "releases_12m": 0,
       "repo": "FoundationAgents/MetaGPT",
-      "stars": 71530,
+      "stars": 71581,
       "top_author_share": 0.189,
       "topics": [
         "agent",
@@ -17138,9 +17160,9 @@
     "gaurav-gosain/tuios": {
       "archived": false,
       "bots": 2,
-      "closed_issues": 388,
-      "commits_90d": 6498,
-      "commits_all_time": 8295,
+      "closed_issues": 397,
+      "commits_90d": 6624,
+      "commits_all_time": 8537,
       "contributors": 76,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-09-06T18:13:51Z",
@@ -17159,9 +17181,9 @@
         "MCP",
         "ACP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 350,
+      "forks": 352,
       "full_name": "Gaurav-Gosain/tuios",
       "github_description": "A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X/Twitter account.",
       "homepage": "https://tuios.dev",
@@ -17169,19 +17191,19 @@
       "languages": [
         {
           "name": "Go",
-          "share": 0.99
+          "share": 0.983
         },
         {
           "name": "Lua",
-          "share": 0.003
+          "share": 0.008
         },
         {
           "name": "JavaScript",
-          "share": 0.003
+          "share": 0.004
         },
         {
           "name": "Lean",
-          "share": 0.002
+          "share": 0.003
         },
         {
           "name": "TypeScript",
@@ -17189,7 +17211,7 @@
         },
         {
           "name": "Shell",
-          "share": 0.0
+          "share": 0.001
         },
         {
           "name": "Just",
@@ -17208,18 +17230,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T13:27:03Z",
+      "last_commit_at": "2026-12-07T15:30:35Z",
       "latest_release_at": "2026-11-16T18:43:47Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v0.13.3",
       "license": "MIT",
-      "open_issues": 31,
-      "open_prs": 18,
-      "pushed_at": "2026-11-30T13:37:15Z",
+      "open_issues": 33,
+      "open_prs": 46,
+      "pushed_at": "2026-12-07T15:49:10Z",
       "readme_found": true,
-      "releases_12m": 28,
+      "releases_12m": 24,
       "repo": "Gaurav-Gosain/tuios",
-      "stars": 6861,
+      "stars": 6924,
       "top_author_share": 0.889,
       "topics": [
         "bubbletea",
@@ -17446,9 +17468,9 @@
     "gentleman-programming/gentle-shell": {
       "archived": false,
       "bots": 1,
-      "closed_issues": 1655,
-      "commits_90d": 2938,
-      "commits_all_time": 7458,
+      "closed_issues": 1770,
+      "commits_90d": 2843,
+      "commits_all_time": 7497,
       "contributors": 255,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-05-10T10:11:33Z",
@@ -17460,9 +17482,9 @@
         "Desktop app",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 319,
+      "forks": 329,
       "full_name": "Gentleman-Programming/gentle-shell",
       "github_description": "Gentle Shell is a Pi-native workspace for AI-assisted development, bringing parallel coding agents, live tasks, Git diffs, persistent memory, and permission controls into one terminal interface. Powered by Gentle AI and Organic Driven Development (ODD).",
       "homepage": "https://gentle-ai.gentlemanprogramming.com/",
@@ -17470,15 +17492,15 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.839
+          "share": 0.84
         },
         {
           "name": "JavaScript",
-          "share": 0.125
+          "share": 0.124
         },
         {
           "name": "HTML",
-          "share": 0.028
+          "share": 0.027
         },
         {
           "name": "CSS",
@@ -17501,18 +17523,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T04:27:50Z",
+      "last_commit_at": "2026-12-07T15:20:17Z",
       "latest_release_at": "2026-11-27T09:59:46Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v5.1.0",
       "license": "MIT",
-      "open_issues": 312,
-      "open_prs": 79,
-      "pushed_at": "2026-11-30T10:11:48Z",
+      "open_issues": 267,
+      "open_prs": 99,
+      "pushed_at": "2026-12-07T15:20:25Z",
       "readme_found": true,
       "releases_12m": 89,
       "repo": "Gentleman-Programming/gentle-shell",
-      "stars": 3079,
+      "stars": 3236,
       "top_author_share": 0.44,
       "topics": [
         "agent-harness",
@@ -17622,9 +17644,9 @@
     "get-concord-ai/concord-mcp": {
       "archived": false,
       "bots": 1,
-      "closed_issues": 80,
-      "commits_90d": 493,
-      "commits_all_time": 723,
+      "closed_issues": 85,
+      "commits_90d": 504,
+      "commits_all_time": 741,
       "contributors": 24,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-07-14T16:30:00Z",
@@ -17637,14 +17659,15 @@
         "OpenCode",
         "Copilot",
         "Goose",
+        "Qwen Code",
         "Kiro",
         "Git worktrees",
         "TUI",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 100,
+      "forks": 114,
       "full_name": "Get-Concord-AI/concord-mcp",
       "github_description": "Live messaging for coding agents",
       "homepage": "https://getconcord.ai",
@@ -17652,33 +17675,33 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.979
+          "share": 0.98
         },
         {
           "name": "JavaScript",
-          "share": 0.009
+          "share": 0.008
         },
         {
           "name": "Shell",
-          "share": 0.008
+          "share": 0.007
         },
         {
           "name": "Python",
           "share": 0.004
         }
       ],
-      "last_commit_at": "2026-11-30T11:31:06Z",
-      "latest_release_at": "2026-11-27T12:54:23Z",
+      "last_commit_at": "2026-12-06T12:47:59Z",
+      "latest_release_at": "2026-12-06T13:29:58Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.26.0",
+      "latest_release_tag": "v0.27.0",
       "license": "MIT",
-      "open_issues": 37,
-      "open_prs": 25,
-      "pushed_at": "2026-11-30T11:31:06Z",
+      "open_issues": 35,
+      "open_prs": 20,
+      "pushed_at": "2026-12-06T13:23:19Z",
       "readme_found": true,
-      "releases_12m": 38,
+      "releases_12m": 39,
       "repo": "Get-Concord-AI/concord-mcp",
-      "stars": 1705,
+      "stars": 1946,
       "top_author_share": 0.694,
       "topics": [
         "agentic-coding",
@@ -17936,8 +17959,8 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 595,
-      "commits_90d": 54,
-      "commits_all_time": 2133,
+      "commits_90d": 61,
+      "commits_all_time": 2141,
       "contributors": 7,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-12-09T15:57:56Z",
@@ -17950,9 +17973,9 @@
         "Web UI",
         "ACP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 75,
+      "forks": 76,
       "full_name": "Git-on-my-level/codex-autorunner",
       "github_description": "",
       "homepage": "https://pypi.org/project/codex-autorunner/",
@@ -17991,14 +18014,14 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-26T06:09:10Z",
+      "last_commit_at": "2026-12-03T09:07:15Z",
       "latest_release_at": "2026-11-06T09:05:00Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v2.2.4",
       "license": "MIT",
       "open_issues": 2,
       "open_prs": 2,
-      "pushed_at": "2026-11-26T06:09:13Z",
+      "pushed_at": "2026-12-03T09:07:19Z",
       "readme_found": true,
       "releases_12m": 74,
       "repo": "Git-on-my-level/codex-autorunner",
@@ -18386,26 +18409,29 @@
     "googlecloudplatform/scion": {
       "archived": false,
       "bots": 2,
-      "closed_issues": 99,
-      "commits_90d": 4626,
-      "commits_all_time": 8573,
+      "closed_issues": 108,
+      "commits_90d": 5281,
+      "commits_all_time": 9271,
       "contributors": 35,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-03-10T00:19:58Z",
       "features": [
         "Claude Code",
         "Codex",
+        "Gemini CLI",
         "OpenCode",
+        "Copilot",
         "Git worktrees",
         "Containers",
         "tmux",
         "Web UI",
         "MCP",
-        "A2A"
+        "A2A",
+        "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 316,
+      "forks": 322,
       "full_name": "GoogleCloudPlatform/scion",
       "github_description": "",
       "homepage": "",
@@ -18413,7 +18439,7 @@
       "languages": [
         {
           "name": "Go",
-          "share": 0.817
+          "share": 0.818
         },
         {
           "name": "TypeScript",
@@ -18421,18 +18447,18 @@
         },
         {
           "name": "Shell",
-          "share": 0.021
+          "share": 0.019
         },
         {
           "name": "Python",
           "share": 0.012
         },
         {
-          "name": "JavaScript",
+          "name": "HCL",
           "share": 0.003
         },
         {
-          "name": "HCL",
+          "name": "JavaScript",
           "share": 0.002
         },
         {
@@ -18452,18 +18478,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T15:33:52Z",
-      "latest_release_at": "2026-11-30T03:20:50Z",
-      "latest_release_prerelease": true,
-      "latest_release_tag": "nightly-20261130",
+      "last_commit_at": "2026-12-07T15:33:08Z",
+      "latest_release_at": "2026-12-07T14:18:38Z",
+      "latest_release_prerelease": false,
+      "latest_release_tag": "v0.4.0",
       "license": "Apache-2.0",
-      "open_issues": 51,
-      "open_prs": 24,
-      "pushed_at": "2026-11-30T15:33:53Z",
+      "open_issues": 55,
+      "open_prs": 16,
+      "pushed_at": "2026-12-07T15:33:09Z",
       "readme_found": true,
-      "releases_12m": 25,
+      "releases_12m": 27,
       "repo": "GoogleCloudPlatform/scion",
-      "stars": 2148,
+      "stars": 2167,
       "top_author_share": 0.974,
       "topics": [],
       "url": "https://github.com/GoogleCloudPlatform/scion"
@@ -18668,9 +18694,9 @@
         "Desktop app",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 285,
+      "forks": 286,
       "full_name": "GreenSheep01201/claw-empire",
       "github_description": "Command Your AI Agent Empire from the CEO Desk — A local-first AI agent office simulator that orchestrates CLI, OAuth, and API-connected agents (Claude Code, Codex CLI, Gemini CLI, OpenCode, and more) as a virtual autonomous company.",
       "homepage": "",
@@ -18720,7 +18746,7 @@
       "readme_found": true,
       "releases_12m": 24,
       "repo": "GreenSheep01201/claw-empire",
-      "stars": 1463,
+      "stars": 1474,
       "top_author_share": 0.905,
       "topics": [
         "openclaw",
@@ -18753,7 +18779,7 @@
         "MCP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 9,
       "full_name": "GreenSheep01201/Claw-Kanban",
@@ -19471,8 +19497,8 @@
       "archived": false,
       "bots": 2,
       "closed_issues": 64,
-      "commits_90d": 487,
-      "commits_all_time": 487,
+      "commits_90d": 488,
+      "commits_all_time": 488,
       "contributors": 9,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-09-11T11:53:14Z",
@@ -19487,9 +19513,9 @@
         "IDE extension",
         "ACP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 24,
+      "forks": 25,
       "full_name": "HarjjotSinghh/helicon",
       "github_description": "Open-source desktop app and VS Code extension for Meta's Muse Code CLI, with threads, inline diffs and approvals on Windows, macOS and Linux. Unofficial, not affiliated with Meta.",
       "homepage": "https://helicon.sh/?utm_source=github&utm_medium=repo&utm_campaign=about",
@@ -19528,18 +19554,18 @@
           "share": 0.002
         }
       ],
-      "last_commit_at": "2026-11-28T19:24:50Z",
+      "last_commit_at": "2026-12-01T09:36:44Z",
       "latest_release_at": "2026-11-28T19:38:30Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v0.23.7",
       "license": "MIT",
-      "open_issues": 34,
-      "open_prs": 7,
-      "pushed_at": "2026-11-28T19:57:58Z",
+      "open_issues": 35,
+      "open_prs": 8,
+      "pushed_at": "2026-12-01T09:36:47Z",
       "readme_found": true,
       "releases_12m": 63,
       "repo": "HarjjotSinghh/helicon",
-      "stars": 118,
+      "stars": 122,
       "top_author_share": 0.961,
       "topics": [
         "agentic-coding",
@@ -19569,8 +19595,8 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 148,
-      "commits_90d": 412,
-      "commits_all_time": 1518,
+      "commits_90d": 413,
+      "commits_all_time": 1583,
       "contributors": 48,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-05-31T15:25:05Z",
@@ -19586,9 +19612,9 @@
         "MCP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 1450,
+      "forks": 1499,
       "full_name": "HarnessMD/munder-difflin",
       "github_description": "Coolest app to use agents. A local, multi provider and open source grok bot alternative. Build custom worlds for your claude code and codex like agents",
       "homepage": "https://munderdiffl.in",
@@ -19596,41 +19622,41 @@
       "languages": [
         {
           "name": "JavaScript",
-          "share": 0.48
+          "share": 0.498
         },
         {
           "name": "TypeScript",
-          "share": 0.456
+          "share": 0.432
         },
         {
           "name": "CSS",
-          "share": 0.032
+          "share": 0.036
         },
         {
           "name": "HTML",
-          "share": 0.029
+          "share": 0.028
         },
         {
           "name": "Nunjucks",
-          "share": 0.002
+          "share": 0.005
         },
         {
           "name": "Python",
           "share": 0.001
         }
       ],
-      "last_commit_at": "2026-11-30T11:58:34Z",
+      "last_commit_at": "2026-12-04T04:47:49Z",
       "latest_release_at": "2026-10-01T21:00:56Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v0.5.5",
       "license": "MIT",
-      "open_issues": 106,
-      "open_prs": 131,
-      "pushed_at": "2026-11-30T11:59:08Z",
+      "open_issues": 115,
+      "open_prs": 136,
+      "pushed_at": "2026-12-04T05:28:44Z",
       "readme_found": true,
       "releases_12m": 42,
       "repo": "HarnessMD/munder-difflin",
-      "stars": 10220,
+      "stars": 10485,
       "top_author_share": 0.872,
       "topics": [
         "claude-code",
@@ -19660,8 +19686,8 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 1,
-      "commits_90d": 754,
-      "commits_all_time": 1026,
+      "commits_90d": 740,
+      "commits_all_time": 1027,
       "contributors": 1,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-05-16T01:25:46Z",
@@ -19671,7 +19697,7 @@
         "Desktop app",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 20,
       "full_name": "Hash-7777/HashCortX",
@@ -19704,18 +19730,18 @@
           "share": 0.001
         }
       ],
-      "last_commit_at": "2026-11-30T15:52:29Z",
+      "last_commit_at": "2026-11-30T15:58:25Z",
       "latest_release_at": "2026-11-15T01:31:54Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v4.5.0",
       "license": "MIT",
       "open_issues": 0,
       "open_prs": 0,
-      "pushed_at": "2026-11-30T15:52:37Z",
+      "pushed_at": "2026-11-30T15:58:27Z",
       "readme_found": true,
       "releases_12m": 7,
       "repo": "Hash-7777/HashCortX",
-      "stars": 194,
+      "stars": 201,
       "top_author_share": 1.0,
       "topics": [
         "agentic-ai",
@@ -19745,7 +19771,7 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 5,
-      "commits_90d": 70,
+      "commits_90d": 68,
       "commits_all_time": 938,
       "contributors": 8,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -19758,7 +19784,7 @@
         "MCP",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 21,
       "full_name": "HCF-STUDIOS/openhermit",
@@ -20335,9 +20361,9 @@
         "Web UI",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 756,
+      "forks": 755,
       "full_name": "HKUDS/ClawTeam",
       "github_description": "\"ClawTeam: Agent Swarm Intelligence\" (One Command → Full Automation)",
       "homepage": "",
@@ -20375,7 +20401,7 @@
       "readme_found": true,
       "releases_12m": 2,
       "repo": "HKUDS/ClawTeam",
-      "stars": 5553,
+      "stars": 5556,
       "top_author_share": 0.68,
       "topics": [],
       "url": "https://github.com/HKUDS/ClawTeam"
@@ -20383,9 +20409,9 @@
     "hkuds/nanobot": {
       "archived": false,
       "bots": 1,
-      "closed_issues": 1402,
-      "commits_90d": 1206,
-      "commits_all_time": 5461,
+      "closed_issues": 1424,
+      "commits_90d": 1312,
+      "commits_all_time": 5653,
       "contributors": 394,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-02-01T07:16:15Z",
@@ -20393,14 +20419,13 @@
         "Codex",
         "Copilot",
         "Containers",
-        "Sandbox / VM",
         "TUI",
         "MCP",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 8781,
+      "forks": 8815,
       "full_name": "HKUDS/nanobot",
       "github_description": "Your lightweight open-source personal agent.",
       "homepage": "https://nanobot.wiki",
@@ -20408,27 +20433,27 @@
       "languages": [
         {
           "name": "Python",
-          "share": 0.606
+          "share": 0.59
         },
         {
           "name": "TypeScript",
-          "share": 0.381
+          "share": 0.393
         },
         {
           "name": "CSS",
-          "share": 0.005
+          "share": 0.007
+        },
+        {
+          "name": "JavaScript",
+          "share": 0.004
         },
         {
           "name": "TLA",
           "share": 0.002
         },
         {
-          "name": "JavaScript",
-          "share": 0.002
-        },
-        {
           "name": "Shell",
-          "share": 0.002
+          "share": 0.001
         },
         {
           "name": "PowerShell",
@@ -20443,18 +20468,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T15:30:34Z",
-      "latest_release_at": "2026-11-21T13:21:17Z",
+      "last_commit_at": "2026-12-07T14:30:23Z",
+      "latest_release_at": "2026-12-07T15:28:24Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.4.2",
+      "latest_release_tag": "v0.5.0",
       "license": "MIT",
-      "open_issues": 243,
-      "open_prs": 622,
-      "pushed_at": "2026-11-30T15:53:21Z",
+      "open_issues": 244,
+      "open_prs": 620,
+      "pushed_at": "2026-12-07T15:28:21Z",
       "readme_found": true,
-      "releases_12m": 23,
+      "releases_12m": 24,
       "repo": "HKUDS/nanobot",
-      "stars": 50460,
+      "stars": 50613,
       "top_author_share": 0.434,
       "topics": [
         "ai-agent",
@@ -20788,7 +20813,7 @@
         "Git worktrees",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 37,
       "full_name": "Ibrahim-3d/orchestrator-supaconductor",
@@ -21358,7 +21383,7 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 17,
-      "commits_90d": 375,
+      "commits_90d": 318,
       "commits_all_time": 1016,
       "contributors": 5,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -21375,7 +21400,7 @@
         "MCP",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 149,
       "full_name": "Intrect-io/OpenSwarm",
@@ -21431,7 +21456,7 @@
       "readme_found": true,
       "releases_12m": 70,
       "repo": "Intrect-io/OpenSwarm",
-      "stars": 870,
+      "stars": 872,
       "top_author_share": 0.991,
       "topics": [
         "ai-agents",
@@ -21658,7 +21683,7 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 883,
-      "commits_90d": 864,
+      "commits_90d": 579,
       "commits_all_time": 4403,
       "contributors": 9,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -21675,7 +21700,7 @@
         "Desktop app",
         "IDE extension"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 10,
       "full_name": "Ivy-Interactive/Ivy-Tendril",
@@ -21731,7 +21756,7 @@
       "readme_found": true,
       "releases_12m": 62,
       "repo": "Ivy-Interactive/Ivy-Tendril",
-      "stars": 204,
+      "stars": 206,
       "top_author_share": 0.511,
       "topics": [
         "agentic-coding",
@@ -22475,7 +22500,7 @@
         "Sandbox / VM",
         "Web UI"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 1,
       "full_name": "JesseRWeigel/toryo",
@@ -23124,9 +23149,9 @@
     "jonathanriche/verde": {
       "archived": false,
       "bots": 1,
-      "closed_issues": 62,
-      "commits_90d": 1028,
-      "commits_all_time": 2319,
+      "closed_issues": 63,
+      "commits_90d": 1025,
+      "commits_all_time": 2373,
       "contributors": 4,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-03-24T13:34:36Z",
@@ -23144,9 +23169,9 @@
         "MCP",
         "ACP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 4,
+      "forks": 5,
       "full_name": "JonathanRiche/verde",
       "github_description": "Native Zig desktop workspace for AI coding agents: run Claude Code, Codex, Cursor and more side by side with a terminal and browser. Local-first, MIT.",
       "homepage": "https://verdeai.dev",
@@ -23154,30 +23179,30 @@
       "languages": [
         {
           "name": "Zig",
-          "share": 0.749
+          "share": 0.736
         },
         {
           "name": "Swift",
-          "share": 0.082
+          "share": 0.089
         },
         {
           "name": "Kotlin",
-          "share": 0.069
+          "share": 0.073
         },
         {
           "name": "TypeScript",
-          "share": 0.064
-        },
-        {
-          "name": "C",
-          "share": 0.008
-        },
-        {
-          "name": "Shell",
-          "share": 0.007
+          "share": 0.068
         },
         {
           "name": "JavaScript",
+          "share": 0.009
+        },
+        {
+          "name": "C",
+          "share": 0.007
+        },
+        {
+          "name": "Shell",
           "share": 0.006
         },
         {
@@ -23186,25 +23211,25 @@
         },
         {
           "name": "Python",
-          "share": 0.004
+          "share": 0.003
         },
         {
           "name": "PowerShell",
           "share": 0.003
         }
       ],
-      "last_commit_at": "2026-11-23T18:21:42Z",
-      "latest_release_at": "2026-11-23T19:41:05Z",
+      "last_commit_at": "2026-12-05T18:44:07Z",
+      "latest_release_at": "2026-12-02T01:31:04Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.1.130",
+      "latest_release_tag": "v0.1.131",
       "license": "MIT",
       "open_issues": 26,
       "open_prs": 2,
-      "pushed_at": "2026-11-23T19:04:45Z",
+      "pushed_at": "2026-12-05T18:44:08Z",
       "readme_found": true,
-      "releases_12m": 90,
+      "releases_12m": 91,
       "repo": "JonathanRiche/verde",
-      "stars": 37,
+      "stars": 39,
       "top_author_share": 0.985,
       "topics": [
         "ade",
@@ -23398,8 +23423,8 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 2,
-      "commits_90d": 64,
-      "commits_all_time": 503,
+      "commits_90d": 86,
+      "commits_all_time": 527,
       "contributors": 2,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-02-04T14:37:22Z",
@@ -23416,9 +23441,9 @@
         "MCP",
         "A2A"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 15,
+      "forks": 16,
       "full_name": "Jovancoding/Network-AI",
       "github_description": "Traffic light for AI Agents and TypeScript/Node multi-agent orchestrator with shared state, guardrails, and adapters for 32 AI frameworks",
       "homepage": "https://network-ai.org/",
@@ -23426,15 +23451,15 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.906
+          "share": 0.909
         },
         {
           "name": "Python",
-          "share": 0.042
+          "share": 0.045
         },
         {
           "name": "HTML",
-          "share": 0.042
+          "share": 0.037
         },
         {
           "name": "JavaScript",
@@ -23449,18 +23474,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-23T23:06:00Z",
-      "latest_release_at": "2026-11-07T15:10:10Z",
+      "last_commit_at": "2026-12-05T22:06:18Z",
+      "latest_release_at": "2026-12-05T22:31:14Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v6.0.1",
+      "latest_release_tag": "v7.4.0",
       "license": "MIT",
       "open_issues": 0,
-      "open_prs": 2,
-      "pushed_at": "2026-11-23T23:06:10Z",
+      "open_prs": 0,
+      "pushed_at": "2026-12-05T22:06:26Z",
       "readme_found": true,
-      "releases_12m": 170,
+      "releases_12m": 176,
       "repo": "Jovancoding/Network-AI",
-      "stars": 91,
+      "stars": 92,
       "top_author_share": 0.875,
       "topics": [
         "agent-framework",
@@ -23504,7 +23529,7 @@
         "Kanban / task board",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 92,
       "full_name": "JPeetz/Hermes-Studio",
@@ -23546,13 +23571,13 @@
       "latest_release_prerelease": false,
       "latest_release_tag": "v1.3.0",
       "license": "NOASSERTION",
-      "open_issues": 9,
+      "open_issues": 10,
       "open_prs": 3,
       "pushed_at": "2026-07-03T14:53:04Z",
       "readme_found": true,
       "releases_12m": 5,
       "repo": "JPeetz/Hermes-Studio",
-      "stars": 427,
+      "stars": 433,
       "top_author_share": 0.993,
       "topics": [
         "ai",
@@ -23759,9 +23784,9 @@
     "kangentic/kangentic": {
       "archived": false,
       "bots": 1,
-      "closed_issues": 70,
-      "commits_90d": 2589,
-      "commits_all_time": 4515,
+      "closed_issues": 105,
+      "commits_90d": 2959,
+      "commits_all_time": 4941,
       "contributors": 11,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-02-22T19:46:32Z",
@@ -23780,9 +23805,9 @@
         "MCP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 25,
+      "forks": 26,
       "full_name": "Kangentic/kangentic",
       "github_description": "An agentic development environment for AI coding agents",
       "homepage": "https://kangentic.com",
@@ -23829,18 +23854,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T15:14:58Z",
-      "latest_release_at": "2026-11-30T14:47:21Z",
+      "last_commit_at": "2026-12-07T10:33:38Z",
+      "latest_release_at": "2026-12-07T10:06:08Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.66.0",
+      "latest_release_tag": "v0.71.0",
       "license": "AGPL-3.0",
-      "open_issues": 0,
-      "open_prs": 0,
-      "pushed_at": "2026-11-30T15:15:10Z",
+      "open_issues": 7,
+      "open_prs": 1,
+      "pushed_at": "2026-12-07T10:33:49Z",
       "readme_found": true,
-      "releases_12m": 81,
+      "releases_12m": 86,
       "repo": "Kangentic/kangentic",
-      "stars": 155,
+      "stars": 159,
       "top_author_share": 0.986,
       "topics": [
         "agentic-ai",
@@ -23861,9 +23886,9 @@
     "kc1t/alethe-agents": {
       "archived": false,
       "bots": 1,
-      "closed_issues": 113,
+      "closed_issues": 110,
       "commits_90d": 419,
-      "commits_all_time": 788,
+      "commits_all_time": 796,
       "contributors": 56,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-06-15T19:13:22Z",
@@ -23880,7 +23905,7 @@
         "Desktop app",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 149,
       "full_name": "Kc1t/alethe-agents",
@@ -23890,23 +23915,23 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.562
+          "share": 0.556
         },
         {
           "name": "Rust",
-          "share": 0.287
+          "share": 0.298
         },
         {
           "name": "CSS",
-          "share": 0.076
+          "share": 0.074
         },
         {
           "name": "HTML",
-          "share": 0.029
+          "share": 0.028
         },
         {
           "name": "Python",
-          "share": 0.028
+          "share": 0.027
         },
         {
           "name": "JavaScript",
@@ -23929,18 +23954,18 @@
           "share": 0.001
         }
       ],
-      "last_commit_at": "2026-11-30T13:46:11Z",
-      "latest_release_at": "2026-09-20T15:10:56Z",
+      "last_commit_at": "2026-12-07T15:27:35Z",
+      "latest_release_at": "2026-12-03T20:22:02Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v1.7.0",
+      "latest_release_tag": "v1.7.5",
       "license": "AGPL-3.0",
-      "open_issues": 43,
-      "open_prs": 31,
-      "pushed_at": "2026-11-30T13:46:13Z",
+      "open_issues": 47,
+      "open_prs": 33,
+      "pushed_at": "2026-12-07T15:27:40Z",
       "readme_found": true,
-      "releases_12m": 9,
+      "releases_12m": 10,
       "repo": "Kc1t/alethe-agents",
-      "stars": 1246,
+      "stars": 1264,
       "top_author_share": 0.546,
       "topics": [
         "agents",
@@ -24135,7 +24160,7 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 12,
-      "commits_90d": 235,
+      "commits_90d": 172,
       "commits_all_time": 1069,
       "contributors": 3,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -24149,7 +24174,7 @@
         "Qwen Code",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 28,
       "full_name": "Keesan12/martin-loop",
@@ -24221,7 +24246,7 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 53,
-      "commits_90d": 282,
+      "commits_90d": 255,
       "commits_all_time": 1088,
       "contributors": 5,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -24233,7 +24258,7 @@
         "Cursor",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 70,
       "full_name": "KimYx0207/Meta_Kim",
@@ -24268,12 +24293,12 @@
       "latest_release_tag": "v3.16.3",
       "license": "Apache-2.0",
       "open_issues": 4,
-      "open_prs": 2,
-      "pushed_at": "2026-11-30T05:54:14Z",
+      "open_prs": 5,
+      "pushed_at": "2026-12-01T05:41:54Z",
       "readme_found": true,
       "releases_12m": 205,
       "repo": "KimYx0207/Meta_Kim",
-      "stars": 290,
+      "stars": 293,
       "top_author_share": 0.983,
       "topics": [
         "agent-governance",
@@ -24306,7 +24331,7 @@
         "Claude Code",
         "Codex"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 0,
       "full_name": "KnoxOps/agent-runbook",
@@ -24327,7 +24352,7 @@
       "readme_found": true,
       "releases_12m": 0,
       "repo": "KnoxOps/agent-runbook",
-      "stars": 14,
+      "stars": 16,
       "top_author_share": 1.0,
       "topics": [
         "agent",
@@ -24774,9 +24799,9 @@
     "latand/delegatus": {
       "archived": false,
       "bots": 2,
-      "closed_issues": 1004,
-      "commits_90d": 3285,
-      "commits_all_time": 5601,
+      "closed_issues": 1121,
+      "commits_90d": 3331,
+      "commits_all_time": 5717,
       "contributors": 4,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-07-03T13:17:32Z",
@@ -24789,7 +24814,7 @@
         "MCP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 15,
       "full_name": "Latand/delegatus",
@@ -24799,11 +24824,11 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.977
+          "share": 0.978
         },
         {
           "name": "JavaScript",
-          "share": 0.01
+          "share": 0.009
         },
         {
           "name": "Python",
@@ -24819,7 +24844,7 @@
         },
         {
           "name": "Shell",
-          "share": 0.001
+          "share": 0.0
         },
         {
           "name": "HTML",
@@ -24834,18 +24859,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T15:50:37Z",
+      "last_commit_at": "2026-12-07T15:16:36Z",
       "latest_release_at": "2026-11-30T04:09:58Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v2.6.0",
       "license": "MIT",
-      "open_issues": 499,
-      "open_prs": 69,
-      "pushed_at": "2026-11-30T15:51:22Z",
+      "open_issues": 441,
+      "open_prs": 107,
+      "pushed_at": "2026-12-07T15:31:15Z",
       "readme_found": true,
       "releases_12m": 18,
       "repo": "Latand/delegatus",
-      "stars": 42,
+      "stars": 44,
       "top_author_share": 0.993,
       "topics": [
         "agent-orchestration",
@@ -24870,8 +24895,8 @@
       "archived": false,
       "bots": 3,
       "closed_issues": 5,
-      "commits_90d": 3748,
-      "commits_all_time": 5367,
+      "commits_90d": 3883,
+      "commits_all_time": 5576,
       "contributors": 2,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-01-13T16:19:07Z",
@@ -24885,7 +24910,7 @@
         "Kanban / task board",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 28,
       "full_name": "LayerNorm/overlay",
@@ -24895,7 +24920,7 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.844
+          "share": 0.851
         },
         {
           "name": "JavaScript",
@@ -24903,15 +24928,15 @@
         },
         {
           "name": "HTML",
-          "share": 0.048
+          "share": 0.045
         },
         {
           "name": "CSS",
-          "share": 0.046
+          "share": 0.043
         },
         {
           "name": "Swift",
-          "share": 0.006
+          "share": 0.005
         },
         {
           "name": "Go",
@@ -24934,18 +24959,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T10:51:28Z",
-      "latest_release_at": "2026-11-29T11:48:45Z",
+      "last_commit_at": "2026-12-07T12:42:58Z",
+      "latest_release_at": "2026-12-07T12:57:06Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "desktop-v0.7.1",
+      "latest_release_tag": "desktop-v0.12.1",
       "license": "NOASSERTION",
       "open_issues": 81,
-      "open_prs": 90,
-      "pushed_at": "2026-11-30T12:41:01Z",
+      "open_prs": 94,
+      "pushed_at": "2026-12-07T15:46:42Z",
       "readme_found": true,
-      "releases_12m": 3,
+      "releases_12m": 10,
       "repo": "LayerNorm/overlay-web",
-      "stars": 202,
+      "stars": 203,
       "top_author_share": 1.0,
       "topics": [
         "ai",
@@ -24963,8 +24988,8 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 8,
-      "commits_90d": 298,
-      "commits_all_time": 1197,
+      "commits_90d": 299,
+      "commits_all_time": 1217,
       "contributors": 30,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2024-07-03T11:00:32Z",
@@ -24976,9 +25001,9 @@
         "Web UI",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 89,
+      "forks": 95,
       "full_name": "LazyAGI/LazyMind",
       "github_description": "An AI Skill Runtime for knowledge-intensive work which makes everything under your control.",
       "homepage": "",
@@ -24986,31 +25011,31 @@
       "languages": [
         {
           "name": "Go",
-          "share": 0.305
+          "share": 0.32
         },
         {
           "name": "TypeScript",
-          "share": 0.285
-        },
-        {
-          "name": "HTML",
-          "share": 0.184
+          "share": 0.276
         },
         {
           "name": "Python",
-          "share": 0.181
+          "share": 0.183
         },
         {
-          "name": "SCSS",
-          "share": 0.02
+          "name": "HTML",
+          "share": 0.174
         },
         {
           "name": "JavaScript",
-          "share": 0.018
+          "share": 0.022
+        },
+        {
+          "name": "SCSS",
+          "share": 0.019
         },
         {
           "name": "PLpgSQL",
-          "share": 0.004
+          "share": 0.003
         },
         {
           "name": "Shell",
@@ -25021,22 +25046,22 @@
           "share": 0.001
         },
         {
-          "name": "Makefile",
-          "share": 0.0
+          "name": "CSS",
+          "share": 0.001
         }
       ],
-      "last_commit_at": "2026-11-30T09:23:26Z",
+      "last_commit_at": "2026-12-07T09:14:16Z",
       "latest_release_at": "2026-11-18T07:06:31Z",
       "latest_release_prerelease": false,
       "latest_release_tag": "v0.5.1",
       "license": "Apache-2.0",
-      "open_issues": 8,
-      "open_prs": 24,
-      "pushed_at": "2026-11-30T09:23:27Z",
+      "open_issues": 9,
+      "open_prs": 29,
+      "pushed_at": "2026-12-07T09:14:17Z",
       "readme_found": true,
       "releases_12m": 5,
       "repo": "LazyAGI/LazyMind",
-      "stars": 938,
+      "stars": 1035,
       "top_author_share": 0.21,
       "topics": [
         "ai",
@@ -25326,7 +25351,7 @@
         "MCP",
         "ACP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 5,
       "full_name": "LeulAria/volt",
@@ -25386,7 +25411,7 @@
       "readme_found": true,
       "releases_12m": 6,
       "repo": "LeulAria/volt",
-      "stars": 36,
+      "stars": 38,
       "top_author_share": 0.998,
       "topics": [
         "agent-client-protocol",
@@ -26478,7 +26503,7 @@
         "Kanban / task board",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 20,
       "full_name": "MarlBurroW/hivekeep",
@@ -26522,11 +26547,11 @@
       "license": "MIT",
       "open_issues": 7,
       "open_prs": 22,
-      "pushed_at": "2026-11-29T15:30:12Z",
+      "pushed_at": "2026-12-06T15:37:28Z",
       "readme_found": true,
       "releases_12m": 13,
       "repo": "MarlBurroW/hivekeep",
-      "stars": 84,
+      "stars": 89,
       "top_author_share": 0.942,
       "topics": [
         "agents",
@@ -26548,8 +26573,8 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 7,
-      "commits_90d": 649,
-      "commits_all_time": 825,
+      "commits_90d": 810,
+      "commits_all_time": 988,
       "contributors": 1,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-07-27T22:27:36Z",
@@ -26564,29 +26589,29 @@
         "MCP",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 6,
+      "forks": 7,
       "full_name": "MarlBurroW/sillage",
       "github_description": "One workspace for your coding agents: Claude Code, Codex, OpenCode, Grok Build and Antigravity. Desktop app or self-hosted server.",
-      "homepage": "https://marlburrow.github.io/sillage/",
+      "homepage": "https://usesillage.dev/",
       "language": "TypeScript",
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.762
-        },
-        {
-          "name": "JavaScript",
-          "share": 0.15
+          "share": 0.637
         },
         {
           "name": "HTML",
-          "share": 0.07
+          "share": 0.195
+        },
+        {
+          "name": "JavaScript",
+          "share": 0.153
         },
         {
           "name": "CSS",
-          "share": 0.014
+          "share": 0.012
         },
         {
           "name": "Shell",
@@ -26613,20 +26638,35 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T01:42:50Z",
-      "latest_release_at": "2026-11-29T22:43:32Z",
+      "last_commit_at": "2026-12-07T13:35:46Z",
+      "latest_release_at": "2026-12-06T22:08:48Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.47.0",
+      "latest_release_tag": "v0.57.0",
       "license": "MIT",
       "open_issues": 0,
       "open_prs": 1,
-      "pushed_at": "2026-11-30T01:43:30Z",
+      "pushed_at": "2026-12-07T13:57:04Z",
       "readme_found": true,
-      "releases_12m": 57,
+      "releases_12m": 67,
       "repo": "MarlBurroW/sillage",
-      "stars": 17,
+      "stars": 67,
       "top_author_share": 1.0,
-      "topics": [],
+      "topics": [
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "developer-tools",
+        "docker",
+        "mcp",
+        "mobile-first",
+        "openai-codex",
+        "pwa",
+        "self-hosted",
+        "typescript",
+        "vibe-coding",
+        "web-ui"
+      ],
       "url": "https://github.com/MarlBurroW/sillage"
     },
     "mastra-ai/mastra": {
@@ -27046,7 +27086,7 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 9,
-      "commits_90d": 172,
+      "commits_90d": 71,
       "commits_all_time": 502,
       "contributors": 6,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -27055,9 +27095,9 @@
         "Containers",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 90,
+      "forks": 92,
       "full_name": "Merit-Systems/OpenInstinct",
       "github_description": "iMessage personal assistant + password vault",
       "homepage": "https://openinstinct.sh",
@@ -27088,7 +27128,7 @@
       "readme_found": true,
       "releases_12m": 0,
       "repo": "Merit-Systems/OpenInstinct",
-      "stars": 504,
+      "stars": 510,
       "top_author_share": 0.331,
       "topics": [
         "agent",
@@ -27202,7 +27242,7 @@
         "Sandbox / VM",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 9,
       "full_name": "Michaelliv/mercury",
@@ -27934,8 +27974,8 @@
       "archived": false,
       "bots": 1,
       "closed_issues": 0,
-      "commits_90d": 2557,
-      "commits_all_time": 2732,
+      "commits_90d": 2631,
+      "commits_all_time": 2818,
       "contributors": 2,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-07-24T13:01:47Z",
@@ -27957,7 +27997,7 @@
         "Mobile",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 3,
       "full_name": "MindFlock/MindFlock",
@@ -27998,16 +28038,16 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-27T20:14:28Z",
-      "latest_release_at": "2026-11-27T20:15:04Z",
+      "last_commit_at": "2026-12-07T15:45:23Z",
+      "latest_release_at": "2026-12-06T17:12:30Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.14.37",
+      "latest_release_tag": "v0.14.45",
       "license": "Apache-2.0",
       "open_issues": 2,
-      "open_prs": 0,
-      "pushed_at": "2026-11-27T20:14:48Z",
+      "open_prs": 3,
+      "pushed_at": "2026-12-07T15:49:34Z",
       "readme_found": true,
-      "releases_12m": 100,
+      "releases_12m": 108,
       "repo": "MindFlock/MindFlock",
       "stars": 16,
       "top_author_share": 0.997,
@@ -28294,9 +28334,9 @@
     "mng-dev-ai/agentrove": {
       "archived": false,
       "bots": 0,
-      "closed_issues": 64,
-      "commits_90d": 1556,
-      "commits_all_time": 3578,
+      "closed_issues": 89,
+      "commits_90d": 1830,
+      "commits_all_time": 3864,
       "contributors": 4,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-12-15T00:46:56Z",
@@ -28315,9 +28355,9 @@
         "MCP",
         "ACP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 67,
+      "forks": 66,
       "full_name": "Mng-dev-ai/agentrove",
       "github_description": "Self-hosted AI coding workspace to run and orchestrate Claude Code, Codex, Copilot, Cursor, Grok and OpenCode agents — multi-agent workflows, personas, and ACP-powered sandboxes",
       "homepage": "",
@@ -28325,23 +28365,23 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.513
+          "share": 0.502
         },
         {
           "name": "Python",
-          "share": 0.395
+          "share": 0.407
         },
         {
           "name": "SCSS",
-          "share": 0.072
+          "share": 0.067
         },
         {
           "name": "Rust",
-          "share": 0.01
+          "share": 0.009
         },
         {
           "name": "JavaScript",
-          "share": 0.003
+          "share": 0.008
         },
         {
           "name": "Shell",
@@ -28364,18 +28404,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-29T20:35:11Z",
-      "latest_release_at": "2026-11-29T06:22:53Z",
+      "last_commit_at": "2026-12-07T12:51:49Z",
+      "latest_release_at": "2026-12-06T21:40:34Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.1.91",
+      "latest_release_tag": "v0.1.99",
       "license": "Apache-2.0",
-      "open_issues": 3,
-      "open_prs": 2,
-      "pushed_at": "2026-11-30T11:44:06Z",
+      "open_issues": 4,
+      "open_prs": 0,
+      "pushed_at": "2026-12-07T12:51:49Z",
       "readme_found": true,
-      "releases_12m": 92,
+      "releases_12m": 100,
       "repo": "Mng-dev-ai/agentrove",
-      "stars": 344,
+      "stars": 350,
       "top_author_share": 0.994,
       "topics": [
         "agent",
@@ -28833,7 +28873,7 @@
       "archived": false,
       "bots": 4,
       "closed_issues": 3,
-      "commits_90d": 7027,
+      "commits_90d": 6229,
       "commits_all_time": 9984,
       "contributors": 473,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -28852,7 +28892,7 @@
         "ACP",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 2,
       "full_name": "Mr-Dark-debug/Moonfold",
@@ -28912,7 +28952,7 @@
       "readme_found": true,
       "releases_12m": 9,
       "repo": "Mr-Dark-debug/Moonfold",
-      "stars": 6,
+      "stars": 5,
       "top_author_share": 0.423,
       "topics": [
         "agentic-coding",
@@ -28992,9 +29032,9 @@
         "Desktop app",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 24,
+      "forks": 25,
       "full_name": "MrLesk/agents-council",
       "github_description": "Agent-to-Agent MCP communication tool for feedback requests",
       "homepage": "https://agents-council.com",
@@ -29028,7 +29068,7 @@
       "readme_found": true,
       "releases_12m": 4,
       "repo": "MrLesk/agents-council",
-      "stars": 76,
+      "stars": 78,
       "top_author_share": 1.0,
       "topics": [
         "agents",
@@ -29482,9 +29522,9 @@
     "nanmicoder/cc-haha": {
       "archived": false,
       "bots": 0,
-      "closed_issues": 1314,
-      "commits_90d": 870,
-      "commits_all_time": 2747,
+      "closed_issues": 1339,
+      "commits_90d": 864,
+      "commits_all_time": 2810,
       "contributors": 45,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-03-31T17:30:14Z",
@@ -29497,9 +29537,9 @@
         "MCP",
         "ACP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 8620,
+      "forks": 8617,
       "full_name": "NanmiCoder/cc-haha",
       "github_description": "本地优先的跨平台 Claude Code / AI Agent 桌面工作台：多 Agent 协作、Git Worktree、代码 Diff、技能市场、多模型、Computer Use、桌面宠物；支持微信、飞书、钉钉及 H5 等远程访问。 | Local-first Claude Code / AI Agent desktop workspace: multi-agent teams, Git worktrees, diffs, skills marketplace, multi-model, Computer Use, task-aware desktop pets; remote via WeChat, Feishu, DingTalk, Telegram, WhatsApp & H5.",
       "homepage": "https://cchaha.ai",
@@ -29507,15 +29547,15 @@
       "languages": [
         {
           "name": "TypeScript",
-          "share": 0.821
+          "share": 0.825
         },
         {
           "name": "Rust",
-          "share": 0.132
+          "share": 0.129
         },
         {
           "name": "Swift",
-          "share": 0.016
+          "share": 0.015
         },
         {
           "name": "Python",
@@ -29526,15 +29566,15 @@
           "share": 0.006
         },
         {
+          "name": "Shell",
+          "share": 0.003
+        },
+        {
           "name": "JavaScript",
           "share": 0.003
         },
         {
           "name": "CSS",
-          "share": 0.003
-        },
-        {
-          "name": "Shell",
           "share": 0.003
         },
         {
@@ -29546,18 +29586,18 @@
           "share": 0.001
         }
       ],
-      "last_commit_at": "2026-11-30T07:35:15Z",
-      "latest_release_at": "2026-11-29T10:39:56Z",
+      "last_commit_at": "2026-12-06T19:42:19Z",
+      "latest_release_at": "2026-12-06T20:07:20Z",
       "latest_release_prerelease": false,
-      "latest_release_tag": "v0.9.2",
+      "latest_release_tag": "v0.9.4",
       "license": "NOASSERTION",
-      "open_issues": 115,
-      "open_prs": 111,
-      "pushed_at": "2026-11-30T07:37:56Z",
+      "open_issues": 130,
+      "open_prs": 115,
+      "pushed_at": "2026-12-06T19:42:29Z",
       "readme_found": true,
-      "releases_12m": 64,
+      "releases_12m": 66,
       "repo": "NanmiCoder/cc-haha",
-      "stars": 15653,
+      "stars": 15765,
       "top_author_share": 0.934,
       "topics": [
         "agent",
@@ -29687,9 +29727,9 @@
         "ACP",
         "Kanban / task board"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 42,
+      "forks": 41,
       "full_name": "Naroh091/hermes-war-room",
       "github_description": "UI layer for the native Hermes orchestration features",
       "homepage": "",
@@ -29723,7 +29763,7 @@
       "readme_found": true,
       "releases_12m": 9,
       "repo": "Naroh091/hermes-war-room",
-      "stars": 360,
+      "stars": 359,
       "top_author_share": 0.857,
       "topics": [
         "agent",
@@ -29737,7 +29777,7 @@
       "archived": false,
       "bots": 0,
       "closed_issues": 4,
-      "commits_90d": 13,
+      "commits_90d": 9,
       "commits_all_time": 112,
       "contributors": 7,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
@@ -29750,9 +29790,9 @@
         "Sandbox / VM",
         "Desktop app"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 146,
+      "forks": 145,
       "full_name": "NateBJones-Projects/ringer",
       "github_description": "Ringer — parallel AI-agent swarm orchestrator. Ringside — its native mission-control HUD. Fable-quality output without Fable-level burn.",
       "homepage": "",
@@ -30050,9 +30090,9 @@
     "neuralnomadsai/codenomad": {
       "archived": false,
       "bots": 3,
-      "closed_issues": 451,
-      "commits_90d": 1064,
-      "commits_all_time": 2412,
+      "closed_issues": 463,
+      "commits_90d": 4292,
+      "commits_all_time": 5656,
       "contributors": 26,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-11-01T23:29:24Z",
@@ -30062,46 +30102,39 @@
         "Containers",
         "Sandbox / VM",
         "Desktop app",
+        "Mobile",
         "MCP"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 182,
+      "forks": 181,
       "full_name": "NeuralNomadsAI/CodeNomad",
       "github_description": "CodeNomad: The command center that puts AI coding on steroids.",
       "homepage": "https://codenomad.neuralnomadsai.org/",
-      "language": "TypeScript",
+      "language": "Rust",
       "languages": [
         {
-          "name": "TypeScript",
-          "share": 0.869
+          "name": "Rust",
+          "share": 0.83
         },
         {
-          "name": "Rust",
-          "share": 0.059
+          "name": "TypeScript",
+          "share": 0.109
         },
         {
           "name": "JavaScript",
-          "share": 0.052
+          "share": 0.055
         },
         {
-          "name": "CSS",
-          "share": 0.013
-        },
-        {
-          "name": "C",
+          "name": "Kotlin",
           "share": 0.003
-        },
-        {
-          "name": "Python",
-          "share": 0.001
         },
         {
           "name": "PowerShell",
           "share": 0.001
         },
         {
-          "name": "Objective-C",
+          "name": "Shell",
           "share": 0.001
         },
         {
@@ -30109,22 +30142,26 @@
           "share": 0.001
         },
         {
-          "name": "C#",
+          "name": "CSS",
+          "share": 0.0
+        },
+        {
+          "name": "Python",
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-30T14:38:27Z",
-      "latest_release_at": "2026-11-30T15:05:47Z",
-      "latest_release_prerelease": false,
-      "latest_release_tag": "v1.2.1",
+      "last_commit_at": "2026-12-07T15:21:01Z",
+      "latest_release_at": "2026-12-07T10:36:58Z",
+      "latest_release_prerelease": true,
+      "latest_release_tag": "v2.0.0-dev-20261207-96c00db7",
       "license": "MIT",
-      "open_issues": 5,
-      "open_prs": 1,
-      "pushed_at": "2026-11-30T15:52:51Z",
+      "open_issues": 10,
+      "open_prs": 6,
+      "pushed_at": "2026-12-07T15:51:54Z",
       "readme_found": true,
-      "releases_12m": 333,
+      "releases_12m": 365,
       "repo": "NeuralNomadsAI/CodeNomad",
-      "stars": 2684,
+      "stars": 2686,
       "top_author_share": 0.547,
       "topics": [
         "agentic-coding",
@@ -30397,7 +30434,7 @@
       "features": [
         "Claude Code"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 9,
       "full_name": "NikitaDmitrieff/auto-co-meta",
@@ -30445,7 +30482,7 @@
       "readme_found": true,
       "releases_12m": 6,
       "repo": "NikitaDmitrieff/auto-co-meta",
-      "stars": 51,
+      "stars": 53,
       "top_author_share": 1.0,
       "topics": [
         "ai-agents",
@@ -30716,7 +30753,7 @@
         "Gemini CLI",
         "Containers"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
       "forks": 38,
       "full_name": "NO-CHATBOT-REVOLUTION/full-self-coding",
@@ -30845,9 +30882,9 @@
     "nousresearch/hermes-agent": {
       "archived": false,
       "bots": 2,
-      "closed_issues": 22596,
-      "commits_90d": 51046,
-      "commits_all_time": 78206,
+      "closed_issues": 23582,
+      "commits_90d": 50525,
+      "commits_all_time": 83778,
       "contributors": 399,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2025-07-22T22:22:28Z",
@@ -30861,9 +30898,9 @@
         "MCP",
         "Scheduled runs"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 60763,
+      "forks": 61344,
       "full_name": "NousResearch/hermes-agent",
       "github_description": "The agent that grows with you",
       "homepage": "https://hermes-agent.nousresearch.com",
@@ -30871,19 +30908,23 @@
       "languages": [
         {
           "name": "Python",
-          "share": 0.726
+          "share": 0.688
         },
         {
           "name": "TypeScript",
-          "share": 0.24
+          "share": 0.276
         },
         {
           "name": "JavaScript",
-          "share": 0.018
+          "share": 0.017
+        },
+        {
+          "name": "CSS",
+          "share": 0.006
         },
         {
           "name": "Shell",
-          "share": 0.005
+          "share": 0.004
         },
         {
           "name": "PowerShell",
@@ -30895,10 +30936,6 @@
         },
         {
           "name": "Rust",
-          "share": 0.002
-        },
-        {
-          "name": "CSS",
           "share": 0.001
         },
         {
@@ -30910,18 +30947,18 @@
           "share": 0.001
         }
       ],
-      "last_commit_at": "2026-11-30T15:22:15Z",
-      "latest_release_at": "2026-11-30T08:27:19Z",
+      "last_commit_at": "2026-12-07T15:13:51Z",
+      "latest_release_at": "2026-12-04T08:03:28Z",
       "latest_release_prerelease": true,
-      "latest_release_tag": "canary.20261130T065826Z-v0.23.5",
+      "latest_release_tag": "canary.20261204T064749Z-v0.23.6",
       "license": "MIT",
-      "open_issues": 20055,
-      "open_prs": 34615,
-      "pushed_at": "2026-11-30T15:51:54Z",
+      "open_issues": 20213,
+      "open_prs": 34362,
+      "pushed_at": "2026-12-07T15:44:21Z",
       "readme_found": true,
-      "releases_12m": 64,
+      "releases_12m": 63,
       "repo": "NousResearch/hermes-agent",
-      "stars": 267197,
+      "stars": 268942,
       "top_author_share": 0.481,
       "topics": [
         "ai",
@@ -31501,9 +31538,9 @@
     "nvidia/nemoclaw": {
       "archived": false,
       "bots": 4,
-      "closed_issues": 4949,
-      "commits_90d": 1217,
-      "commits_all_time": 6444,
+      "closed_issues": 4988,
+      "commits_90d": 1081,
+      "commits_all_time": 6479,
       "contributors": 180,
       "contributors_fetched_at": "2026-11-15T13:44:47+00:00",
       "created_at": "2026-03-15T17:04:09Z",
@@ -31515,9 +31552,9 @@
         "Containers",
         "Sandbox / VM"
       ],
-      "fetched_at": "2026-11-30T15:52:44+00:00",
+      "fetched_at": "2026-12-07T15:52:00+00:00",
       "fork": false,
-      "forks": 3238,
+      "forks": 3248,
       "full_name": "NVIDIA/NemoClaw",
       "github_description": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
       "homepage": "https://docs.nvidia.com/nemoclaw/latest/",
@@ -31560,15 +31597,18 @@
           "share": 0.0
         }
       ],
-      "last_commit_at": "2026-11-26T07:01:22Z",
+      "last_commit_at": "2026-12-07T14:50:33Z",
+      "latest_release_at": "2026-12-04T05:08:59Z",
+      "latest_release_prerelease": false,
+      "latest_release_tag": "v0.1.0",
       "license": "Apache-2.0",
-      "open_issues": 177,
-      "open_prs": 139,
-      "pushed_at": "2026-11-30T15:46:35Z",
+      "open_issues": 216,
+      "open_prs": 124,
+      "pushed_at": "2026-12-07T15:46:25Z",
       "readme_found": true,
-      "releases_12m": 0,
+      "releases_12m": 1,
       "repo": "NVIDIA/NemoClaw",
-      "stars": 23113,
+      "stars": 23161,
       "top_author_share": 0.17,
       "topics": [
         "ai-agents",

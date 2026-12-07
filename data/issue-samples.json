@@ -2,13 +2,16 @@
   "0-ai-ug/cate": {
     "answered": 0,
     "cache": {
-      "I_kwDORz9lBc8AAAABP8xvcA": {
+      "I_kwDORz9lBc8AAAABS7SVUA": {
+        "result": "unanswered"
+      },
+      "I_kwDORz9lBc8AAAABUuEXXA": {
         "result": "unanswered"
       },
       "I_kwDORz9lBc8AAAABUuWjrw": {
         "result": "unanswered"
       },
-      "I_kwDORz9lBc8AAAABUuYalg": {
+      "I_kwDORz9lBc8AAAABe-miOg": {
         "result": "unanswered"
       },
       "I_kwDORz9lBc8AAAABe-x5FQ": {
@@ -20,7 +23,7 @@
     },
     "closed": 110,
     "completion_days": 36.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
@@ -31,15 +34,15 @@
     },
     "reply_hours": null,
     "sampled": 6,
-    "unanswered": 5,
-    "unknown": 1
+    "unanswered": 6,
+    "unknown": 0
   },
   "0xmmo/crew": {
     "answered": 0,
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -58,7 +61,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -98,7 +101,7 @@
     },
     "closed": 6,
     "completion_days": 15.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
@@ -121,7 +124,7 @@
     },
     "closed": 16,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 13,
     "outcomes": {
@@ -140,7 +143,7 @@
     "cache": {},
     "closed": 67,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 26,
     "outcomes": {
@@ -178,7 +181,7 @@
     },
     "closed": 112,
     "completion_days": 0.3,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 37,
     "outcomes": {
@@ -198,25 +201,25 @@
       "I_kwDOMaExEc8AAAABRp-eaw": {
         "result": "unanswered"
       },
-      "I_kwDOMaExEc8AAAABUmJfkw": {
+      "I_kwDOMaExEc8AAAABXM2R8A": {
         "result": "unanswered"
       },
-      "I_kwDOMaExEc8AAAABZPGCIg": {
+      "I_kwDOMaExEc8AAAABbXLlxQ": {
         "result": "unanswered"
       },
-      "I_kwDOMaExEc8AAAABbcUN4g": {
+      "I_kwDOMaExEc8AAAABbop84A": {
         "result": "unanswered"
       },
-      "I_kwDOMaExEc8AAAABdN3-nQ": {
+      "I_kwDOMaExEc8AAAABdNyA9w": {
         "result": "unanswered"
       },
-      "I_kwDOMaExEc8AAAABdNvc_Q": {
+      "I_kwDOMaExEc8AAAABjwoZUg": {
         "result": "unanswered"
       }
     },
     "closed": 160,
     "completion_days": 0.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 45,
     "outcomes": {
@@ -252,15 +255,15 @@
         "result": "unanswered"
       }
     },
-    "closed": 43,
+    "closed": 44,
     "completion_days": 0.6,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
-      "COMPLETED": 4,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 2,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -269,74 +272,70 @@
     "unknown": 0
   },
   "777genius/agent-teams-ai": {
-    "answered": 4,
+    "answered": 3,
     "cache": {
-      "I_kwDORVTEtM8AAAABQTSZJw": {
-        "hours": 94.01416666666667,
+      "I_kwDORVTEtM8AAAABR6Hv9A": {
+        "hours": 6.134722222222222,
         "result": "answered"
       },
-      "I_kwDORVTEtM8AAAABSTignw": {
-        "hours": 11.4175,
+      "I_kwDORVTEtM8AAAABS_1R6w": {
+        "hours": 75.44833333333334,
         "result": "answered"
       },
-      "I_kwDORVTEtM8AAAABUCf5DQ": {
+      "I_kwDORVTEtM8AAAABZb47cQ": {
         "result": "unanswered"
       },
-      "I_kwDORVTEtM8AAAABagseTQ": {
+      "I_kwDORVTEtM8AAAABbbiwVA": {
+        "hours": 0.029166666666666667,
+        "result": "answered"
+      },
+      "I_kwDORVTEtM8AAAABiDHGwg": {
         "result": "unanswered"
       },
-      "I_kwDORVTEtM8AAAABdrQjiA": {
-        "hours": 9.543888888888889,
-        "result": "answered"
-      },
-      "I_kwDORVTEtM8AAAABjKTYrw": {
-        "hours": 6.1691666666666665,
-        "result": "answered"
+      "I_kwDORVTEtM8AAAABjcEXfg": {
+        "result": "unanswered"
       }
     },
     "closed": 79,
-    "completion_days": 6.6,
-    "date": "2026-12-05",
+    "completion_days": 2.6,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 33,
+    "open": 35,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 10.5,
+    "reply_hours": 6.1,
     "sampled": 6,
-    "unanswered": 2,
+    "unanswered": 3,
     "unknown": 0
   },
   "a2aproject/a2a": {
     "answered": 0,
     "cache": {
-      "I_kwDOOOo1wM8AAAABhZy_ew": {
+      "I_kwDOOOo1wM8AAAABhhOBPQ": {
         "result": "unanswered"
       },
-      "I_kwDOOOo1wM8AAAABhZzbKw": {
+      "I_kwDOOOo1wM8AAAABhw-BeQ": {
         "result": "unanswered"
       },
-      "I_kwDOOOo1wM8AAAABhmFrcA": {
+      "I_kwDOOOo1wM8AAAABibdmRw": {
         "result": "unanswered"
       },
-      "I_kwDOOOo1wM8AAAABhzzL_A": {
+      "I_kwDOOOo1wM8AAAABj128rA": {
         "result": "unanswered"
       },
-      "I_kwDOOOo1wM8AAAABi9xHDw": {
-        "result": "unanswered"
-      },
-      "I_kwDOOOo1wM8AAAABibAz1w": {
+      "I_kwDOOOo1wM8AAAABjtRMYA": {
         "result": "unanswered"
       }
     },
-    "closed": 642,
-    "completion_days": 5.7,
-    "date": "2026-12-05",
+    "closed": 643,
+    "completion_days": 6.0,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 262,
+    "open": 265,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -345,8 +344,8 @@
     },
     "reply_hours": null,
     "sampled": 6,
-    "unanswered": 6,
-    "unknown": 0
+    "unanswered": 5,
+    "unknown": 1
   },
   "a5c-ai/babysitter": {
     "answered": 0,
@@ -372,7 +371,7 @@
     },
     "closed": 1187,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 408,
     "outcomes": {
@@ -389,16 +388,10 @@
   "aai-labs/agent-barn": {
     "answered": 0,
     "cache": {
-      "I_kwDOSU9_Ds8AAAABQGaNKg": {
-        "result": "unanswered"
-      },
-      "I_kwDOSU9_Ds8AAAABQOReNw": {
-        "result": "unanswered"
-      },
-      "I_kwDOSU9_Ds8AAAABQPUp0A": {
-        "result": "unanswered"
-      },
       "I_kwDOSU9_Ds8AAAABQpFaKg": {
+        "result": "unanswered"
+      },
+      "I_kwDOSU9_Ds8AAAABQupsyg": {
         "result": "unanswered"
       },
       "I_kwDOSU9_Ds8AAAABSg70Zw": {
@@ -410,7 +403,7 @@
     },
     "closed": 6,
     "completion_days": 16.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 8,
     "outcomes": {
@@ -420,37 +413,38 @@
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 6,
-    "unanswered": 6,
+    "sampled": 4,
+    "unanswered": 4,
     "unknown": 0
   },
   "aannoo/hcom": {
-    "answered": 2,
+    "answered": 3,
     "cache": {
       "I_kwDOPP7d2M8AAAABVPfzwQ": {
         "hours": 23.469722222222224,
         "result": "answered"
       },
-      "I_kwDOPP7d2M8AAAABXO6ugg": {
-        "result": "unanswered"
-      },
-      "I_kwDOPP7d2M8AAAABYeeg0A": {
-        "hours": 21.621666666666666,
+      "I_kwDOPP7d2M8AAAABYA27xQ": {
+        "hours": 71.18222222222222,
         "result": "answered"
       },
-      "I_kwDOPP7d2M8AAAABabW7fA": {
+      "I_kwDOPP7d2M8AAAABYgu1wg": {
+        "hours": 18.629722222222224,
+        "result": "answered"
+      },
+      "I_kwDOPP7d2M8AAAABabkRmA": {
         "result": "unanswered"
       },
-      "I_kwDOPP7d2M8AAAABbzc2yg": {
+      "I_kwDOPP7d2M8AAAABd5RZhw": {
         "result": "unanswered"
       },
-      "I_kwDOPP7d2M8AAAABiPAdkw": {
+      "I_kwDOPP7d2M8AAAABjbIqzQ": {
         "result": "unanswered"
       }
     },
     "closed": 49,
     "completion_days": 6.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 33,
     "outcomes": {
@@ -459,23 +453,23 @@
       "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
-    "reply_hours": null,
+    "reply_hours": 23.5,
     "sampled": 6,
-    "unanswered": 4,
+    "unanswered": 3,
     "unknown": 0
   },
   "abilityai/trinity": {
     "answered": 0,
     "cache": {},
-    "closed": 1553,
+    "closed": 1562,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 674,
+    "open": 687,
     "outcomes": {
-      "COMPLETED": 2,
+      "COMPLETED": 1,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 4,
+      "NOT_PLANNED": 5,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -488,7 +482,7 @@
     "cache": {},
     "closed": 132,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 13,
     "outcomes": {
@@ -507,7 +501,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -524,19 +518,19 @@
   "aden-hive/hive": {
     "answered": 0,
     "cache": {
-      "I_kwDOQ3-Kf88AAAABcLjoKw": {
+      "I_kwDOQ3-Kf88AAAABcTHcGw": {
         "result": "unanswered"
       },
       "I_kwDOQ3-Kf88AAAABdOLcQw": {
         "result": "unanswered"
       },
-      "I_kwDOQ3-Kf88AAAABf-c27g": {
-        "result": "unanswered"
-      },
       "I_kwDOQ3-Kf88AAAABf2YcKA": {
         "result": "unanswered"
       },
-      "I_kwDOQ3-Kf88AAAABfpLDeA": {
+      "I_kwDOQ3-Kf88AAAABfqYNpg": {
+        "result": "unanswered"
+      },
+      "I_kwDOQ3-Kf88AAAABhD_pNg": {
         "result": "unanswered"
       },
       "I_kwDOQ3-Kf88AAAABjUzQcA": {
@@ -545,9 +539,9 @@
     },
     "closed": 2708,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 940,
+    "open": 941,
     "outcomes": {
       "COMPLETED": 1,
       "DUPLICATE": 0,
@@ -586,7 +580,7 @@
     },
     "closed": 34,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -626,7 +620,7 @@
     },
     "closed": 13,
     "completion_days": 0.9,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 14,
     "outcomes": {
@@ -652,21 +646,21 @@
       "I_kwDONN02As8AAAABfkdV6g": {
         "result": "unanswered"
       },
-      "I_kwDONN02As8AAAABhKqHOw": {
+      "I_kwDONN02As8AAAABhSB67w": {
         "result": "unanswered"
       },
-      "I_kwDONN02As8AAAABhrHTew": {
+      "I_kwDONN02As8AAAABiAkDyA": {
         "result": "unanswered"
       },
-      "I_kwDONN02As8AAAABit0qfQ": {
+      "I_kwDONN02As8AAAABjkrG7w": {
         "result": "unanswered"
       }
     },
-    "closed": 931,
-    "completion_days": 1.3,
-    "date": "2026-12-05",
+    "closed": 932,
+    "completion_days": 1.6,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 31,
+    "open": 32,
     "outcomes": {
       "COMPLETED": 5,
       "DUPLICATE": 0,
@@ -702,9 +696,9 @@
     },
     "closed": 255,
     "completion_days": 12.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 35,
+    "open": 36,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -721,22 +715,25 @@
     "cache": {
       "I_kwDOTu5AHM8AAAABjI5ASQ": {
         "result": "unanswered"
+      },
+      "I_kwDOTu5AHM8AAAABjkLXVg": {
+        "result": "unanswered"
       }
     },
-    "closed": 566,
-    "completion_days": 0.4,
-    "date": "2026-12-05",
+    "closed": 568,
+    "completion_days": 0.7,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 326,
+    "open": 325,
     "outcomes": {
-      "COMPLETED": 5,
+      "COMPLETED": 6,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 1,
+      "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 1,
-    "unanswered": 1,
+    "sampled": 2,
+    "unanswered": 2,
     "unknown": 0
   },
   "agent-field/swe-af": {
@@ -764,7 +761,7 @@
     },
     "closed": 49,
     "completion_days": 23.3,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 14,
     "outcomes": {
@@ -793,7 +790,7 @@
     },
     "closed": 19,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 24,
     "outcomes": {
@@ -810,15 +807,15 @@
   "agent-of-empires/agent-of-empires": {
     "answered": 0,
     "cache": {},
-    "closed": 2262,
-    "completion_days": 4.5,
-    "date": "2026-12-05",
+    "closed": 2288,
+    "completion_days": 17.7,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 356,
+    "open": 388,
     "outcomes": {
-      "COMPLETED": 5,
+      "COMPLETED": 4,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 1,
+      "NOT_PLANNED": 2,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -850,7 +847,7 @@
     },
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 7,
     "outcomes": {
@@ -867,11 +864,11 @@
   "agent-substrate/substrate": {
     "answered": 0,
     "cache": {},
-    "closed": 873,
-    "completion_days": 12.6,
-    "date": "2026-12-05",
+    "closed": 875,
+    "completion_days": 4.9,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 667,
+    "open": 670,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -886,30 +883,30 @@
   "agentarea/agentarea": {
     "answered": 0,
     "cache": {
-      "I_kwDON2poWs8AAAABbhOS2Q": {
-        "result": "unanswered"
-      },
-      "I_kwDON2poWs8AAAABdx80Kg": {
-        "result": "unanswered"
-      },
-      "I_kwDON2poWs8AAAABdxMo9A": {
-        "result": "unanswered"
-      },
-      "I_kwDON2poWs8AAAABdxMtWQ": {
-        "result": "unanswered"
-      },
-      "I_kwDON2poWs8AAAABeAy0nQ": {
+      "I_kwDON2poWs8AAAABdxMrBQ": {
         "result": "unanswered"
       },
       "I_kwDON2poWs8AAAABeAyv5A": {
         "result": "unanswered"
+      },
+      "I_kwDON2poWs8AAAABjg7lQA": {
+        "result": "unanswered"
+      },
+      "I_kwDON2poWs8AAAABjhm1yQ": {
+        "result": "unanswered"
+      },
+      "I_kwDON2poWs8AAAABjlzk5g": {
+        "result": "unanswered"
+      },
+      "I_kwDON2poWs8AAAABjzNn5w": {
+        "result": "unanswered"
       }
     },
-    "closed": 182,
-    "completion_days": 35.8,
-    "date": "2026-12-05",
+    "closed": 183,
+    "completion_days": 27.6,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 69,
+    "open": 71,
     "outcomes": {
       "COMPLETED": 4,
       "DUPLICATE": 0,
@@ -924,27 +921,30 @@
   "agentconnect-md/agentconnect": {
     "answered": 0,
     "cache": {
-      "I_kwDOTh1OKc8AAAABg9XM4Q": {
-        "result": "unanswered"
-      },
-      "I_kwDOTh1OKc8AAAABgbCbbg": {
-        "result": "unanswered"
-      },
-      "I_kwDOTh1OKc8AAAABhNINvA": {
+      "I_kwDOTh1OKc8AAAABhULfIA": {
         "result": "unanswered"
       },
       "I_kwDOTh1OKc8AAAABhxBWGg": {
         "result": "unanswered"
       },
-      "I_kwDOTh1OKc8AAAABiY6rDw": {
+      "I_kwDOTh1OKc8AAAABiTbJgg": {
+        "result": "unanswered"
+      },
+      "I_kwDOTh1OKc8AAAABinnKQg": {
+        "result": "unanswered"
+      },
+      "I_kwDOTh1OKc8AAAABiqglEg": {
+        "result": "unanswered"
+      },
+      "I_kwDOTh1OKc8AAAABjzT0Qg": {
         "result": "unanswered"
       }
     },
-    "closed": 344,
-    "completion_days": 5.0,
-    "date": "2026-12-05",
+    "closed": 345,
+    "completion_days": 7.8,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 50,
+    "open": 59,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -953,15 +953,15 @@
     },
     "reply_hours": null,
     "sampled": 6,
-    "unanswered": 5,
-    "unknown": 1
+    "unanswered": 6,
+    "unknown": 0
   },
   "agentculture/culture": {
     "answered": 0,
     "cache": {},
     "closed": 155,
     "completion_days": 2.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 57,
     "outcomes": {
@@ -984,7 +984,7 @@
     },
     "closed": 3,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -1022,7 +1022,7 @@
     },
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 8,
     "outcomes": {
@@ -1042,31 +1042,31 @@
       "I_kwDORvPq788AAAABiht0Rw": {
         "result": "unanswered"
       },
-      "I_kwDORvPq788AAAABijwPLQ": {
+      "I_kwDORvPq788AAAABij6itw": {
         "result": "unanswered"
       },
-      "I_kwDORvPq788AAAABiuZKjQ": {
+      "I_kwDORvPq788AAAABivQ3VA": {
         "result": "unanswered"
       },
-      "I_kwDORvPq788AAAABiv7Ekw": {
+      "I_kwDORvPq788AAAABiyDYfw": {
         "result": "unanswered"
       },
-      "I_kwDORvPq788AAAABizaOLg": {
+      "I_kwDORvPq788AAAABj0WhDQ": {
         "result": "unanswered"
       },
-      "I_kwDORvPq788AAAABjR8hAA": {
+      "I_kwDORvPq788AAAABjhibpw": {
         "result": "unanswered"
       }
     },
-    "closed": 67,
-    "completion_days": 0.3,
-    "date": "2026-12-05",
+    "closed": 68,
+    "completion_days": 0.0,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 1,
+    "open": 0,
     "outcomes": {
-      "COMPLETED": 6,
+      "COMPLETED": 3,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 0,
+      "NOT_PLANNED": 3,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -1092,7 +1092,7 @@
     },
     "closed": 626,
     "completion_days": 0.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 63,
     "outcomes": {
@@ -1127,7 +1127,7 @@
     },
     "closed": 4,
     "completion_days": 1.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -1144,11 +1144,11 @@
   "agentscope-ai/agentscope": {
     "answered": 0,
     "cache": {},
-    "closed": 1375,
-    "completion_days": 3.0,
-    "date": "2026-12-05",
+    "closed": 1385,
+    "completion_days": 1.9,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 411,
+    "open": 415,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -1171,14 +1171,6 @@
         "hours": 23.593888888888888,
         "result": "answered"
       },
-      "I_kwDORVdxmc8AAAABi7JAdQ": {
-        "hours": 60.53888888888889,
-        "result": "answered"
-      },
-      "I_kwDORVdxmc8AAAABiVQ_1A": {
-        "hours": 0.28305555555555556,
-        "result": "answered"
-      },
       "I_kwDORVdxmc8AAAABiVlZFg": {
         "hours": 3.276666666666667,
         "result": "answered"
@@ -1186,20 +1178,28 @@
       "I_kwDORVdxmc8AAAABizq-jQ": {
         "hours": 9.53,
         "result": "answered"
+      },
+      "I_kwDORVdxmc8AAAABjiZxyQ": {
+        "hours": 0.53,
+        "result": "answered"
+      },
+      "I_kwDORVdxmc8AAAABjxWFHQ": {
+        "hours": 3.0625,
+        "result": "answered"
       }
     },
     "closed": 384,
     "completion_days": 4.8,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 227,
+    "open": 228,
     "outcomes": {
       "COMPLETED": 5,
       "DUPLICATE": 0,
       "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 12.6,
+    "reply_hours": 6.4,
     "sampled": 6,
     "unanswered": 0,
     "unknown": 0
@@ -1207,11 +1207,11 @@
   "agentscope-ai/qwenpaw": {
     "answered": 0,
     "cache": {},
-    "closed": 3566,
-    "completion_days": 14.4,
-    "date": "2026-12-05",
+    "closed": 3567,
+    "completion_days": 5.3,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 760,
+    "open": 774,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -1228,7 +1228,7 @@
     "cache": {},
     "closed": 2,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -1266,7 +1266,7 @@
     },
     "closed": 266,
     "completion_days": 43.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 148,
     "outcomes": {
@@ -1289,22 +1289,22 @@
       "I_kwDOLE7Dqs8AAAABRNZocQ": {
         "result": "unanswered"
       },
-      "I_kwDOLE7Dqs8AAAABSfIDBQ": {
-        "result": "unanswered"
-      },
       "I_kwDOLE7Dqs8AAAABh5D8Nw": {
         "result": "unanswered"
       },
       "I_kwDOLE7Dqs8AAAABh5FW5w": {
         "result": "unanswered"
       },
-      "I_kwDOLE7Dqs8AAAABinAZVw": {
+      "I_kwDOLE7Dqs8AAAABjtyt3w": {
+        "result": "unanswered"
+      },
+      "I_kwDOLE7Dqs8AAAABjuAuZw": {
         "result": "unanswered"
       }
     },
     "closed": 84,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 58,
     "outcomes": {
@@ -1321,11 +1321,11 @@
   "agno-agi/agno": {
     "answered": 0,
     "cache": {},
-    "closed": 2454,
-    "completion_days": 5.0,
-    "date": "2026-12-05",
+    "closed": 2461,
+    "completion_days": 59.8,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 1068,
+    "open": 1078,
     "outcomes": {
       "COMPLETED": 5,
       "DUPLICATE": 0,
@@ -1362,7 +1362,7 @@
     },
     "closed": 51,
     "completion_days": 15.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 23,
     "outcomes": {
@@ -1381,7 +1381,7 @@
     "cache": {},
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 6,
     "outcomes": {
@@ -1412,7 +1412,7 @@
     },
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
@@ -1431,7 +1431,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -1448,11 +1448,11 @@
   "aicodeking/pandacode": {
     "answered": 0,
     "cache": {},
-    "closed": 207,
-    "completion_days": 2.0,
-    "date": "2026-12-05",
+    "closed": 236,
+    "completion_days": 2.7,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 104,
+    "open": 95,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -1469,7 +1469,7 @@
     "cache": {},
     "closed": 42,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 7,
     "outcomes": {
@@ -1488,7 +1488,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -1531,7 +1531,7 @@
     },
     "closed": 7,
     "completion_days": 4.9,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -1550,7 +1550,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 5,
     "outcomes": {
@@ -1569,7 +1569,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -1588,7 +1588,7 @@
     "cache": {},
     "closed": 8,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 9,
     "outcomes": {
@@ -1632,7 +1632,7 @@
     },
     "closed": 16,
     "completion_days": 1.8,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
@@ -1651,9 +1651,9 @@
     "cache": {},
     "closed": 266,
     "completion_days": 0.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 5,
+    "open": 6,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -1675,11 +1675,11 @@
     },
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
-      "COMPLETED": 1,
+      "COMPLETED": 0,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
@@ -1707,11 +1707,11 @@
     },
     "closed": 44,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 64,
     "outcomes": {
-      "COMPLETED": 2,
+      "COMPLETED": 1,
       "DUPLICATE": 0,
       "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
@@ -1722,12 +1722,8 @@
     "unknown": 0
   },
   "altans/collie": {
-    "answered": 5,
+    "answered": 4,
     "cache": {
-      "I_kwDOTH7E0s8AAAABh8n0vA": {
-        "hours": 32.452777777777776,
-        "result": "answered"
-      },
       "I_kwDOTH7E0s8AAAABiNWxGA": {
         "hours": 6.478611111111111,
         "result": "answered"
@@ -1744,34 +1740,37 @@
         "hours": 45.37083333333333,
         "result": "answered"
       },
-      "I_kwDOTH7E0s8AAAABjFeDYw": {
+      "I_kwDOTH7E0s8AAAABjd-hYA": {
+        "result": "unanswered"
+      },
+      "I_kwDOTH7E0s8AAAABjrlQgg": {
         "result": "unanswered"
       }
     },
-    "closed": 318,
+    "closed": 321,
     "completion_days": 1.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 21,
+    "open": 16,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 32.5,
+    "reply_hours": 27.6,
     "sampled": 6,
-    "unanswered": 1,
+    "unanswered": 2,
     "unknown": 0
   },
   "altharide/althar": {
     "answered": 0,
     "cache": {},
-    "closed": 228,
-    "completion_days": 1.1,
-    "date": "2026-12-05",
+    "closed": 263,
+    "completion_days": 6.7,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 43,
+    "open": 22,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -1784,45 +1783,44 @@
     "unknown": 0
   },
   "alvinunreal/oh-my-opencode-slim": {
-    "answered": 4,
+    "answered": 3,
     "cache": {
-      "I_kwDOQ6l3Js8AAAABfNX0Xg": {
+      "I_kwDOQ6l3Js8AAAABfbjZUg": {
         "result": "unanswered"
       },
-      "I_kwDOQ6l3Js8AAAABfvLnqQ": {
+      "I_kwDOQ6l3Js8AAAABgmDl6A": {
         "result": "unanswered"
-      },
-      "I_kwDOQ6l3Js8AAAABgoQzVg": {
-        "hours": 73.36777777777777,
-        "result": "answered"
       },
       "I_kwDOQ6l3Js8AAAABgsIPsQ": {
         "hours": 68.32166666666667,
         "result": "answered"
       },
-      "I_kwDOQ6l3Js8AAAABheYnjg": {
-        "hours": 130.4413888888889,
+      "I_kwDOQ6l3Js8AAAABhFsW5w": {
+        "result": "unanswered"
+      },
+      "I_kwDOQ6l3Js8AAAABi7A2Zw": {
+        "hours": 18.903055555555557,
         "result": "answered"
       },
-      "I_kwDOQ6l3Js8AAAABi9sSGA": {
-        "hours": 14.576666666666666,
+      "I_kwDOQ6l3Js8AAAABjb73Lg": {
+        "hours": 64.5363888888889,
         "result": "answered"
       }
     },
-    "closed": 722,
-    "completion_days": 9.4,
-    "date": "2026-12-05",
+    "closed": 724,
+    "completion_days": 4.5,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 26,
+    "open": 29,
     "outcomes": {
-      "COMPLETED": 6,
+      "COMPLETED": 4,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 0,
+      "NOT_PLANNED": 2,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 70.8,
+    "reply_hours": 64.5,
     "sampled": 6,
-    "unanswered": 2,
+    "unanswered": 3,
     "unknown": 0
   },
   "amaar-mc/wit": {
@@ -1830,7 +1828,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 10,
     "outcomes": {
@@ -1847,16 +1845,16 @@
   "amap-ml/longhorizon-harness": {
     "answered": 0,
     "cache": {
-      "I_kwDOTtPk9s8AAAABQFpQ6w": {
+      "I_kwDOTtPk9s8AAAABQh99Zg": {
         "result": "unanswered"
       },
-      "I_kwDOTtPk9s8AAAABQh99Zg": {
+      "I_kwDOTtPk9s8AAAABRDz6iA": {
         "result": "unanswered"
       },
       "I_kwDOTtPk9s8AAAABTnSCiw": {
         "result": "unanswered"
       },
-      "I_kwDOTtPk9s8AAAABTnqjtw": {
+      "I_kwDOTtPk9s8AAAABToWx6A": {
         "result": "unanswered"
       },
       "I_kwDOTtPk9s8AAAABfrrFHQ": {
@@ -1868,7 +1866,7 @@
     },
     "closed": 21,
     "completion_days": 58.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 12,
     "outcomes": {
@@ -1911,7 +1909,7 @@
     },
     "closed": 72,
     "completion_days": 3.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
@@ -1949,7 +1947,7 @@
     },
     "closed": 17,
     "completion_days": 1.6,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 12,
     "outcomes": {
@@ -1968,7 +1966,7 @@
     "cache": {},
     "closed": 14,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -1985,19 +1983,19 @@
   "andrewyng/openworker": {
     "answered": 0,
     "cache": {
-      "I_kwDOTdnv788AAAABYLcb7g": {
-        "result": "unanswered"
-      },
-      "I_kwDOTdnv788AAAABa-CWOA": {
+      "I_kwDOTdnv788AAAABZWb8vg": {
         "result": "unanswered"
       },
       "I_kwDOTdnv788AAAABaK-c5g": {
         "result": "unanswered"
       },
+      "I_kwDOTdnv788AAAABc9-xUw": {
+        "result": "unanswered"
+      },
       "I_kwDOTdnv788AAAABeOvhwQ": {
         "result": "unanswered"
       },
-      "I_kwDOTdnv788AAAABhAJR4w": {
+      "I_kwDOTdnv788AAAABhAJTZA": {
         "result": "unanswered"
       },
       "I_kwDOTdnv788AAAABjMjSkg": {
@@ -2006,9 +2004,9 @@
     },
     "closed": 70,
     "completion_days": 81.5,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 221,
+    "open": 222,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -2035,7 +2033,7 @@
     },
     "closed": 684,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 16,
     "outcomes": {
@@ -2058,7 +2056,7 @@
     },
     "closed": 2,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -2077,7 +2075,7 @@
     "cache": {},
     "closed": 7,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
@@ -2094,22 +2092,22 @@
   "anneschuth/claude-threads": {
     "answered": 3,
     "cache": {
-      "I_kwDOQvtJK88AAAABQJZFfw": {
-        "hours": 21.61138888888889,
-        "result": "answered"
-      },
       "I_kwDOQvtJK88AAAABQflmvA": {
         "hours": 26.761111111111113,
         "result": "answered"
       },
-      "I_kwDOQvtJK88AAAABR-_5Ew": {
+      "I_kwDOQvtJK88AAAABR8K9LA": {
         "result": "unanswered"
       },
       "I_kwDOQvtJK88AAAABSFSdMg": {
         "hours": 143.23722222222221,
         "result": "answered"
       },
-      "I_kwDOQvtJK88AAAABXZe_Xw": {
+      "I_kwDOQvtJK88AAAABTaPW9A": {
+        "hours": 106.45416666666667,
+        "result": "answered"
+      },
+      "I_kwDOQvtJK88AAAABZOLSFA": {
         "result": "unanswered"
       },
       "I_kwDOQvtJK88AAAABg9QBGw": {
@@ -2117,8 +2115,8 @@
       }
     },
     "closed": 64,
-    "completion_days": 8.4,
-    "date": "2026-12-05",
+    "completion_days": 12.0,
+    "date": "2026-12-07",
     "enabled": true,
     "open": 6,
     "outcomes": {
@@ -2127,7 +2125,7 @@
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 26.8,
+    "reply_hours": 106.5,
     "sampled": 6,
     "unanswered": 3,
     "unknown": 0
@@ -2144,7 +2142,7 @@
     },
     "closed": 28,
     "completion_days": 1.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 47,
     "outcomes": {
@@ -2161,30 +2159,30 @@
   "anthropics/claude-code-action": {
     "answered": 0,
     "cache": {
-      "I_kwDOOsuZhs8AAAABV-oaCA": {
+      "I_kwDOOsuZhs8AAAABWdSodQ": {
         "result": "unanswered"
       },
-      "I_kwDOOsuZhs8AAAABW6gzFg": {
+      "I_kwDOOsuZhs8AAAABYGhzhQ": {
         "result": "unanswered"
       },
-      "I_kwDOOsuZhs8AAAABZ2exzg": {
+      "I_kwDOOsuZhs8AAAABZ73Z0w": {
         "result": "unanswered"
       },
-      "I_kwDOOsuZhs8AAAABc4CJfw": {
+      "I_kwDOOsuZhs8AAAABdXELmQ": {
         "result": "unanswered"
       },
-      "I_kwDOOsuZhs8AAAABfXAFpQ": {
+      "I_kwDOOsuZhs8AAAABfxBZWg": {
         "result": "unanswered"
       },
-      "I_kwDOOsuZhs8AAAABhNJbnA": {
+      "I_kwDOOsuZhs8AAAABjoRuFw": {
         "result": "unanswered"
       }
     },
     "closed": 337,
     "completion_days": 9.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 496,
+    "open": 498,
     "outcomes": {
       "COMPLETED": 5,
       "DUPLICATE": 0,
@@ -2197,15 +2195,19 @@
     "unknown": 0
   },
   "antopolskiy/kanban-md": {
-    "answered": 0,
+    "answered": 1,
     "cache": {
       "I_kwDORKyad88AAAABQlIOxQ": {
         "result": "unanswered"
+      },
+      "I_kwDORKyad88AAAABjqlEcw": {
+        "hours": 5.818333333333333,
+        "result": "answered"
       }
     },
     "closed": 13,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 6,
     "outcomes": {
@@ -2215,7 +2217,7 @@
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 1,
+    "sampled": 2,
     "unanswered": 1,
     "unknown": 0
   },
@@ -2243,7 +2245,7 @@
     },
     "closed": 10,
     "completion_days": 23.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 5,
     "outcomes": {
@@ -2260,15 +2262,15 @@
   "arul28/ade": {
     "answered": 0,
     "cache": {},
-    "closed": 271,
-    "completion_days": 2.5,
-    "date": "2026-12-05",
+    "closed": 273,
+    "completion_days": 0.2,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 65,
+    "open": 66,
     "outcomes": {
-      "COMPLETED": 6,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 0,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -2302,7 +2304,7 @@
     },
     "closed": 4,
     "completion_days": 5.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 4,
     "outcomes": {
@@ -2317,17 +2319,10 @@
     "unknown": 0
   },
   "asheshgoplani/agent-deck": {
-    "answered": 2,
+    "answered": 3,
     "cache": {
-      "I_kwDOQh82-s8AAAABg2r8Qw": {
+      "I_kwDOQh82-s8AAAABh5Md1w": {
         "result": "unanswered"
-      },
-      "I_kwDOQh82-s8AAAABhNfQsw": {
-        "result": "unanswered"
-      },
-      "I_kwDOQh82-s8AAAABho1vHw": {
-        "hours": 4.587777777777778,
-        "result": "answered"
       },
       "I_kwDOQh82-s8AAAABiEi7AA": {
         "result": "unanswered"
@@ -2335,25 +2330,33 @@
       "I_kwDOQh82-s8AAAABiIG-eQ": {
         "result": "unanswered"
       },
-      "I_kwDOQh82-s8AAAABjS-Rqg": {
-        "hours": 7.137222222222222,
+      "I_kwDOQh82-s8AAAABiPbiYw": {
+        "hours": 102.90472222222222,
+        "result": "answered"
+      },
+      "I_kwDOQh82-s8AAAABjgI-VA": {
+        "hours": 0.02722222222222222,
+        "result": "answered"
+      },
+      "I_kwDOQh82-s8AAAABjxCd9w": {
+        "hours": 5.140555555555555,
         "result": "answered"
       }
     },
-    "closed": 1022,
-    "completion_days": 4.3,
-    "date": "2026-12-05",
+    "closed": 1037,
+    "completion_days": 3.2,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 13,
+    "open": 4,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": null,
+    "reply_hours": 5.1,
     "sampled": 6,
-    "unanswered": 4,
+    "unanswered": 3,
     "unknown": 0
   },
   "asklokesh/loki-mode": {
@@ -2361,7 +2364,7 @@
     "cache": {},
     "closed": 296,
     "completion_days": 0.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 173,
     "outcomes": {
@@ -2384,7 +2387,7 @@
     },
     "closed": 18,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 5,
     "outcomes": {
@@ -2422,7 +2425,7 @@
     },
     "closed": 1449,
     "completion_days": 8.6,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 10,
     "outcomes": {
@@ -2441,7 +2444,7 @@
     "cache": {},
     "closed": 297,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 8,
     "outcomes": {
@@ -2462,25 +2465,25 @@
         "hours": 3.1791666666666667,
         "result": "answered"
       },
-      "I_kwDOTtZdLM8AAAABelIMaQ": {
+      "I_kwDOTtZdLM8AAAABel6U-w": {
         "result": "unanswered"
       },
-      "I_kwDOTtZdLM8AAAABelxFcA": {
+      "I_kwDOTtZdLM8AAAABelIMaQ": {
         "result": "unanswered"
       },
       "I_kwDOTtZdLM8AAAABfle-6A": {
         "result": "unanswered"
       },
-      "I_kwDOTtZdLM8AAAABgpPtDg": {
+      "I_kwDOTtZdLM8AAAABhm5QNA": {
         "result": "unanswered"
       },
-      "I_kwDOTtZdLM8AAAABh9chmQ": {
+      "I_kwDOTtZdLM8AAAABjubf2w": {
         "result": "unanswered"
       }
     },
     "closed": 166,
     "completion_days": 0.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 31,
     "outcomes": {
@@ -2503,7 +2506,7 @@
     },
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -2541,7 +2544,7 @@
     },
     "closed": 8,
     "completion_days": 0.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 20,
     "outcomes": {
@@ -2564,7 +2567,7 @@
     },
     "closed": 89,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 20,
     "outcomes": {
@@ -2581,30 +2584,30 @@
   "aws-samples/sample-autonomous-cloud-coding-agents": {
     "answered": 0,
     "cache": {
-      "I_kwDOR2K6aM8AAAABh8HLxQ": {
+      "I_kwDOR2K6aM8AAAABig2EuQ": {
         "result": "unanswered"
       },
-      "I_kwDOR2K6aM8AAAABig2EuQ": {
+      "I_kwDOR2K6aM8AAAABim-XAw": {
         "result": "unanswered"
       },
       "I_kwDOR2K6aM8AAAABimL5GA": {
         "result": "unanswered"
       },
-      "I_kwDOR2K6aM8AAAABjHdKAg": {
+      "I_kwDOR2K6aM8AAAABjK_0ew": {
         "result": "unanswered"
       },
-      "I_kwDOR2K6aM8AAAABjK_brg": {
+      "I_kwDOR2K6aM8AAAABjK_Wtw": {
         "result": "unanswered"
       },
       "I_kwDOR2K6aM8AAAABjMls6A": {
         "result": "unanswered"
       }
     },
-    "closed": 355,
-    "completion_days": 101.9,
-    "date": "2026-12-05",
+    "closed": 356,
+    "completion_days": 97.5,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 249,
+    "open": 251,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -2631,9 +2634,9 @@
     },
     "closed": 327,
     "completion_days": 2.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 152,
+    "open": 155,
     "outcomes": {
       "COMPLETED": 5,
       "DUPLICATE": 0,
@@ -2654,7 +2657,7 @@
     },
     "closed": 2,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -2673,7 +2676,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -2692,7 +2695,7 @@
     "cache": {},
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -2730,7 +2733,7 @@
     },
     "closed": 46,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 20,
     "outcomes": {
@@ -2747,11 +2750,11 @@
   "bastani-inc/atomic": {
     "answered": 0,
     "cache": {},
-    "closed": 1568,
-    "completion_days": 0.0,
-    "date": "2026-12-05",
+    "closed": 1590,
+    "completion_days": 0.3,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 11,
+    "open": 12,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -2768,7 +2771,7 @@
     "cache": {},
     "closed": 21,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 4,
     "outcomes": {
@@ -2787,7 +2790,7 @@
     "cache": {},
     "closed": 6,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -2804,12 +2807,6 @@
   "beehiveinnovations/pal-mcp-server": {
     "answered": 0,
     "cache": {
-      "I_kwDOO4LQPM8AAAABP8zmfA": {
-        "result": "unanswered"
-      },
-      "I_kwDOO4LQPM8AAAABP_hxEQ": {
-        "result": "unanswered"
-      },
       "I_kwDOO4LQPM8AAAABYNSOVA": {
         "result": "unanswered"
       },
@@ -2819,7 +2816,7 @@
     },
     "closed": 160,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 78,
     "outcomes": {
@@ -2829,8 +2826,8 @@
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 4,
-    "unanswered": 4,
+    "sampled": 2,
+    "unanswered": 2,
     "unknown": 0
   },
   "bennykok/omg.dev": {
@@ -2843,7 +2840,7 @@
     },
     "closed": 20,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -2862,7 +2859,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -2899,14 +2896,14 @@
       }
     },
     "closed": 20,
-    "completion_days": 33.6,
-    "date": "2026-12-05",
+    "completion_days": 29.3,
+    "date": "2026-12-07",
     "enabled": true,
     "open": 94,
     "outcomes": {
-      "COMPLETED": 4,
+      "COMPLETED": 6,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 2,
+      "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -2917,16 +2914,13 @@
   "block/buzz": {
     "answered": 0,
     "cache": {
-      "I_kwDORgXb2s8AAAABiTOW5A": {
+      "I_kwDORgXb2s8AAAABi5NYYA": {
         "result": "unanswered"
       },
-      "I_kwDORgXb2s8AAAABiX2zKw": {
+      "I_kwDORgXb2s8AAAABiiTG3Q": {
         "result": "unanswered"
       },
-      "I_kwDORgXb2s8AAAABil-Qvg": {
-        "result": "unanswered"
-      },
-      "I_kwDORgXb2s8AAAABixT__Q": {
+      "I_kwDORgXb2s8AAAABinMXgg": {
         "result": "unanswered"
       },
       "I_kwDORgXb2s8AAAABjFquAA": {
@@ -2934,17 +2928,20 @@
       },
       "I_kwDORgXb2s8AAAABjPBS1w": {
         "result": "unanswered"
+      },
+      "I_kwDORgXb2s8AAAABjyMIMg": {
+        "result": "unanswered"
       }
     },
-    "closed": 306,
-    "completion_days": 1.2,
-    "date": "2026-12-05",
+    "closed": 307,
+    "completion_days": 97.3,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 1808,
+    "open": 1810,
     "outcomes": {
-      "COMPLETED": 3,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 3,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -2977,7 +2974,7 @@
     },
     "closed": 550,
     "completion_days": 298.9,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 338,
     "outcomes": {
@@ -2994,11 +2991,11 @@
   "boadij/pi-herdsman": {
     "answered": 0,
     "cache": {},
-    "closed": 383,
-    "completion_days": 0.4,
-    "date": "2026-12-05",
+    "closed": 386,
+    "completion_days": 0.3,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 20,
+    "open": 25,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -3019,7 +3016,7 @@
     },
     "closed": 649,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -3038,7 +3035,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": false,
     "open": 0,
     "outcomes": {
@@ -3076,7 +3073,7 @@
     },
     "closed": 9,
     "completion_days": 0.8,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -3095,7 +3092,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -3133,7 +3130,7 @@
     },
     "closed": 267,
     "completion_days": 91.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 10,
     "outcomes": {
@@ -3152,7 +3149,7 @@
     "cache": {},
     "closed": 3,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -3171,7 +3168,7 @@
     "cache": {},
     "closed": 7,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 4,
     "outcomes": {
@@ -3190,7 +3187,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -3213,7 +3210,7 @@
     },
     "closed": 259,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -3230,11 +3227,11 @@
   "bytedance/deer-flow": {
     "answered": 0,
     "cache": {},
-    "closed": 2251,
-    "completion_days": 4.2,
-    "date": "2026-12-05",
+    "closed": 2265,
+    "completion_days": 4.3,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 605,
+    "open": 601,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -3251,7 +3248,7 @@
     "cache": {},
     "closed": 106,
     "completion_days": 13.9,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 11,
     "outcomes": {
@@ -3268,34 +3265,34 @@
   "camel-ai/camel": {
     "answered": 0,
     "cache": {
-      "I_kwDOJK_yls8AAAABd4gcxg": {
-        "result": "unanswered"
-      },
       "I_kwDOJK_yls8AAAABeObiAA": {
-        "result": "unanswered"
-      },
-      "I_kwDOJK_yls8AAAABf_FSpQ": {
         "result": "unanswered"
       },
       "I_kwDOJK_yls8AAAABfkb1WQ": {
         "result": "unanswered"
       },
-      "I_kwDOJK_yls8AAAABhcQpKQ": {
+      "I_kwDOJK_yls8AAAABfmjv2w": {
         "result": "unanswered"
       },
-      "I_kwDOJK_yls8AAAABi2T8bw": {
+      "I_kwDOJK_yls8AAAABhP6fWQ": {
+        "result": "unanswered"
+      },
+      "I_kwDOJK_yls8AAAABiajVDg": {
+        "result": "unanswered"
+      },
+      "I_kwDOJK_yls8AAAABjrbRVg": {
         "result": "unanswered"
       }
     },
     "closed": 1340,
-    "completion_days": 31.2,
-    "date": "2026-12-05",
+    "completion_days": null,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 333,
+    "open": 337,
     "outcomes": {
-      "COMPLETED": 3,
+      "COMPLETED": 1,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 3,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -3306,9 +3303,6 @@
   "camel-ai/owl": {
     "answered": 0,
     "cache": {
-      "I_kwDOOCeGxc8AAAABQNI0qA": {
-        "result": "unanswered"
-      },
       "I_kwDOOCeGxc8AAAABTbd4qA": {
         "result": "unanswered"
       },
@@ -3321,7 +3315,7 @@
     },
     "closed": 317,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 91,
     "outcomes": {
@@ -3331,8 +3325,8 @@
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 4,
-    "unanswered": 4,
+    "sampled": 3,
+    "unanswered": 3,
     "unknown": 0
   },
   "catlog22/maestro-flow": {
@@ -3359,7 +3353,7 @@
     },
     "closed": 17,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 6,
     "outcomes": {
@@ -3378,7 +3372,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -3397,7 +3391,7 @@
     "cache": {},
     "closed": 47,
     "completion_days": 5.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 37,
     "outcomes": {
@@ -3414,39 +3408,36 @@
   "cft0808/edict": {
     "answered": 0,
     "cache": {
-      "I_kwDORW3wCM8AAAABQM-4dQ": {
-        "result": "unanswered"
-      },
       "I_kwDORW3wCM8AAAABW6R8pw": {
         "result": "unanswered"
       }
     },
     "closed": 223,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 10,
     "outcomes": {
       "COMPLETED": 0,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 3,
+      "NOT_PLANNED": 2,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 2,
-    "unanswered": 2,
+    "sampled": 1,
+    "unanswered": 1,
     "unknown": 0
   },
   "changkun/wallfacer": {
     "answered": 0,
     "cache": {},
-    "closed": 10,
-    "completion_days": null,
-    "date": "2026-12-05",
+    "closed": 15,
+    "completion_days": 29.9,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 5,
+    "open": 0,
     "outcomes": {
-      "COMPLETED": 0,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
@@ -3465,7 +3456,7 @@
     },
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -3484,7 +3475,7 @@
     "cache": {},
     "closed": 5,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 7,
     "outcomes": {
@@ -3503,7 +3494,7 @@
     "cache": {},
     "closed": 94,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 51,
     "outcomes": {
@@ -3541,7 +3532,7 @@
     },
     "closed": 43,
     "completion_days": 4.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 9,
     "outcomes": {
@@ -3560,7 +3551,7 @@
     "cache": {},
     "closed": 32,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 30,
     "outcomes": {
@@ -3579,7 +3570,7 @@
     "cache": {},
     "closed": 12,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 13,
     "outcomes": {
@@ -3602,7 +3593,7 @@
     },
     "closed": 6,
     "completion_days": 0.5,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 35,
     "outcomes": {
@@ -3619,16 +3610,16 @@
   "cline/kanban": {
     "answered": 0,
     "cache": {
-      "I_kwDORh8pEM8AAAABQJ_fPw": {
+      "I_kwDORh8pEM8AAAABRKSxOg": {
         "result": "unanswered"
       },
-      "I_kwDORh8pEM8AAAABSQe9VQ": {
+      "I_kwDORh8pEM8AAAABSWCiPw": {
         "result": "unanswered"
       },
       "I_kwDORh8pEM8AAAABTc1oqQ": {
         "result": "unanswered"
       },
-      "I_kwDORh8pEM8AAAABXGAeTg": {
+      "I_kwDORh8pEM8AAAABX_45SA": {
         "result": "unanswered"
       },
       "I_kwDORh8pEM8AAAABZJsArw": {
@@ -3640,7 +3631,7 @@
     },
     "closed": 66,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 214,
     "outcomes": {
@@ -3657,30 +3648,30 @@
   "cloudflare/cloudflare-os": {
     "answered": 0,
     "cache": {
-      "I_kwDOSDyFo88AAAABaojK_g": {
+      "I_kwDOSDyFo88AAAABaojMtQ": {
         "result": "unanswered"
       },
-      "I_kwDOSDyFo88AAAABdJ0oag": {
+      "I_kwDOSDyFo88AAAABdJ0prg": {
         "result": "unanswered"
       },
-      "I_kwDOSDyFo88AAAABdJ0vCg": {
+      "I_kwDOSDyFo88AAAABdKHAKA": {
         "result": "unanswered"
       },
-      "I_kwDOSDyFo88AAAABf_Lk6g": {
+      "I_kwDOSDyFo88AAAABgFRYwg": {
         "result": "unanswered"
       },
-      "I_kwDOSDyFo88AAAABg-Vz9A": {
+      "I_kwDOSDyFo88AAAABha5FGg": {
         "result": "unanswered"
       },
-      "I_kwDOSDyFo88AAAABiQ2HLw": {
+      "I_kwDOSDyFo88AAAABjn14-g": {
         "result": "unanswered"
       }
     },
     "closed": 55,
     "completion_days": 2.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 114,
+    "open": 115,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -3716,7 +3707,7 @@
     },
     "closed": 103,
     "completion_days": 8.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 11,
     "outcomes": {
@@ -3733,11 +3724,11 @@
   "cocofhu/grasp": {
     "answered": 0,
     "cache": {},
-    "closed": 46,
-    "completion_days": 3.9,
-    "date": "2026-12-05",
+    "closed": 56,
+    "completion_days": 0.7,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 12,
+    "open": 42,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -3752,15 +3743,15 @@
   "code-yeongyu/oh-my-openagent": {
     "answered": 0,
     "cache": {},
-    "closed": 4473,
-    "completion_days": 28.6,
-    "date": "2026-12-05",
+    "closed": 4591,
+    "completion_days": 23.7,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 2052,
+    "open": 1981,
     "outcomes": {
-      "COMPLETED": 4,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 2,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -3773,7 +3764,7 @@
     "cache": {},
     "closed": 115,
     "completion_days": 11.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 41,
     "outcomes": {
@@ -3809,11 +3800,11 @@
         "result": "unanswered"
       }
     },
-    "closed": 14,
-    "completion_days": 0.9,
-    "date": "2026-12-05",
+    "closed": 15,
+    "completion_days": 2.2,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 4,
+    "open": 3,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -3832,11 +3823,11 @@
         "result": "unanswered"
       }
     },
-    "closed": 1240,
+    "closed": 1254,
     "completion_days": 0.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 254,
+    "open": 257,
     "outcomes": {
       "COMPLETED": 5,
       "DUPLICATE": 0,
@@ -3851,11 +3842,11 @@
   "codewhale-hq/codewhale": {
     "answered": 0,
     "cache": {},
-    "closed": 3226,
-    "completion_days": 4.5,
-    "date": "2026-12-05",
+    "closed": 3272,
+    "completion_days": 2.7,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 95,
+    "open": 64,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -3872,7 +3863,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -3889,11 +3880,11 @@
   "coleam00/archon": {
     "answered": 0,
     "cache": {},
-    "closed": 2766,
-    "completion_days": 5.1,
-    "date": "2026-12-05",
+    "closed": 2871,
+    "completion_days": 0.1,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 258,
+    "open": 290,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -3914,7 +3905,7 @@
     },
     "closed": 36,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 58,
     "outcomes": {
@@ -3933,7 +3924,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -3948,13 +3939,33 @@
     "unknown": 0
   },
   "compozy/compozy": {
-    "answered": 0,
-    "cache": {},
-    "closed": 758,
-    "completion_days": 3.9,
-    "date": "2026-12-05",
+    "answered": 1,
+    "cache": {
+      "I_kwDORy7nkc8AAAABj0dFeA": {
+        "result": "unanswered"
+      },
+      "I_kwDORy7nkc8AAAABjdiQyw": {
+        "result": "unanswered"
+      },
+      "I_kwDORy7nkc8AAAABjg01YQ": {
+        "hours": 29.553333333333335,
+        "result": "answered"
+      },
+      "I_kwDORy7nkc8AAAABjjUJ_w": {
+        "result": "unanswered"
+      },
+      "I_kwDORy7nkc8AAAABjoQEVg": {
+        "result": "unanswered"
+      },
+      "I_kwDORy7nkc8AAAABjoTWow": {
+        "result": "unanswered"
+      }
+    },
+    "closed": 769,
+    "completion_days": 8.9,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 41,
+    "open": 31,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -3962,8 +3973,8 @@
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 0,
-    "unanswered": 0,
+    "sampled": 6,
+    "unanswered": 5,
     "unknown": 0
   },
   "context-machine-lab/sleepless-agent": {
@@ -3971,7 +3982,7 @@
     "cache": {},
     "closed": 5,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -3988,12 +3999,6 @@
   "continuum-ai-corp/orcareplay": {
     "answered": 0,
     "cache": {
-      "I_kwDOUH3Dgc8AAAABQBYO7A": {
-        "result": "unanswered"
-      },
-      "I_kwDOUH3Dgc8AAAABQPV-Uw": {
-        "result": "unanswered"
-      },
       "I_kwDOUH3Dgc8AAAABRJ0CmQ": {
         "result": "unanswered"
       },
@@ -4009,7 +4014,7 @@
     },
     "closed": 5,
     "completion_days": 2.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -4019,37 +4024,38 @@
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 6,
-    "unanswered": 6,
+    "sampled": 4,
+    "unanswered": 4,
     "unknown": 0
   },
   "coollabsio/jean": {
-    "answered": 0,
+    "answered": 1,
     "cache": {
-      "I_kwDOQ_j1E88AAAABfY8JTA": {
-        "result": "unanswered"
-      },
       "I_kwDOQ_j1E88AAAABg0kMSw": {
         "result": "unanswered"
       },
-      "I_kwDOQ_j1E88AAAABgrCi-A": {
+      "I_kwDOQ_j1E88AAAABgWmsmg": {
         "result": "unanswered"
       },
       "I_kwDOQ_j1E88AAAABhCGbZg": {
         "result": "unanswered"
       },
-      "I_kwDOQ_j1E88AAAABhTkJUQ": {
+      "I_kwDOQ_j1E88AAAABhqdBDg": {
         "result": "unanswered"
       },
-      "I_kwDOQ_j1E88AAAABiENVSA": {
+      "I_kwDOQ_j1E88AAAABjVtslg": {
+        "hours": 2.089722222222222,
+        "result": "answered"
+      },
+      "I_kwDOQ_j1E88AAAABjwQz0w": {
         "result": "unanswered"
       }
     },
     "closed": 366,
     "completion_days": 33.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 42,
+    "open": 44,
     "outcomes": {
       "COMPLETED": 4,
       "DUPLICATE": 0,
@@ -4058,7 +4064,7 @@
     },
     "reply_hours": null,
     "sampled": 6,
-    "unanswered": 6,
+    "unanswered": 5,
     "unknown": 0
   },
   "core-aix/agitrack": {
@@ -4071,7 +4077,7 @@
     },
     "closed": 57,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -4090,7 +4096,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 4,
     "outcomes": {
@@ -4107,11 +4113,11 @@
   "cotal-ai/cotal": {
     "answered": 0,
     "cache": {},
-    "closed": 4108,
-    "completion_days": 2.2,
-    "date": "2026-12-05",
+    "closed": 4136,
+    "completion_days": 0.2,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 313,
+    "open": 434,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -4150,7 +4156,7 @@
     },
     "closed": 10,
     "completion_days": 8.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -4167,15 +4173,15 @@
   "crewaiinc/crewai": {
     "answered": 0,
     "cache": {},
-    "closed": 2717,
+    "closed": 2731,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 443,
     "outcomes": {
-      "COMPLETED": 1,
+      "COMPLETED": 0,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 5,
+      "NOT_PLANNED": 6,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -4188,7 +4194,7 @@
     "cache": {},
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 12,
     "outcomes": {
@@ -4207,7 +4213,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -4246,7 +4252,7 @@
     },
     "closed": 74,
     "completion_days": 1.8,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 13,
     "outcomes": {
@@ -4269,7 +4275,7 @@
     },
     "closed": 50,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 10,
     "outcomes": {
@@ -4288,7 +4294,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -4307,7 +4313,7 @@
     "cache": {},
     "closed": 1349,
     "completion_days": 0.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 52,
     "outcomes": {
@@ -4326,7 +4332,7 @@
     "cache": {},
     "closed": 5,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -4345,7 +4351,7 @@
     "cache": {},
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 10,
     "outcomes": {
@@ -4381,15 +4387,15 @@
         "result": "unanswered"
       }
     },
-    "closed": 71,
-    "completion_days": null,
-    "date": "2026-12-05",
+    "closed": 72,
+    "completion_days": 24.4,
+    "date": "2026-12-07",
     "enabled": true,
     "open": 49,
     "outcomes": {
-      "COMPLETED": 2,
+      "COMPLETED": 3,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 4,
+      "NOT_PLANNED": 3,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -4402,7 +4408,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -4440,7 +4446,7 @@
     },
     "closed": 411,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 188,
     "outcomes": {
@@ -4457,30 +4463,30 @@
   "davidondrej/cloudroom": {
     "answered": 0,
     "cache": {
-      "I_kwDOUfPR4s8AAAABfhxmNg": {
+      "I_kwDOUfPR4s8AAAABfxdEQw": {
         "result": "unanswered"
       },
-      "I_kwDOUfPR4s8AAAABgF_WQA": {
+      "I_kwDOUfPR4s8AAAABgtzntQ": {
         "result": "unanswered"
       },
-      "I_kwDOUfPR4s8AAAABguKlfg": {
+      "I_kwDOUfPR4s8AAAABguLsWw": {
         "result": "unanswered"
       },
-      "I_kwDOUfPR4s8AAAABguLydg": {
+      "I_kwDOUfPR4s8AAAABheDs0g": {
         "result": "unanswered"
       },
-      "I_kwDOUfPR4s8AAAABhnEAag": {
+      "I_kwDOUfPR4s8AAAABiEcwtA": {
         "result": "unanswered"
       },
-      "I_kwDOUfPR4s8AAAABiq2ekQ": {
+      "I_kwDOUfPR4s8AAAABjs3utw": {
         "result": "unanswered"
       }
     },
     "closed": 63,
     "completion_days": 4.5,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 65,
+    "open": 67,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -4497,7 +4503,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -4524,7 +4530,7 @@
     },
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -4541,11 +4547,11 @@
   "deadwavewave/opencove": {
     "answered": 0,
     "cache": {},
-    "closed": 123,
-    "completion_days": 0.4,
-    "date": "2026-12-05",
+    "closed": 126,
+    "completion_days": 0.3,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 12,
+    "open": 14,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -4562,7 +4568,7 @@
     "cache": {},
     "closed": 35,
     "completion_days": 193.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -4581,7 +4587,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -4600,7 +4606,7 @@
     "cache": {},
     "closed": 14,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 74,
     "outcomes": {
@@ -4623,24 +4629,24 @@
       "I_kwDOQr3Tmc8AAAABi7KF_Q": {
         "result": "unanswered"
       },
-      "I_kwDOQr3Tmc8AAAABiQgGcQ": {
+      "I_kwDOQr3Tmc8AAAABjjSekw": {
         "result": "unanswered"
       },
-      "I_kwDOQr3Tmc8AAAABiROu7A": {
+      "I_kwDOQr3Tmc8AAAABjlctJA": {
         "result": "unanswered"
       },
-      "I_kwDOQr3Tmc8AAAABiYn0zQ": {
+      "I_kwDOQr3Tmc8AAAABjvBweQ": {
         "result": "unanswered"
       },
-      "I_kwDOQr3Tmc8AAAABiyHjlg": {
+      "I_kwDOQr3Tmc8AAAABjvBy2A": {
         "result": "unanswered"
       }
     },
-    "closed": 277,
-    "completion_days": 0.5,
-    "date": "2026-12-05",
+    "closed": 278,
+    "completion_days": 0.2,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 30,
+    "open": 34,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -4670,7 +4676,7 @@
     },
     "closed": 19,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 60,
     "outcomes": {
@@ -4689,7 +4695,7 @@
     "cache": {},
     "closed": 4,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -4706,10 +4712,6 @@
   "dicklesworthstone/mcp_agent_mail": {
     "answered": 6,
     "cache": {
-      "I_kwDOQHhDr88AAAABRf-aAQ": {
-        "hours": 156.51305555555555,
-        "result": "answered"
-      },
       "I_kwDOQHhDr88AAAABRfze0w": {
         "hours": 157.02055555555555,
         "result": "answered"
@@ -4722,18 +4724,22 @@
         "hours": 139.66694444444445,
         "result": "answered"
       },
-      "I_kwDOQHhDr88AAAABZCjF-g": {
-        "hours": 42.8675,
-        "result": "answered"
-      },
       "I_kwDOQHhDr88AAAABZNwORw": {
         "hours": 30.099444444444444,
+        "result": "answered"
+      },
+      "I_kwDOQHhDr88AAAABjjsQCg": {
+        "hours": 81.38722222222222,
+        "result": "answered"
+      },
+      "I_kwDOQHhDr88AAAABjvZl5Q": {
+        "hours": 67.69277777777778,
         "result": "answered"
       }
     },
     "closed": 223,
     "completion_days": 3.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -4742,7 +4748,7 @@
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 91.3,
+    "reply_hours": 74.5,
     "sampled": 6,
     "unanswered": 0,
     "unknown": 0
@@ -4753,39 +4759,39 @@
       "I_kwDORJAi4s8AAAABd_PZDg": {
         "result": "unanswered"
       },
-      "I_kwDORJAi4s8AAAABf6CTPw": {
-        "hours": 143.8552777777778,
-        "result": "answered"
-      },
       "I_kwDORJAi4s8AAAABfQm3jw": {
         "hours": 162.37,
         "result": "answered"
       },
-      "I_kwDORJAi4s8AAAABgMzohA": {
-        "hours": 83.79472222222222,
+      "I_kwDORJAi4s8AAAABgDPeXQ": {
+        "hours": 93.06888888888889,
         "result": "answered"
       },
-      "I_kwDORJAi4s8AAAABhkR32w": {
-        "hours": 22.488333333333333,
+      "I_kwDORJAi4s8AAAABgpinUA": {
+        "hours": 49.76083333333333,
         "result": "answered"
       },
-      "I_kwDORJAi4s8AAAABjQhq3Q": {
-        "hours": 117.76333333333334,
+      "I_kwDORJAi4s8AAAABhkiPhg": {
+        "hours": 22.075555555555557,
+        "result": "answered"
+      },
+      "I_kwDORJAi4s8AAAABjezAJA": {
+        "hours": 93.07583333333334,
         "result": "answered"
       }
     },
-    "closed": 366,
-    "completion_days": 6.9,
-    "date": "2026-12-05",
+    "closed": 367,
+    "completion_days": 5.8,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 15,
+    "open": 14,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 117.8,
+    "reply_hours": 93.1,
     "sampled": 6,
     "unanswered": 1,
     "unknown": 0
@@ -4793,11 +4799,11 @@
   "dicklesworthstone/ntm": {
     "answered": 0,
     "cache": {},
-    "closed": 345,
-    "completion_days": 0.7,
-    "date": "2026-12-05",
+    "closed": 348,
+    "completion_days": 2.0,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 22,
+    "open": 21,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -4821,7 +4827,7 @@
     },
     "closed": 125,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 76,
     "outcomes": {
@@ -4855,7 +4861,7 @@
     },
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 9,
     "outcomes": {
@@ -4874,7 +4880,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -4891,10 +4897,7 @@
   "docker/docker-agent": {
     "answered": 1,
     "cache": {
-      "I_kwDOPn2YWs8AAAABgpJtmw": {
-        "result": "unanswered"
-      },
-      "I_kwDOPn2YWs8AAAABgpSugg": {
+      "I_kwDOPn2YWs8AAAABhAzsLw": {
         "result": "unanswered"
       },
       "I_kwDOPn2YWs8AAAABhQW6QA": {
@@ -4909,13 +4912,16 @@
       "I_kwDOPn2YWs8AAAABicquMg": {
         "hours": 31.05361111111111,
         "result": "answered"
+      },
+      "I_kwDOPn2YWs8AAAABjWxwvg": {
+        "result": "unanswered"
       }
     },
     "closed": 962,
     "completion_days": 4.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 56,
+    "open": 58,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -4938,12 +4944,8 @@
         "hours": 32.72222222222222,
         "result": "answered"
       },
-      "I_kwDOSs8xWM8AAAABiFjhZg": {
-        "hours": 143.88611111111112,
-        "result": "answered"
-      },
-      "I_kwDOSs8xWM8AAAABiXanIw": {
-        "hours": 53.83166666666666,
+      "I_kwDOSs8xWM8AAAABiWHhEA": {
+        "hours": 55.25416666666667,
         "result": "answered"
       },
       "I_kwDOSs8xWM8AAAABi_S6EA": {
@@ -4953,20 +4955,24 @@
       "I_kwDOSs8xWM8AAAABiel2HA": {
         "hours": 46.745,
         "result": "answered"
+      },
+      "I_kwDOSs8xWM8AAAABjYAsYw": {
+        "hours": 43.55861111111111,
+        "result": "answered"
       }
     },
     "closed": 268,
     "completion_days": 3.5,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 31,
+    "open": 33,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 50.3,
+    "reply_hours": 45.2,
     "sampled": 6,
     "unanswered": 0,
     "unknown": 0
@@ -4976,7 +4982,7 @@
     "cache": {},
     "closed": 107,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 30,
     "outcomes": {
@@ -4995,7 +5001,7 @@
     "cache": {},
     "closed": 5,
     "completion_days": 6.6,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 5,
     "outcomes": {
@@ -5018,7 +5024,7 @@
     },
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -5041,7 +5047,7 @@
     },
     "closed": 578,
     "completion_days": 0.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
@@ -5067,7 +5073,7 @@
     },
     "closed": 46,
     "completion_days": 0.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 30,
     "outcomes": {
@@ -5107,9 +5113,9 @@
     },
     "closed": 20,
     "completion_days": 0.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 7,
+    "open": 8,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -5130,7 +5136,7 @@
     },
     "closed": 5,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -5173,7 +5179,7 @@
     },
     "closed": 14,
     "completion_days": 4.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 4,
     "outcomes": {
@@ -5190,11 +5196,11 @@
   "edgehero/pi-dispatch": {
     "answered": 0,
     "cache": {},
-    "closed": 476,
-    "completion_days": 1.2,
-    "date": "2026-12-05",
+    "closed": 496,
+    "completion_days": 0.7,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 8,
+    "open": 17,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -5211,7 +5217,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -5250,7 +5256,7 @@
     },
     "closed": 62,
     "completion_days": 2.5,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 66,
     "outcomes": {
@@ -5267,19 +5273,19 @@
   "egoist/waku": {
     "answered": 0,
     "cache": {
-      "I_kwDOTpHnPM8AAAABP9L-aA": {
+      "I_kwDOTpHnPM8AAAABQmuSEA": {
         "result": "unanswered"
       },
-      "I_kwDOTpHnPM8AAAABQysNkA": {
+      "I_kwDOTpHnPM8AAAABRCSHUw": {
         "result": "unanswered"
       },
-      "I_kwDOTpHnPM8AAAABRIRoFw": {
+      "I_kwDOTpHnPM8AAAABRRq_DQ": {
         "result": "unanswered"
       },
-      "I_kwDOTpHnPM8AAAABRmY4Qg": {
+      "I_kwDOTpHnPM8AAAABRncLng": {
         "result": "unanswered"
       },
-      "I_kwDOTpHnPM8AAAABSJqpTg": {
+      "I_kwDOTpHnPM8AAAABUqR7AQ": {
         "result": "unanswered"
       },
       "I_kwDOTpHnPM8AAAABWX-Q_A": {
@@ -5288,7 +5294,7 @@
     },
     "closed": 32,
     "completion_days": 31.8,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 104,
     "outcomes": {
@@ -5305,16 +5311,16 @@
   "eigent-ai/eigent": {
     "answered": 0,
     "cache": {
-      "I_kwDOPU2Lms8AAAABU5AZAQ": {
+      "I_kwDOPU2Lms8AAAABWFH5Og": {
         "result": "unanswered"
       },
-      "I_kwDOPU2Lms8AAAABX0hqwQ": {
+      "I_kwDOPU2Lms8AAAABYB1kNA": {
         "result": "unanswered"
       },
       "I_kwDOPU2Lms8AAAABYRzBdg": {
         "result": "unanswered"
       },
-      "I_kwDOPU2Lms8AAAABaQOpeQ": {
+      "I_kwDOPU2Lms8AAAABaQOvzg": {
         "result": "unanswered"
       },
       "I_kwDOPU2Lms8AAAABdNHAdw": {
@@ -5326,9 +5332,9 @@
     },
     "closed": 607,
     "completion_days": 11.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 173,
+    "open": 174,
     "outcomes": {
       "COMPLETED": 4,
       "DUPLICATE": 1,
@@ -5343,10 +5349,7 @@
   "ekkolearnai/ekko-studio": {
     "answered": 0,
     "cache": {
-      "I_kwDOR_sfj88AAAABg-Nyug": {
-        "result": "unanswered"
-      },
-      "I_kwDOR_sfj88AAAABgtR7lw": {
+      "I_kwDOR_sfj88AAAABg-jdJA": {
         "result": "unanswered"
       },
       "I_kwDOR_sfj88AAAABhP_CtA": {
@@ -5355,18 +5358,21 @@
       "I_kwDOR_sfj88AAAABiBCi5A": {
         "result": "unanswered"
       },
-      "I_kwDOR_sfj88AAAABiZgZPw": {
+      "I_kwDOR_sfj88AAAABiWYsIw": {
         "result": "unanswered"
       },
-      "I_kwDOR_sfj88AAAABjDKzrQ": {
+      "I_kwDOR_sfj88AAAABij5n7A": {
+        "result": "unanswered"
+      },
+      "I_kwDOR_sfj88AAAABjWUz0w": {
         "result": "unanswered"
       }
     },
     "closed": 1067,
     "completion_days": 1.8,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 444,
+    "open": 448,
     "outcomes": {
       "COMPLETED": 5,
       "DUPLICATE": 0,
@@ -5381,11 +5387,11 @@
   "elie222/rakazo": {
     "answered": 0,
     "cache": {},
-    "closed": 1249,
-    "completion_days": 7.3,
-    "date": "2026-12-05",
+    "closed": 1267,
+    "completion_days": 3.3,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 227,
+    "open": 247,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -5406,23 +5412,23 @@
       "I_kwDORrR7wM8AAAABbNeD5Q": {
         "result": "unanswered"
       },
-      "I_kwDORrR7wM8AAAABbQuJtA": {
+      "I_kwDORrR7wM8AAAABbRJn6w": {
         "result": "unanswered"
       },
       "I_kwDORrR7wM8AAAABbTJddQ": {
         "result": "unanswered"
       },
-      "I_kwDORrR7wM8AAAABbTP3mw": {
-        "result": "unanswered"
-      },
       "I_kwDORrR7wM8AAAABhyfJKQ": {
         "hours": 3.2805555555555554,
         "result": "answered"
+      },
+      "I_kwDORrR7wM8AAAABjewKVw": {
+        "result": "unanswered"
       }
     },
     "closed": 48,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 32,
     "outcomes": {
@@ -5437,20 +5443,21 @@
     "unknown": 0
   },
   "emanuele-em/kanzo": {
-    "answered": 4,
+    "answered": 5,
     "cache": {
-      "I_kwDOVWuMC88AAAABcGXSLQ": {
-        "result": "unanswered"
-      },
-      "I_kwDOVWuMC88AAAABcXvPNQ": {
-        "result": "unanswered"
-      },
-      "I_kwDOVWuMC88AAAABd-8WYw": {
-        "hours": 153.56527777777777,
+      "I_kwDOVWuMC88AAAABcHdj7A": {
+        "hours": 32.45166666666667,
         "result": "answered"
       },
-      "I_kwDOVWuMC88AAAABfVV45Q": {
-        "hours": 46.348333333333336,
+      "I_kwDOVWuMC88AAAABczuLEw": {
+        "hours": 16.675,
+        "result": "answered"
+      },
+      "I_kwDOVWuMC88AAAABeSCUQA": {
+        "result": "unanswered"
+      },
+      "I_kwDOVWuMC88AAAABfkxqyg": {
+        "hours": 18.30361111111111,
         "result": "answered"
       },
       "I_kwDOVWuMC88AAAABg0LShw": {
@@ -5464,51 +5471,51 @@
     },
     "closed": 34,
     "completion_days": 2.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 2,
+    "open": 5,
     "outcomes": {
       "COMPLETED": 5,
       "DUPLICATE": 0,
       "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 62.1,
+    "reply_hours": 32.5,
     "sampled": 6,
-    "unanswered": 2,
+    "unanswered": 1,
     "unknown": 0
   },
   "emanuele-web04/synara": {
     "answered": 0,
     "cache": {
-      "I_kwDORyuZ6c8AAAABf9-evA": {
-        "result": "unanswered"
-      },
       "I_kwDORyuZ6c8AAAABgoUvrg": {
         "result": "unanswered"
       },
       "I_kwDORyuZ6c8AAAABi3KSvg": {
         "result": "unanswered"
       },
-      "I_kwDORyuZ6c8AAAABiKXzaw": {
+      "I_kwDORyuZ6c8AAAABiSnfDQ": {
         "result": "unanswered"
       },
-      "I_kwDORyuZ6c8AAAABiSeF2w": {
+      "I_kwDORyuZ6c8AAAABj1ROfg": {
         "result": "unanswered"
       },
-      "I_kwDORyuZ6c8AAAABim8qxQ": {
+      "I_kwDORyuZ6c8AAAABjnwC2g": {
+        "result": "unanswered"
+      },
+      "I_kwDORyuZ6c8AAAABjnzpvQ": {
         "result": "unanswered"
       }
     },
-    "closed": 299,
-    "completion_days": 2.8,
-    "date": "2026-12-05",
+    "closed": 300,
+    "completion_days": 2.6,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 149,
+    "open": 150,
     "outcomes": {
-      "COMPLETED": 6,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 0,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -5532,13 +5539,13 @@
         "result": "answered"
       }
     },
-    "closed": 38,
-    "completion_days": 0.0,
-    "date": "2026-12-05",
+    "closed": 39,
+    "completion_days": 0.1,
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
-      "COMPLETED": 5,
+      "COMPLETED": 6,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
@@ -5553,7 +5560,7 @@
     "cache": {},
     "closed": 4,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -5570,30 +5577,30 @@
   "eneskirca/nodeterm": {
     "answered": 0,
     "cache": {
-      "I_kwDOS7uT8c8AAAABc6PoUA": {
+      "I_kwDOS7uT8c8AAAABc6Q1_Q": {
         "result": "unanswered"
       },
-      "I_kwDOS7uT8c8AAAABcL4SZQ": {
+      "I_kwDOS7uT8c8AAAABcaqr7w": {
         "result": "unanswered"
       },
-      "I_kwDOS7uT8c8AAAABd59aiw": {
+      "I_kwDOS7uT8c8AAAABdz46mQ": {
         "result": "unanswered"
       },
-      "I_kwDOS7uT8c8AAAABdK7uWA": {
+      "I_kwDOS7uT8c8AAAABeB49zA": {
         "result": "unanswered"
       },
-      "I_kwDOS7uT8c8AAAABfsvQPA": {
+      "I_kwDOS7uT8c8AAAABhIpM1Q": {
         "result": "unanswered"
       },
-      "I_kwDOS7uT8c8AAAABis6CCg": {
+      "I_kwDOS7uT8c8AAAABjazS-w": {
         "result": "unanswered"
       }
     },
     "closed": 274,
     "completion_days": 6.9,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 52,
+    "open": 54,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -5615,7 +5622,7 @@
     },
     "closed": 6,
     "completion_days": 141.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -5640,11 +5647,14 @@
       },
       "I_kwDOSjxMgc8AAAABhhCfSA": {
         "result": "unanswered"
+      },
+      "I_kwDOSjxMgc8AAAABji83Mg": {
+        "result": "unanswered"
       }
     },
     "closed": 222,
     "completion_days": 4.5,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 35,
     "outcomes": {
@@ -5654,8 +5664,8 @@
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 3,
-    "unanswered": 3,
+    "sampled": 4,
+    "unanswered": 4,
     "unknown": 0
   },
   "evoelsewhere/evo-harness": {
@@ -5663,7 +5673,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -5682,7 +5692,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -5717,7 +5727,7 @@
     },
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 5,
     "outcomes": {
@@ -5753,7 +5763,7 @@
     },
     "closed": 45,
     "completion_days": 0.5,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -5770,15 +5780,15 @@
   "flyhero/antumi": {
     "answered": 0,
     "cache": {},
-    "closed": 102,
-    "completion_days": 0.5,
-    "date": "2026-12-05",
+    "closed": 126,
+    "completion_days": 0.3,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 33,
+    "open": 39,
     "outcomes": {
       "COMPLETED": 5,
-      "DUPLICATE": 0,
-      "NOT_PLANNED": 1,
+      "DUPLICATE": 1,
+      "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -5789,28 +5799,28 @@
   "foundationagents/metagpt": {
     "answered": 0,
     "cache": {
-      "I_kwDOJ182U88AAAABQM1bpg": {
+      "I_kwDOJ182U88AAAABQxpm0w": {
         "result": "unanswered"
       },
-      "I_kwDOJ182U88AAAABTmI_ZA": {
+      "I_kwDOJ182U88AAAABTq8N9A": {
         "result": "unanswered"
       },
-      "I_kwDOJ182U88AAAABbZTywg": {
+      "I_kwDOJ182U88AAAABbckvxw": {
         "result": "unanswered"
       },
-      "I_kwDOJ182U88AAAABcIMCLg": {
+      "I_kwDOJ182U88AAAABcqtBZw": {
         "result": "unanswered"
       },
-      "I_kwDOJ182U88AAAABffoQuQ": {
+      "I_kwDOJ182U88AAAABgoXgpw": {
         "result": "unanswered"
       },
-      "I_kwDOJ182U88AAAABjG7LGA": {
+      "I_kwDOJ182U88AAAABjtXETw": {
         "result": "unanswered"
       }
     },
     "closed": 978,
     "completion_days": 45.8,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 16,
     "outcomes": {
@@ -5829,9 +5839,9 @@
     "cache": {},
     "closed": 217,
     "completion_days": 7.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 8,
+    "open": 12,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -5848,7 +5858,7 @@
     "cache": {},
     "closed": 5,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
@@ -5867,7 +5877,7 @@
     "cache": {},
     "closed": 37,
     "completion_days": 0.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -5884,18 +5894,18 @@
   "fwdai/fletch": {
     "answered": 3,
     "cache": {
-      "I_kwDOSm4THM8AAAABQGwG7w": {
-        "hours": 11.911666666666667,
-        "result": "answered"
-      },
       "I_kwDOSm4THM8AAAABQnh3lA": {
         "hours": 1.6669444444444443,
+        "result": "answered"
+      },
+      "I_kwDOSm4THM8AAAABQpj7Og": {
+        "hours": 113.64722222222223,
         "result": "answered"
       },
       "I_kwDOSm4THM8AAAABW3l73g": {
         "result": "unanswered"
       },
-      "I_kwDOSm4THM8AAAABW3mN0A": {
+      "I_kwDOSm4THM8AAAABW3mZEA": {
         "result": "unanswered"
       },
       "I_kwDOSm4THM8AAAABW3mnIQ": {
@@ -5907,8 +5917,8 @@
       }
     },
     "closed": 8,
-    "completion_days": 0.8,
-    "date": "2026-12-05",
+    "completion_days": 2.8,
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -5931,7 +5941,7 @@
     },
     "closed": 25,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 11,
     "outcomes": {
@@ -5958,7 +5968,7 @@
     },
     "closed": 2,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -5975,11 +5985,11 @@
   "gastownhall/gascity": {
     "answered": 0,
     "cache": {},
-    "closed": 1076,
-    "completion_days": 15.8,
-    "date": "2026-12-05",
+    "closed": 1083,
+    "completion_days": 29.6,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 1107,
+    "open": 1112,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -5994,16 +6004,16 @@
   "gastownhall/gastown": {
     "answered": 0,
     "cache": {
-      "I_kwDOQpbhqM8AAAABUapz7w": {
+      "I_kwDOQpbhqM8AAAABUqi91w": {
         "result": "unanswered"
       },
-      "I_kwDOQpbhqM8AAAABYDfJow": {
+      "I_kwDOQpbhqM8AAAABZ3Z7kw": {
         "result": "unanswered"
       },
       "I_kwDOQpbhqM8AAAABdOWS_w": {
         "result": "unanswered"
       },
-      "I_kwDOQpbhqM8AAAABdOecwA": {
+      "I_kwDOQpbhqM8AAAABdOjAMw": {
         "result": "unanswered"
       },
       "I_kwDOQpbhqM8AAAABdQkA0g": {
@@ -6015,9 +6025,9 @@
     },
     "closed": 882,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 400,
+    "open": 401,
     "outcomes": {
       "COMPLETED": 1,
       "DUPLICATE": 0,
@@ -6030,50 +6040,47 @@
     "unknown": 0
   },
   "gaurav-gosain/tuios": {
-    "answered": 5,
+    "answered": 2,
     "cache": {
-      "I_kwDOPrEI7s8AAAABh4jmKA": {
+      "I_kwDOPrEI7s8AAAABiFZgSg": {
         "result": "unanswered"
       },
-      "I_kwDOPrEI7s8AAAABi9nTew": {
-        "hours": 24.364722222222223,
-        "result": "answered"
+      "I_kwDOPrEI7s8AAAABifTwcg": {
+        "result": "unanswered"
       },
-      "I_kwDOPrEI7s8AAAABiJjLJQ": {
-        "hours": 18.275555555555556,
-        "result": "answered"
-      },
-      "I_kwDOPrEI7s8AAAABiamXfw": {
-        "hours": 66.25416666666666,
-        "result": "answered"
-      },
-      "I_kwDOPrEI7s8AAAABifbvUQ": {
-        "hours": 61.691944444444445,
+      "I_kwDOPrEI7s8AAAABirOU3g": {
+        "hours": 46.99722222222222,
         "result": "answered"
       },
       "I_kwDOPrEI7s8AAAABjQ2Tsw": {
         "hours": 3.3466666666666667,
         "result": "answered"
+      },
+      "I_kwDOPrEI7s8AAAABjlLieA": {
+        "result": "unanswered"
+      },
+      "I_kwDOPrEI7s8AAAABjz_bKg": {
+        "result": "unanswered"
       }
     },
     "closed": 397,
     "completion_days": 1.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 31,
+    "open": 33,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 24.4,
+    "reply_hours": null,
     "sampled": 6,
-    "unanswered": 1,
+    "unanswered": 4,
     "unknown": 0
   },
   "gemron/termexo": {
-    "answered": 3,
+    "answered": 5,
     "cache": {
       "I_kwDOTihxCs8AAAABQl5vXg": {
         "hours": 9.328333333333333,
@@ -6083,8 +6090,9 @@
         "hours": 25.538055555555555,
         "result": "answered"
       },
-      "I_kwDOTihxCs8AAAABRjI0YA": {
-        "result": "unanswered"
+      "I_kwDOTihxCs8AAAABYcSv7A": {
+        "hours": 75.25166666666667,
+        "result": "answered"
       },
       "I_kwDOTihxCs8AAAABZbwp0w": {
         "hours": 13.176111111111112,
@@ -6093,13 +6101,14 @@
       "I_kwDOTihxCs8AAAABa1Xc_g": {
         "result": "unanswered"
       },
-      "I_kwDOTihxCs8AAAABaQ57zw": {
-        "result": "unanswered"
+      "I_kwDOTihxCs8AAAABjtZxkA": {
+        "hours": 17.40888888888889,
+        "result": "answered"
       }
     },
     "closed": 31,
     "completion_days": 32.6,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -6108,19 +6117,24 @@
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 13.2,
+    "reply_hours": 17.4,
     "sampled": 6,
-    "unanswered": 3,
+    "unanswered": 1,
     "unknown": 0
   },
   "generalaction/emdash": {
-    "answered": 0,
-    "cache": {},
-    "closed": 787,
-    "completion_days": 0.1,
-    "date": "2026-12-05",
+    "answered": 1,
+    "cache": {
+      "I_kwDOPloqds8AAAABjv2GKQ": {
+        "hours": 25.88361111111111,
+        "result": "answered"
+      }
+    },
+    "closed": 790,
+    "completion_days": 1.4,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 56,
+    "open": 53,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -6128,22 +6142,22 @@
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 0,
+    "sampled": 1,
     "unanswered": 0,
     "unknown": 0
   },
   "gentleman-programming/gentle-shell": {
     "answered": 0,
     "cache": {},
-    "closed": 1736,
+    "closed": 1769,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 281,
+    "open": 268,
     "outcomes": {
-      "COMPLETED": 2,
+      "COMPLETED": 1,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 4,
+      "NOT_PLANNED": 5,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -6154,15 +6168,15 @@
   "get-bb/bb": {
     "answered": 0,
     "cache": {},
-    "closed": 1414,
-    "completion_days": 0.5,
-    "date": "2026-12-05",
+    "closed": 1413,
+    "completion_days": 0.6,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 928,
+    "open": 976,
     "outcomes": {
-      "COMPLETED": 5,
+      "COMPLETED": 6,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 1,
+      "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -6171,32 +6185,33 @@
     "unknown": 0
   },
   "get-concord-ai/concord-mcp": {
-    "answered": 0,
+    "answered": 1,
     "cache": {
       "I_kwDOTYdpZs8AAAABegq46w": {
         "result": "unanswered"
       },
-      "I_kwDOTYdpZs8AAAABfdy5sQ": {
+      "I_kwDOTYdpZs8AAAABfh3wmg": {
         "result": "unanswered"
       },
-      "I_kwDOTYdpZs8AAAABfwSwig": {
+      "I_kwDOTYdpZs8AAAABg4ISFw": {
+        "hours": 10.505277777777778,
+        "result": "answered"
+      },
+      "I_kwDOTYdpZs8AAAABiu7YVg": {
         "result": "unanswered"
       },
-      "I_kwDOTYdpZs8AAAABhTn4KA": {
-        "result": "unanswered"
-      },
-      "I_kwDOTYdpZs8AAAABi2ypGA": {
+      "I_kwDOTYdpZs8AAAABj0rqVQ": {
         "result": "unanswered"
       },
       "I_kwDOTYdpZs8AAAABjLT4bw": {
         "result": "unanswered"
       }
     },
-    "closed": 80,
-    "completion_days": 6.8,
-    "date": "2026-12-05",
+    "closed": 85,
+    "completion_days": 9.6,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 38,
+    "open": 35,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -6205,7 +6220,7 @@
     },
     "reply_hours": null,
     "sampled": 6,
-    "unanswered": 6,
+    "unanswered": 5,
     "unknown": 0
   },
   "getclawe/clawe": {
@@ -6213,7 +6228,7 @@
     "cache": {},
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 4,
     "outcomes": {
@@ -6230,15 +6245,15 @@
   "getpaseo/paseo": {
     "answered": 0,
     "cache": {},
-    "closed": 3612,
-    "completion_days": 21.7,
-    "date": "2026-12-05",
+    "closed": 3714,
+    "completion_days": 21.2,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 953,
+    "open": 915,
     "outcomes": {
-      "COMPLETED": 6,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 0,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -6251,7 +6266,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -6270,7 +6285,7 @@
     "cache": {},
     "closed": 595,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -6287,15 +6302,15 @@
   "github/gh-aw": {
     "answered": 0,
     "cache": {},
-    "closed": 44628,
+    "closed": 45279,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 429,
+    "open": 424,
     "outcomes": {
-      "COMPLETED": 2,
+      "COMPLETED": 0,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 4,
+      "NOT_PLANNED": 6,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -6326,7 +6341,7 @@
     },
     "closed": 90,
     "completion_days": 4.6,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 7,
     "outcomes": {
@@ -6345,7 +6360,7 @@
     "cache": {},
     "closed": 124,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 61,
     "outcomes": {
@@ -6362,15 +6377,15 @@
   "google/adk-python": {
     "answered": 0,
     "cache": {},
-    "closed": 3276,
-    "completion_days": 9.5,
-    "date": "2026-12-05",
+    "closed": 3277,
+    "completion_days": 18.1,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 340,
+    "open": 351,
     "outcomes": {
-      "COMPLETED": 5,
+      "COMPLETED": 4,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 1,
+      "NOT_PLANNED": 2,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -6392,7 +6407,7 @@
     },
     "closed": 319,
     "completion_days": 4.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 71,
     "outcomes": {
@@ -6407,44 +6422,43 @@
     "unknown": 0
   },
   "googlecloudplatform/scion": {
-    "answered": 3,
+    "answered": 2,
     "cache": {
-      "I_kwDORiz9q88AAAABepT97A": {
+      "I_kwDORiz9q88AAAABfXA96w": {
         "result": "unanswered"
       },
-      "I_kwDORiz9q88AAAABfxYU_g": {
+      "I_kwDORiz9q88AAAABfxYe7g": {
         "result": "unanswered"
       },
-      "I_kwDORiz9q88AAAABfxYkIA": {
-        "hours": 167.92833333333334,
-        "result": "answered"
-      },
-      "I_kwDORiz9q88AAAABgfUGTg": {
-        "hours": 117.92777777777778,
-        "result": "answered"
-      },
-      "I_kwDORiz9q88AAAABh4Q_4Q": {
-        "hours": 21.016944444444444,
-        "result": "answered"
-      },
-      "I_kwDORiz9q88AAAABjNLV1g": {
+      "I_kwDORiz9q88AAAABfxYtww": {
         "result": "unanswered"
+      },
+      "I_kwDORiz9q88AAAABhaeyDA": {
+        "hours": 39.19416666666667,
+        "result": "answered"
+      },
+      "I_kwDORiz9q88AAAABjNLTvw": {
+        "result": "unanswered"
+      },
+      "I_kwDORiz9q88AAAABjldpMQ": {
+        "hours": 23.010277777777777,
+        "result": "answered"
       }
     },
-    "closed": 107,
-    "completion_days": 3.7,
-    "date": "2026-12-05",
+    "closed": 108,
+    "completion_days": 0.9,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 53,
+    "open": 55,
     "outcomes": {
       "COMPLETED": 5,
       "DUPLICATE": 0,
       "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 117.9,
+    "reply_hours": null,
     "sampled": 6,
-    "unanswered": 3,
+    "unanswered": 4,
     "unknown": 0
   },
   "graykode/abtop": {
@@ -6472,7 +6486,7 @@
     },
     "closed": 37,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 25,
     "outcomes": {
@@ -6487,42 +6501,41 @@
     "unknown": 0
   },
   "greenfield-inc/pane": {
-    "answered": 1,
+    "answered": 0,
     "cache": {
       "I_kwDORZ9gGM8AAAABi15ZdA": {
         "result": "unanswered"
       },
-      "I_kwDORZ9gGM8AAAABi3hihQ": {
+      "I_kwDORZ9gGM8AAAABiltxZw": {
         "result": "unanswered"
-      },
-      "I_kwDORZ9gGM8AAAABijO4Ag": {
-        "result": "unanswered"
-      },
-      "I_kwDORZ9gGM8AAAABiqrRsw": {
-        "hours": 113.61222222222223,
-        "result": "answered"
       },
       "I_kwDORZ9gGM8AAAABiseOIw": {
         "result": "unanswered"
       },
+      "I_kwDORZ9gGM8AAAABj0uq9Q": {
+        "result": "unanswered"
+      },
       "I_kwDORZ9gGM8AAAABjDuYXA": {
+        "result": "unanswered"
+      },
+      "I_kwDORZ9gGM8AAAABjf5hYA": {
         "result": "unanswered"
       }
     },
-    "closed": 273,
-    "completion_days": null,
-    "date": "2026-12-05",
+    "closed": 300,
+    "completion_days": 25.0,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 125,
+    "open": 105,
     "outcomes": {
-      "COMPLETED": 2,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 4,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
     "sampled": 6,
-    "unanswered": 5,
+    "unanswered": 6,
     "unknown": 0
   },
   "greensheep01201/claw-empire": {
@@ -6546,7 +6559,7 @@
     },
     "closed": 28,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 8,
     "outcomes": {
@@ -6565,7 +6578,7 @@
     "cache": {},
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -6582,22 +6595,22 @@
   "gregce/tortie": {
     "answered": 4,
     "cache": {
-      "I_kwDOT2omHM8AAAABQ1mZ1g": {
-        "hours": 33.743611111111115,
+      "I_kwDOT2omHM8AAAABQUut5Q": {
+        "hours": 26.595555555555556,
         "result": "answered"
       },
-      "I_kwDOT2omHM8AAAABQJVPTw": {
+      "I_kwDOT2omHM8AAAABRQiSOA": {
         "result": "unanswered"
       },
-      "I_kwDOT2omHM8AAAABRbRKDg": {
-        "hours": 0.5319444444444444,
+      "I_kwDOT2omHM8AAAABRsa-rw": {
+        "hours": 0.2325,
         "result": "answered"
       },
-      "I_kwDOT2omHM8AAAABSeW7Bw": {
+      "I_kwDOT2omHM8AAAABS1lmhQ": {
         "result": "unanswered"
       },
-      "I_kwDOT2omHM8AAAABVfQ2pw": {
-        "hours": 19.27861111111111,
+      "I_kwDOT2omHM8AAAABV8sy8A": {
+        "hours": 25.127222222222223,
         "result": "answered"
       },
       "I_kwDOT2omHM8AAAABdhajkA": {
@@ -6607,7 +6620,7 @@
     },
     "closed": 31,
     "completion_days": 5.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 6,
     "outcomes": {
@@ -6616,7 +6629,7 @@
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 26.5,
+    "reply_hours": 25.9,
     "sampled": 6,
     "unanswered": 2,
     "unknown": 0
@@ -6626,7 +6639,7 @@
     "cache": {},
     "closed": 85,
     "completion_days": 0.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 11,
     "outcomes": {
@@ -6641,42 +6654,41 @@
     "unknown": 0
   },
   "h0x91b/dev-3.0": {
-    "answered": 1,
+    "answered": 0,
     "cache": {
-      "I_kwDORTDRFs8AAAABek0L3g": {
+      "I_kwDORTDRFs8AAAABelM3hA": {
         "result": "unanswered"
       },
-      "I_kwDORTDRFs8AAAABepkRWg": {
+      "I_kwDORTDRFs8AAAABfzv9CQ": {
         "result": "unanswered"
       },
-      "I_kwDORTDRFs8AAAABgYrqqQ": {
+      "I_kwDORTDRFs8AAAABgoqt_A": {
         "result": "unanswered"
       },
-      "I_kwDORTDRFs8AAAABhYemNg": {
+      "I_kwDORTDRFs8AAAABhsIGqA": {
         "result": "unanswered"
       },
-      "I_kwDORTDRFs8AAAABiDY8tQ": {
-        "hours": 27.73,
-        "result": "answered"
+      "I_kwDORTDRFs8AAAABiFxQvw": {
+        "result": "unanswered"
       },
-      "I_kwDORTDRFs8AAAABisV3xA": {
+      "I_kwDORTDRFs8AAAABjnWBqA": {
         "result": "unanswered"
       }
     },
-    "closed": 301,
-    "completion_days": 4.7,
-    "date": "2026-12-05",
+    "closed": 305,
+    "completion_days": 4.3,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 31,
+    "open": 28,
     "outcomes": {
-      "COMPLETED": 5,
+      "COMPLETED": 6,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 1,
+      "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
     "sampled": 6,
-    "unanswered": 5,
+    "unanswered": 6,
     "unknown": 0
   },
   "hallsamuel90/craig": {
@@ -6684,7 +6696,7 @@
     "cache": {},
     "closed": 6,
     "completion_days": 6.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 5,
     "outcomes": {
@@ -6701,11 +6713,11 @@
   "happier-dev/happier": {
     "answered": 0,
     "cache": {},
-    "closed": 356,
-    "completion_days": 1.5,
-    "date": "2026-12-05",
+    "closed": 358,
+    "completion_days": 1.2,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 313,
+    "open": 322,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -6722,7 +6734,7 @@
     "cache": {},
     "closed": 53,
     "completion_days": 23.5,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 17,
     "outcomes": {
@@ -6739,19 +6751,19 @@
   "hardbeat920/monocode": {
     "answered": 0,
     "cache": {
-      "I_kwDOT-aKms8AAAABc72NRQ": {
+      "I_kwDOT-aKms8AAAABdQIfgw": {
         "result": "unanswered"
       },
-      "I_kwDOT-aKms8AAAABdfMQTA": {
+      "I_kwDOT-aKms8AAAABdfMmcQ": {
         "result": "unanswered"
       },
-      "I_kwDOT-aKms8AAAABe62x7w": {
+      "I_kwDOT-aKms8AAAABeCM6sQ": {
         "result": "unanswered"
       },
-      "I_kwDOT-aKms8AAAABeCM4zg": {
+      "I_kwDOT-aKms8AAAABfh9J8Q": {
         "result": "unanswered"
       },
-      "I_kwDOT-aKms8AAAABgBUSXQ": {
+      "I_kwDOT-aKms8AAAABgNTIdA": {
         "result": "unanswered"
       },
       "I_kwDOT-aKms8AAAABiYFv1g": {
@@ -6760,9 +6772,9 @@
     },
     "closed": 249,
     "completion_days": 6.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 335,
+    "open": 337,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -6775,20 +6787,21 @@
     "unknown": 0
   },
   "harjjotsinghh/helicon": {
-    "answered": 4,
+    "answered": 5,
     "cache": {
-      "I_kwDOUWtuwc8AAAABWsak_A": {
-        "result": "unanswered"
+      "I_kwDOUWtuwc8AAAABWwsIfg": {
+        "hours": 27.165277777777778,
+        "result": "answered"
       },
-      "I_kwDOUWtuwc8AAAABWw8LwQ": {
-        "hours": 26.66583333333333,
+      "I_kwDOUWtuwc8AAAABXHRA3w": {
+        "hours": 36.74388888888889,
         "result": "answered"
       },
       "I_kwDOUWtuwc8AAAABXU6y9A": {
         "result": "unanswered"
       },
-      "I_kwDOUWtuwc8AAAABbY89SA": {
-        "hours": 115.21638888888889,
+      "I_kwDOUWtuwc8AAAABeJkUaA": {
+        "hours": 28.578611111111112,
         "result": "answered"
       },
       "I_kwDOUWtuwc8AAAABfWjNTA": {
@@ -6802,47 +6815,49 @@
     },
     "closed": 64,
     "completion_days": 7.7,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 34,
+    "open": 35,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 70.3,
+    "reply_hours": 28.6,
     "sampled": 6,
-    "unanswered": 2,
+    "unanswered": 1,
     "unknown": 0
   },
   "harnessmd/munder-difflin": {
-    "answered": 0,
+    "answered": 2,
     "cache": {
-      "I_kwDOStFmTs8AAAABbR5sSg": {
+      "I_kwDOStFmTs8AAAABbe9oEw": {
         "result": "unanswered"
       },
-      "I_kwDOStFmTs8AAAABc2Q1Zg": {
+      "I_kwDOStFmTs8AAAABezL-GQ": {
+        "hours": 2.562222222222222,
+        "result": "answered"
+      },
+      "I_kwDOStFmTs8AAAABfCMZ-Q": {
         "result": "unanswered"
       },
-      "I_kwDOStFmTs8AAAABe_w6NA": {
+      "I_kwDOStFmTs8AAAABg1aRcA": {
+        "hours": 144.9922222222222,
+        "result": "answered"
+      },
+      "I_kwDOStFmTs8AAAABi3EoSA": {
         "result": "unanswered"
       },
-      "I_kwDOStFmTs8AAAABglwHGA": {
-        "result": "unanswered"
-      },
-      "I_kwDOStFmTs8AAAABh8Dy5g": {
-        "result": "unanswered"
-      },
-      "I_kwDOStFmTs8AAAABi3ErDg": {
+      "I_kwDOStFmTs8AAAABjihWTg": {
         "result": "unanswered"
       }
     },
     "closed": 148,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 113,
+    "open": 115,
     "outcomes": {
       "COMPLETED": 2,
       "DUPLICATE": 0,
@@ -6851,7 +6866,7 @@
     },
     "reply_hours": null,
     "sampled": 6,
-    "unanswered": 6,
+    "unanswered": 4,
     "unknown": 0
   },
   "hash-7777/hashcortx": {
@@ -6859,7 +6874,7 @@
     "cache": {},
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -6878,7 +6893,7 @@
     "cache": {},
     "closed": 5,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -6895,15 +6910,15 @@
   "herdrdev/herdr": {
     "answered": 0,
     "cache": {},
-    "closed": 2576,
-    "completion_days": null,
-    "date": "2026-12-05",
+    "closed": 2578,
+    "completion_days": 2.3,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 522,
+    "open": 534,
     "outcomes": {
-      "COMPLETED": 0,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 6,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -6914,14 +6929,14 @@
   "herdrdev/herdr-app": {
     "answered": 0,
     "cache": {},
-    "closed": 344,
-    "completion_days": 20.1,
-    "date": "2026-12-05",
+    "closed": 345,
+    "completion_days": 15.9,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 663,
+    "open": 688,
     "outcomes": {
-      "COMPLETED": 4,
-      "DUPLICATE": 2,
+      "COMPLETED": 3,
+      "DUPLICATE": 3,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
@@ -6933,15 +6948,15 @@
   "herdrdev/herdr-core": {
     "answered": 0,
     "cache": {},
-    "closed": 87,
-    "completion_days": 13.6,
-    "date": "2026-12-05",
+    "closed": 89,
+    "completion_days": 6.7,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 213,
+    "open": 227,
     "outcomes": {
       "COMPLETED": 4,
-      "DUPLICATE": 0,
-      "NOT_PLANNED": 2,
+      "DUPLICATE": 1,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -6950,18 +6965,8 @@
     "unknown": 0
   },
   "heymrun/heym": {
-    "answered": 3,
+    "answered": 4,
     "cache": {
-      "I_kwDORzAxAM8AAAABg8S6gw": {
-        "hours": 0.9116666666666666,
-        "result": "answered"
-      },
-      "I_kwDORzAxAM8AAAABhHTaVQ": {
-        "result": "unanswered"
-      },
-      "I_kwDORzAxAM8AAAABhQ8pNg": {
-        "result": "unanswered"
-      },
       "I_kwDORzAxAM8AAAABhp5ANw": {
         "result": "unanswered"
       },
@@ -6969,14 +6974,25 @@
         "hours": 0.5463888888888889,
         "result": "answered"
       },
-      "I_kwDORzAxAM8AAAABiCTcBA": {
-        "hours": 5.265833333333333,
+      "I_kwDORzAxAM8AAAABjVL_Ow": {
+        "hours": 0.3661111111111111,
+        "result": "answered"
+      },
+      "I_kwDORzAxAM8AAAABjeICAg": {
+        "result": "unanswered"
+      },
+      "I_kwDORzAxAM8AAAABjlTANA": {
+        "hours": 1.6158333333333332,
+        "result": "answered"
+      },
+      "I_kwDORzAxAM8AAAABjlTC9Q": {
+        "hours": 1.3186111111111112,
         "result": "answered"
       }
     },
-    "closed": 113,
-    "completion_days": 0.4,
-    "date": "2026-12-05",
+    "closed": 120,
+    "completion_days": 0.5,
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -6987,7 +7003,7 @@
     },
     "reply_hours": 0.9,
     "sampled": 6,
-    "unanswered": 3,
+    "unanswered": 2,
     "unknown": 0
   },
   "hiroppy/tmux-agent-sidebar": {
@@ -7008,7 +7024,7 @@
     },
     "closed": 9,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 12,
     "outcomes": {
@@ -7025,11 +7041,11 @@
   "hivecommons/hive": {
     "answered": 0,
     "cache": {},
-    "closed": 7452,
-    "completion_days": 0.1,
-    "date": "2026-12-05",
+    "closed": 7601,
+    "completion_days": 0.0,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 42,
+    "open": 33,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -7043,10 +7059,14 @@
   },
   "hkuds/clawteam": {
     "answered": 0,
-    "cache": {},
+    "cache": {
+      "I_kwDORphhws8AAAABjx5tPg": {
+        "result": "unanswered"
+      }
+    },
     "closed": 46,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 16,
     "outcomes": {
@@ -7056,48 +7076,47 @@
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 0,
-    "unanswered": 0,
+    "sampled": 1,
+    "unanswered": 1,
     "unknown": 0
   },
   "hkuds/nanobot": {
-    "answered": 2,
+    "answered": 1,
     "cache": {
-      "I_kwDORF9GhM8AAAABi2T9vQ": {
-        "hours": 6.985555555555556,
-        "result": "answered"
-      },
-      "I_kwDORF9GhM8AAAABi2xUuA": {
-        "hours": 6.387777777777778,
-        "result": "answered"
-      },
-      "I_kwDORF9GhM8AAAABi7oFzg": {
-        "result": "unanswered"
-      },
-      "I_kwDORF9GhM8AAAABizarow": {
-        "result": "unanswered"
-      },
-      "I_kwDORF9GhM8AAAABjB_Tdw": {
-        "result": "unanswered"
-      },
       "I_kwDORF9GhM8AAAABjPxN-Q": {
+        "result": "unanswered"
+      },
+      "I_kwDORF9GhM8AAAABjYomQA": {
+        "hours": 57.17777777777778,
+        "result": "answered"
+      },
+      "I_kwDORF9GhM8AAAABjdYRhg": {
+        "result": "unanswered"
+      },
+      "I_kwDORF9GhM8AAAABjdfzyg": {
+        "result": "unanswered"
+      },
+      "I_kwDORF9GhM8AAAABjj3uXA": {
+        "result": "unanswered"
+      },
+      "I_kwDORF9GhM8AAAABjzpKEA": {
         "result": "unanswered"
       }
     },
-    "closed": 1421,
-    "completion_days": 0.2,
-    "date": "2026-12-05",
+    "closed": 1424,
+    "completion_days": 0.6,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 242,
+    "open": 244,
     "outcomes": {
-      "COMPLETED": 3,
+      "COMPLETED": 4,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 3,
+      "NOT_PLANNED": 2,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
     "sampled": 6,
-    "unanswered": 4,
+    "unanswered": 5,
     "unknown": 0
   },
   "hueyexe/opencode-ensemble": {
@@ -7125,9 +7144,9 @@
     },
     "closed": 28,
     "completion_days": 23.8,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 2,
+    "open": 3,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -7160,7 +7179,7 @@
     },
     "closed": 35,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 17,
     "outcomes": {
@@ -7177,16 +7196,16 @@
   "humanlayer/humanlayer": {
     "answered": 0,
     "cache": {
-      "I_kwDOMfskyM8AAAABRk7lEw": {
+      "I_kwDOMfskyM8AAAABRl1hzg": {
         "result": "unanswered"
       },
-      "I_kwDOMfskyM8AAAABS8u9ww": {
+      "I_kwDOMfskyM8AAAABTwLu8w": {
         "result": "unanswered"
       },
       "I_kwDOMfskyM8AAAABYuTLUw": {
         "result": "unanswered"
       },
-      "I_kwDOMfskyM8AAAABaGwJpw": {
+      "I_kwDOMfskyM8AAAABaKGhyw": {
         "result": "unanswered"
       },
       "I_kwDOMfskyM8AAAABcZ9e4g": {
@@ -7196,15 +7215,15 @@
         "result": "unanswered"
       }
     },
-    "closed": 394,
-    "completion_days": 85.0,
-    "date": "2026-12-05",
+    "closed": 395,
+    "completion_days": 45.8,
+    "date": "2026-12-07",
     "enabled": true,
     "open": 37,
     "outcomes": {
-      "COMPLETED": 3,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 3,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -7217,7 +7236,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -7236,7 +7255,7 @@
     "cache": {},
     "closed": 4,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -7255,7 +7274,7 @@
     "cache": {},
     "closed": 2,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -7278,7 +7297,7 @@
     },
     "closed": 24,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
@@ -7301,7 +7320,7 @@
     },
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -7327,7 +7346,7 @@
     },
     "closed": 5,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -7344,11 +7363,11 @@
   "intent-hq/intent": {
     "answered": 0,
     "cache": {},
-    "closed": 2286,
+    "closed": 2290,
     "completion_days": 0.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 45,
+    "open": 49,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -7369,22 +7388,22 @@
       "I_kwDOTtq1Wc8AAAABciRWog": {
         "result": "unanswered"
       },
-      "I_kwDOTtq1Wc8AAAABeGQ_hA": {
+      "I_kwDOTtq1Wc8AAAABghN2tw": {
         "result": "unanswered"
       },
       "I_kwDOTtq1Wc8AAAABhHIw2Q": {
         "result": "unanswered"
       },
-      "I_kwDOTtq1Wc8AAAABhIQ6zg": {
+      "I_kwDOTtq1Wc8AAAABifaxdQ": {
         "result": "unanswered"
       },
-      "I_kwDOTtq1Wc8AAAABifaxdQ": {
+      "I_kwDOTtq1Wc8AAAABjlbzMg": {
         "result": "unanswered"
       }
     },
     "closed": 10,
     "completion_days": 0.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -7403,7 +7422,7 @@
     "cache": {},
     "closed": 17,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -7440,14 +7459,14 @@
       }
     },
     "closed": 892,
-    "completion_days": 86.5,
-    "date": "2026-12-05",
+    "completion_days": 70.1,
+    "date": "2026-12-07",
     "enabled": true,
     "open": 744,
     "outcomes": {
-      "COMPLETED": 6,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 0,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -7458,11 +7477,11 @@
   "itsomidkarami/kraft": {
     "answered": 0,
     "cache": {},
-    "closed": 35,
-    "completion_days": 5.4,
-    "date": "2026-12-05",
+    "closed": 36,
+    "completion_days": 0.4,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 24,
+    "open": 29,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -7498,7 +7517,7 @@
     },
     "closed": 883,
     "completion_days": 0.1,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 162,
     "outcomes": {
@@ -7517,7 +7536,7 @@
     "cache": {},
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -7536,7 +7555,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -7555,7 +7574,7 @@
     "cache": {},
     "closed": 22,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 16,
     "outcomes": {
@@ -7574,7 +7593,7 @@
     "cache": {},
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -7609,7 +7628,7 @@
     },
     "closed": 131,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 40,
     "outcomes": {
@@ -7649,8 +7668,8 @@
       }
     },
     "closed": 261,
-    "completion_days": 51.6,
-    "date": "2026-12-05",
+    "completion_days": 54.0,
+    "date": "2026-12-07",
     "enabled": true,
     "open": 292,
     "outcomes": {
@@ -7669,7 +7688,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": false,
     "open": 0,
     "outcomes": {
@@ -7704,7 +7723,7 @@
     },
     "closed": 15,
     "completion_days": 52.9,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -7723,7 +7742,7 @@
     "cache": {},
     "closed": 11,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 5,
     "outcomes": {
@@ -7742,7 +7761,7 @@
     "cache": {},
     "closed": 30,
     "completion_days": 172.8,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 2,
     "outcomes": {
@@ -7766,13 +7785,13 @@
         "result": "unanswered"
       }
     },
-    "closed": 2,
-    "completion_days": null,
-    "date": "2026-12-05",
+    "closed": 5,
+    "completion_days": 2.6,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 11,
+    "open": 8,
     "outcomes": {
-      "COMPLETED": 2,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
@@ -7783,7 +7802,7 @@
     "unknown": 0
   },
   "jmagly/aiwg": {
-    "answered": 6,
+    "answered": 5,
     "cache": {
       "I_kwDOPeD4U88AAAABYf4bOg": {
         "hours": 56.73638888888889,
@@ -7797,10 +7816,6 @@
         "hours": 113.495,
         "result": "answered"
       },
-      "I_kwDOPeD4U88AAAABfcr52A": {
-        "hours": 36.41722222222222,
-        "result": "answered"
-      },
       "I_kwDOPeD4U88AAAABgTM-9A": {
         "hours": 15.211666666666666,
         "result": "answered"
@@ -7808,22 +7823,25 @@
       "I_kwDOPeD4U88AAAABhoCv5Q": {
         "hours": 16.836111111111112,
         "result": "answered"
+      },
+      "I_kwDOPeD4U88AAAABjZ3WoQ": {
+        "result": "unanswered"
       }
     },
-    "closed": 245,
-    "completion_days": 0.7,
-    "date": "2026-12-05",
+    "closed": 247,
+    "completion_days": 5.2,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 2,
+    "open": 0,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 46.6,
+    "reply_hours": 56.7,
     "sampled": 6,
-    "unanswered": 0,
+    "unanswered": 1,
     "unknown": 0
   },
   "jnmetacode/agency-orchestrator": {
@@ -7850,9 +7868,9 @@
     },
     "closed": 46,
     "completion_days": 9.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 8,
+    "open": 9,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -7885,7 +7903,7 @@
     },
     "closed": 4,
     "completion_days": 0.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
@@ -7914,7 +7932,7 @@
     },
     "closed": 20,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 32,
     "outcomes": {
@@ -7938,22 +7956,22 @@
         "hours": 79.13555555555556,
         "result": "answered"
       },
-      "I_kwDORS9NRs8AAAABdAZXlQ": {
+      "I_kwDORS9NRs8AAAABdAbjQw": {
         "result": "unanswered"
       },
       "I_kwDORS9NRs8AAAABdCWyCA": {
         "result": "unanswered"
       },
-      "I_kwDORS9NRs8AAAABeYkeIA": {
+      "I_kwDORS9NRs8AAAABenEd_Q": {
         "result": "unanswered"
       },
-      "I_kwDORS9NRs8AAAABfbKgHg": {
+      "I_kwDORS9NRs8AAAABjlcRfg": {
         "result": "unanswered"
       }
     },
     "closed": 56,
     "completion_days": 110.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 38,
     "outcomes": {
@@ -7972,7 +7990,7 @@
     "cache": {},
     "closed": 15,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 4,
     "outcomes": {
@@ -7994,12 +8012,12 @@
       }
     },
     "closed": 63,
-    "completion_days": 39.7,
-    "date": "2026-12-05",
+    "completion_days": 59.4,
+    "date": "2026-12-07",
     "enabled": true,
     "open": 26,
     "outcomes": {
-      "COMPLETED": 6,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
@@ -8010,33 +8028,32 @@
     "unknown": 0
   },
   "jonwiggins/optio": {
-    "answered": 1,
+    "answered": 0,
     "cache": {
       "I_kwDORroPZM8AAAABdGvf3w": {
         "result": "unanswered"
       },
-      "I_kwDORroPZM8AAAABeP9_aQ": {
+      "I_kwDORroPZM8AAAABeuaDOA": {
         "result": "unanswered"
       },
-      "I_kwDORroPZM8AAAABfQvAtg": {
-        "result": "unanswered"
-      },
-      "I_kwDORroPZM8AAAABfSBWFA": {
+      "I_kwDORroPZM8AAAABfRKjtw": {
         "result": "unanswered"
       },
       "I_kwDORroPZM8AAAABfu-j9g": {
         "result": "unanswered"
       },
-      "I_kwDORroPZM8AAAABhttDKg": {
-        "hours": 151.07361111111112,
-        "result": "answered"
+      "I_kwDORroPZM8AAAABjY1qQg": {
+        "result": "unanswered"
+      },
+      "I_kwDORroPZM8AAAABjqxbYA": {
+        "result": "unanswered"
       }
     },
-    "closed": 280,
-    "completion_days": 1.5,
-    "date": "2026-12-05",
+    "closed": 283,
+    "completion_days": 1.3,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 19,
+    "open": 16,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -8045,7 +8062,7 @@
     },
     "reply_hours": null,
     "sampled": 6,
-    "unanswered": 5,
+    "unanswered": 6,
     "unknown": 0
   },
   "josstei/maestro-orchestrate": {
@@ -8053,7 +8070,7 @@
     "cache": {},
     "closed": 6,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 5,
     "outcomes": {
@@ -8076,7 +8093,7 @@
     },
     "closed": 2,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -8099,7 +8116,7 @@
     },
     "closed": 5,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 10,
     "outcomes": {
@@ -8115,10 +8132,14 @@
   },
   "jtaroreh/agystack": {
     "answered": 0,
-    "cache": {},
+    "cache": {
+      "I_kwDOURv6d88AAAABjhKUKg": {
+        "result": "unanswered"
+      }
+    },
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -8128,8 +8149,8 @@
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 0,
-    "unanswered": 0,
+    "sampled": 1,
+    "unanswered": 1,
     "unknown": 0
   },
   "junhoyeo/contrabass": {
@@ -8137,7 +8158,7 @@
     "cache": {},
     "closed": 3,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 3,
     "outcomes": {
@@ -8154,11 +8175,11 @@
   "kangentic/kangentic": {
     "answered": 0,
     "cache": {},
-    "closed": 90,
-    "completion_days": 0.5,
-    "date": "2026-12-05",
+    "closed": 105,
+    "completion_days": 0.0,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 13,
+    "open": 7,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -8194,7 +8215,7 @@
     },
     "closed": 110,
     "completion_days": 20.8,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 47,
     "outcomes": {
@@ -8217,7 +8238,7 @@
     },
     "closed": 1,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -8234,11 +8255,11 @@
   "kdlbs/kandev": {
     "answered": 0,
     "cache": {},
-    "closed": 591,
-    "completion_days": 0.4,
-    "date": "2026-12-05",
+    "closed": 598,
+    "completion_days": 4.9,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 161,
+    "open": 157,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
@@ -8259,7 +8280,7 @@
     },
     "closed": 12,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -8276,21 +8297,21 @@
   "kimyx0207/meta_kim": {
     "answered": 3,
     "cache": {
-      "I_kwDORuYb288AAAABQGYDYg": {
-        "hours": 15.649444444444445,
-        "result": "answered"
-      },
       "I_kwDORuYb288AAAABQoXniQ": {
         "result": "unanswered"
       },
-      "I_kwDORuYb288AAAABf9kXeg": {
+      "I_kwDORuYb288AAAABVP5f-g": {
         "result": "unanswered"
       },
-      "I_kwDORuYb288AAAABfjqxLA": {
+      "I_kwDORuYb288AAAABfkfsbg": {
         "result": "unanswered"
       },
-      "I_kwDORuYb288AAAABha4WXA": {
-        "hours": 79.55527777777777,
+      "I_kwDORuYb288AAAABg5GIKA": {
+        "hours": 129.92166666666665,
+        "result": "answered"
+      },
+      "I_kwDORuYb288AAAABhcG3_g": {
+        "hours": 77.06027777777778,
         "result": "answered"
       },
       "I_kwDORuYb288AAAABiBqgQw": {
@@ -8299,8 +8320,8 @@
       }
     },
     "closed": 53,
-    "completion_days": 2.7,
-    "date": "2026-12-05",
+    "completion_days": 3.5,
+    "date": "2026-12-07",
     "enabled": true,
     "open": 4,
     "outcomes": {
@@ -8309,7 +8330,7 @@
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 25.6,
+    "reply_hours": 77.1,
     "sampled": 6,
     "unanswered": 3,
     "unknown": 0
@@ -8319,7 +8340,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -8339,21 +8360,27 @@
       "I_kwDOSYCSB88AAAABehHX8A": {
         "result": "unanswered"
       },
-      "I_kwDOSYCSB88AAAABffzTSQ": {
-        "result": "unanswered"
-      },
       "I_kwDOSYCSB88AAAABhQU7Zg": {
         "hours": 44.94083333333333,
         "result": "answered"
       },
-      "I_kwDOSYCSB88AAAABhgdrYw": {
-        "hours": 52.954166666666666,
+      "I_kwDOSYCSB88AAAABjZXheQ": {
+        "result": "unanswered"
+      },
+      "I_kwDOSYCSB88AAAABjZXxkQ": {
+        "hours": 68.27055555555556,
         "result": "answered"
+      },
+      "I_kwDOSYCSB88AAAABjZYNVA": {
+        "result": "unanswered"
+      },
+      "I_kwDOSYCSB88AAAABjZYlAA": {
+        "result": "unanswered"
       }
     },
     "closed": 6,
     "completion_days": 2.2,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 9,
     "outcomes": {
@@ -8363,8 +8390,8 @@
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
-    "sampled": 4,
-    "unanswered": 2,
+    "sampled": 6,
+    "unanswered": 4,
     "unknown": 0
   },
   "kstevica/captain-claw": {
@@ -8377,7 +8404,7 @@
     },
     "closed": 4,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -8394,15 +8421,15 @@
   "kyegomez/swarms": {
     "answered": 0,
     "cache": {},
-    "closed": 1023,
+    "closed": 1026,
     "completion_days": 0.8,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 288,
+    "open": 301,
     "outcomes": {
-      "COMPLETED": 6,
+      "COMPLETED": 5,
       "DUPLICATE": 0,
-      "NOT_PLANNED": 0,
+      "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
     "reply_hours": null,
@@ -8416,24 +8443,24 @@
       "I_kwDOKFU0lc8AAAABi_a_vQ": {
         "result": "unanswered"
       },
-      "I_kwDOKFU0lc8AAAABitMgzQ": {
+      "I_kwDOKFU0lc8AAAABjaJ6ZQ": {
         "result": "unanswered"
       },
-      "I_kwDOKFU0lc8AAAABitieyg": {
+      "I_kwDOKFU0lc8AAAABjisESA": {
         "result": "unanswered"
       },
-      "I_kwDOKFU0lc8AAAABitzGNw": {
+      "I_kwDOKFU0lc8AAAABjs8wxQ": {
         "result": "unanswered"
       },
-      "I_kwDOKFU0lc8AAAABjPFBpw": {
+      "I_kwDOKFU0lc8AAAABjvxPBQ": {
         "result": "unanswered"
       }
     },
     "closed": 1454,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 386,
+    "open": 389,
     "outcomes": {
       "COMPLETED": 0,
       "DUPLICATE": 0,
@@ -8450,7 +8477,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": false,
     "open": 0,
     "outcomes": {
@@ -8467,14 +8494,14 @@
   "latand/delegatus": {
     "answered": 0,
     "cache": {},
-    "closed": 1120,
-    "completion_days": 82.4,
-    "date": "2026-12-05",
+    "closed": 1121,
+    "completion_days": 77.6,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 427,
+    "open": 441,
     "outcomes": {
-      "COMPLETED": 4,
-      "DUPLICATE": 1,
+      "COMPLETED": 5,
+      "DUPLICATE": 0,
       "NOT_PLANNED": 1,
       "UNSPECIFIED": 0
     },
@@ -8488,7 +8515,7 @@
     "cache": {},
     "closed": 5,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 81,
     "outcomes": {
@@ -8528,9 +8555,9 @@
     },
     "closed": 8,
     "completion_days": 2.3,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 8,
+    "open": 9,
     "outcomes": {
       "COMPLETED": 3,
       "DUPLICATE": 0,
@@ -8569,7 +8596,7 @@
     },
     "closed": 151,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 9,
     "outcomes": {
@@ -8584,45 +8611,44 @@
     "unknown": 0
   },
   "leon-ai/leon": {
-    "answered": 4,
+    "answered": 3,
     "cache": {
       "I_kwDOCiGecs8AAAABRRnMJQ": {
         "result": "unanswered"
       },
-      "I_kwDOCiGecs8AAAABX0l8RQ": {
-        "hours": 155.94611111111112,
+      "I_kwDOCiGecs8AAAABcs6cfA": {
+        "hours": 51.852777777777774,
         "result": "answered"
       },
       "I_kwDOCiGecs8AAAABdpQSAA": {
         "hours": 121.35472222222222,
         "result": "answered"
       },
-      "I_kwDOCiGecs8AAAABfGnSVg": {
-        "hours": 10.865555555555556,
-        "result": "answered"
+      "I_kwDOCiGecs8AAAABfRrU7w": {
+        "result": "unanswered"
       },
       "I_kwDOCiGecs8AAAABhJ6hDw": {
         "hours": 7.919722222222222,
         "result": "answered"
       },
-      "I_kwDOCiGecs8AAAABhdOxMg": {
+      "I_kwDOCiGecs8AAAABjwkS7Q": {
         "result": "unanswered"
       }
     },
-    "closed": 239,
-    "completion_days": 7.8,
-    "date": "2026-12-05",
+    "closed": 240,
+    "completion_days": 5.1,
+    "date": "2026-12-07",
     "enabled": true,
-    "open": 99,
+    "open": 98,
     "outcomes": {
       "COMPLETED": 6,
       "DUPLICATE": 0,
       "NOT_PLANNED": 0,
       "UNSPECIFIED": 0
     },
-    "reply_hours": 66.1,
+    "reply_hours": 51.9,
     "sampled": 6,
-    "unanswered": 2,
+    "unanswered": 3,
     "unknown": 0
   },
   "letta-ai/lettabot": {
@@ -8630,7 +8656,7 @@
     "cache": {},
     "closed": 151,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 76,
     "outcomes": {
@@ -8656,7 +8682,7 @@
     },
     "closed": 2,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -8675,7 +8701,7 @@
     "cache": {},
     "closed": 6,
     "completion_days": 3.4,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -8694,7 +8720,7 @@
     "cache": {},
     "closed": 197,
     "completion_days": 0.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -8735,7 +8761,7 @@
     },
     "closed": 22,
     "completion_days": 2.3,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 1,
     "outcomes": {
@@ -8754,7 +8780,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -12141,7 +12167,7 @@
     },
     "closed": 25,
     "completion_days": 9.0,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 5,
     "outcomes": {
@@ -13804,7 +13830,7 @@
     "cache": {},
     "closed": 0,
     "completion_days": null,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 0,
     "outcomes": {
@@ -17690,7 +17716,7 @@
     },
     "closed": 111,
     "completion_days": 0.3,
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "enabled": true,
     "open": 43,
     "outcomes": {
