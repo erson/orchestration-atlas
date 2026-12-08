@@ -10,13 +10,13 @@ Filter by task, feature, language, or activity and compare up to four projects s
 +----- [ INDEX SNAPSHOT ] ----+
 |                             |
 |  Available projects   639   |
-|  Active in 30 days    447   |
+|  Active in 30 days    445   |
 |  Combined stars       3.8M  |
 |                             |
 +-----------------------------+
 ```
 
-*Metrics collected 2026-12-01 to 2026-12-07 (UTC). The index tracks 645 projects across 9 categories.*
+*Metrics collected 2026-12-03 to 2026-12-08 (UTC). The index tracks 645 projects across 9 categories.*
 
 ## Choose a task
 
@@ -29,7 +29,7 @@ Filter by task, feature, language, or activity and compare up to four projects s
 | [Run parallel coding sessions in a terminal](#parallel-coding-agents--terminal-tuicli) | 61 | 50 |
 | [Manage coding agents in a desktop or web UI](#parallel-coding-agents--desktop--web) | 192 | 166 |
 | [Coordinate a team of agents](#multi-agent-swarms) | 116 | 86 |
-| [Repeat an agent loop until a condition is met](#autonomous-loop-runners) | 31 | 21 |
+| [Repeat an agent loop until a condition is met](#autonomous-loop-runners) | 31 | 22 |
 | [Delegate a task to an autonomous runner](#autonomous-task-runners) | 58 | 47 |
 | [Build on orchestration infrastructure](#agent-infrastructure--primitives) | 84 | 71 |
 | [Set up a personal assistant](#personal-assistants) | 58 | 49 |
@@ -44,11 +44,11 @@ Use **last commit** for recency, **latest release** for shipping cadence, and **
 
 | Projects tracked | Total stars | Median contributors | Median days since last commit |
 |:-:|:-:|:-:|:-:|
-| **645** | **3,826,449** | **7** | **5** |
+| **645** | **3,830,109** | **7** | **5** |
 
 | 🟢 Active | 🟡 Recent | 🟠 Slow | 🔴 Stale | 📦 Archived | ⚫ Unavailable |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| **447** | **67** | **116** | **3** | **6** | **6** |
+| **445** | **70** | **114** | **3** | **7** | **6** |
 
 Status is the age of the last commit on the default branch: Active up to 30 days, Recent up to 90, Slow up to a year, Stale beyond that. See [Methodology](#methodology).
 
@@ -63,7 +63,7 @@ Share of the 639 projects whose README, description, or topics mention each feat
 | **Agents** | Claude Code **78%** · Codex **74%** · OpenCode **50%** · Cursor **39%** · Copilot **26%** · Gemini CLI **24%** · Qwen Code **8%** · Kiro **8%** · Aider **7%** · Cline **7%** · Goose **5%** · Amp **3%** |
 | **Isolation** | Git worktrees **45%** · Containers **42%** · Sandbox / VM **38%** · tmux **22%** |
 | **Interface** | Desktop app **35%** · Web UI **30%** · TUI **25%** · Mobile **15%** · IDE extension **2%** |
-| **Protocols** | MCP **56%** · ACP **15%** · A2A **5%** |
+| **Protocols** | MCP **56%** · ACP **14%** · A2A **5%** |
 | **Workflow** | Scheduled runs **21%** · Kanban / task board **18%** |
 
 </details>
@@ -72,9 +72,9 @@ Share of the 639 projects whose README, description, or topics mention each feat
 
 | Main language | Projects | Share | |
 |---|--:|--:|---|
-| TypeScript | 289 | 46% | `████████████████████` |
+| TypeScript | 288 | 45% | `████████████████████` |
 | Python | 112 | 18% | `████████░░░░░░░░░░░░` |
-| Rust | 79 | 12% | `█████░░░░░░░░░░░░░░░` |
+| Rust | 80 | 13% | `██████░░░░░░░░░░░░░░` |
 | Go | 62 | 10% | `████░░░░░░░░░░░░░░░░` |
 | JavaScript | 34 | 5% | `██░░░░░░░░░░░░░░░░░░` |
 | Shell | 22 | 3% | `██░░░░░░░░░░░░░░░░░░` |
@@ -93,7 +93,7 @@ Share of the 639 projects whose README, description, or topics mention each feat
 | 2 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | Assistants | 268,942 | 399 | 🟢 Active |
 | 3 | [Orca](https://github.com/stablyai/orca) | Desktop & web | 159,469 | 464 | 🟢 Active |
 | 4 | [paperclip](https://github.com/paperclipai/paperclip) | Swarms | 119,638 | 243 | 🟢 Active |
-| 5 | [OpenHands](https://github.com/OpenHands/OpenHands) | Task runners | 94,697 | 456 | 🟢 Active |
+| 5 | [OpenHands](https://github.com/OpenHands/OpenHands) | Task runners | 95,143 | 456 | 🟢 Active |
 | 6 | [t3code](https://github.com/pingdotgg/t3code) | Desktop & web | 89,926 | 474 | 🟢 Active |
 | 7 | [DeerFlow](https://github.com/bytedance/deer-flow) _(new)_ | Adjacent frameworks | 86,078 | 454 | 🟢 Active |
 | 8 | [ruflo](https://github.com/ruvnet/ruflo) | Swarms | 82,887 | 87 | 🟢 Active |
@@ -111,21 +111,21 @@ Share of the 639 projects whose README, description, or topics mention each feat
 
 | # | Project | Category | Last commit | Commits (90d) | Status |
 |--:|---|---|---|--:|---|
-| 1 | [Open Walnut](https://github.com/EvanZhang008/open-walnut) | Desktop & web | 2026-12-07 | 9,424 | 🟢 Active |
-| 2 | [MindFlock](https://github.com/MindFlock/MindFlock) | Task runners | 2026-12-07 | 2,631 | 🟢 Active |
-| 3 | [MCP Agent Mail (Rust)](https://github.com/Dicklesworthstone/mcp_agent_mail_rust) _(new)_ | Infrastructure | 2026-12-07 | 2,591 | 🟢 Active |
-| 4 | [CodeAF](https://github.com/Agent-Field/CodeAF) _(new)_ | Task runners | 2026-12-07 | 656 | 🟢 Active |
-| 5 | [scion](https://github.com/GoogleCloudPlatform/scion) | Swarms | 2026-12-07 | 5,281 | 🟢 Active |
-| 6 | [tuios](https://github.com/Gaurav-Gosain/tuios) _(new)_ | Terminal | 2026-12-07 | 6,624 | 🟢 Active |
-| 7 | [Alethe](https://github.com/Kc1t/alethe-agents) | Desktop & web | 2026-12-07 | 419 | 🟢 Active |
-| 8 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) | Desktop & web | 2026-12-07 | 4,292 | 🟢 Active |
-| 9 | [Gentle Shell](https://github.com/Gentleman-Programming/gentle-shell) _(new)_ | Terminal | 2026-12-07 | 2,843 | 🟢 Active |
-| 10 | [Delegatus](https://github.com/Latand/delegatus) | Desktop & web | 2026-12-07 | 3,331 | 🟢 Active |
-| 11 | [hermes-agent](https://github.com/NousResearch/hermes-agent) | Assistants | 2026-12-07 | 50,525 | 🟢 Active |
-| 12 | [Cotal](https://github.com/Cotal-AI/Cotal) | Infrastructure | 2026-12-07 | 12,343 | 🟢 Active |
-| 13 | [NemoClaw](https://github.com/NVIDIA/NemoClaw) | Infrastructure | 2026-12-07 | 1,081 | 🟢 Active |
-| 14 | [nanobot](https://github.com/HKUDS/nanobot) | Assistants | 2026-12-07 | 1,312 | 🟢 Active |
-| 15 | [Sillage](https://github.com/MarlBurroW/sillage) | Desktop & web | 2026-12-07 | 810 | 🟢 Active |
+| 1 | [Orchestrator.inc](https://github.com/OrchestratorInc/agent-orchestrator) | Desktop & web | 2026-12-08 | 2,529 | 🟢 Active |
+| 2 | [Threadlines](https://github.com/Threadlines/threadlines) | Desktop & web | 2026-12-08 | 967 | 🟢 Active |
+| 3 | [Orb](https://github.com/Th0rgal/orb) _(new)_ | Desktop & web | 2026-12-08 | 3,440 | 🟢 Active |
+| 4 | [Paradev](https://github.com/ParadevAI/Paradev) | Desktop & web | 2026-12-08 | 2,195 | 🟢 Active |
+| 5 | [aeon](https://github.com/aeonfun/aeon) | Task runners | 2026-12-08 | 343 | 🟢 Active |
+| 6 | [Maestro](https://github.com/RunMaestro/Maestro) _(new)_ | Desktop & web | 2026-12-08 | 1,304 | 🟢 Active |
+| 7 | [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) | Infrastructure | 2026-12-08 | 975 | 🟢 Active |
+| 8 | [AgentArea](https://github.com/agentarea/agentarea) _(new)_ | Swarms | 2026-12-08 | 579 | 🟢 Active |
+| 9 | [Commonly](https://github.com/Team-Commonly/commonly) | Swarms | 2026-12-08 | 2,653 | 🟢 Active |
+| 10 | [OpenHands](https://github.com/OpenHands/OpenHands) | Task runners | 2026-12-08 | 1,234 | 🟢 Active |
+| 11 | [PandaCode](https://github.com/aicodeking/pandacode) | Desktop & web | 2026-12-08 | 1,289 | 🟢 Active |
+| 12 | [AgentConnect](https://github.com/agentconnect-md/agentconnect) _(new)_ | Task runners | 2026-12-08 | 2,484 | 🟢 Active |
+| 13 | [agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) | Terminal | 2026-12-08 | 1,371 | 🟢 Active |
+| 14 | [LoopForge](https://github.com/Tencent/LoopForge) _(new)_ | Infrastructure | 2026-12-08 | 649 | 🟢 Active |
+| 15 | [agent-squid](https://github.com/agent-squid/squid) | Desktop & web | 2026-12-08 | 248 | 🟢 Active |
 
 </details>
 
@@ -138,7 +138,7 @@ Share of the 639 projects whose README, description, or topics mention each feat
 | [openkanban](https://github.com/TechDufus/openkanban) | 100% | 1 | 118 | 🟠 Slow |
 | [tmux-ide](https://github.com/wavyrai/tmux-ide) | 100% | 2 | 5,199 | 🟢 Active |
 | [Craig](https://github.com/hallsamuel90/craig) | 100% | 1 | 322 | 🟢 Active |
-| [Mercury CLI](https://github.com/Whq02/MercuryCLI) | 100% | 1 | 23,596 | 🟢 Active |
+| [Mercury CLI](https://github.com/Whq02/MercuryCLI) | 100% | 1 | 27,034 | 🟢 Active |
 | [pando](https://github.com/xseman/pando) | 100% | 1 | 600 | 🟢 Active |
 | [pohunek](https://github.com/zajca/pohunek) | 100% | 1 | 5,340 | 🟢 Active |
 | [taskpods](https://github.com/yanairon/taskpods) | 100% | 1 | 129 | 🟡 Recent |
@@ -360,7 +360,7 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [Orchestration War Room](https://github.com/Naroh091/hermes-war-room) _(new)_ | 🟡 Recent | Vue |
 | [Orchestrator.inc](https://github.com/OrchestratorInc/agent-orchestrator) | 🟢 Active | TypeScript |
 | [Ouijit](https://github.com/ouijit/ouijit) | 🟢 Active | TypeScript |
-| [PandaCode](https://github.com/aicodeking/pandacode) | 🟢 Active | TypeScript |
+| [PandaCode](https://github.com/aicodeking/pandacode) | 🟢 Active | Rust |
 | [Paradev](https://github.com/ParadevAI/Paradev) | 🟢 Active | TypeScript |
 | [parallel-code](https://github.com/johannesjo/parallel-code) | 🟢 Active | TypeScript |
 | [Paseo](https://github.com/getpaseo/paseo) | 🟢 Active | TypeScript |
@@ -476,7 +476,7 @@ Systems where multiple specialized agents actively coordinate, communicate, and 
 | [FacadeCode](https://github.com/y5ez3g/facadecode) _(new)_ | 🟢 Active | Rust |
 | [FrontierAgent](https://github.com/ApodexAI/FrontierAgent) _(new)_ | 🟢 Active | Python |
 | [Full Self Coding](https://github.com/NO-CHATBOT-REVOLUTION/full-self-coding) _(new)_ | 🔴 Stale | TypeScript |
-| [Fusion](https://github.com/Runfusion/Fusion) | 🟡 Recent | TypeScript |
+| [Fusion](https://github.com/Runfusion/Fusion) | 🟢 Active | TypeScript |
 | [gastown](https://github.com/gastownhall/gastown) | 🟢 Active | Go |
 | [hcom](https://github.com/aannoo/hcom) | 🟢 Active | Rust |
 | [Hive](https://github.com/aden-hive/hive) _(new)_ | 🟢 Active | Python |
@@ -539,7 +539,7 @@ Systems where multiple specialized agents actively coordinate, communicate, and 
 | [Stoneforge](https://github.com/stoneforge-ai/stoneforge) _(new)_ | 🟠 Slow | TypeScript |
 | [SupaConductor](https://github.com/Ibrahim-3d/orchestrator-supaconductor) _(new)_ | 🟡 Recent | Python |
 | [Swarm](https://github.com/joelhooks/swarm-tools) _(new)_ | 🟠 Slow | TypeScript |
-| [SwarmChat](https://github.com/Pranjal2041/swarmchat) _(new)_ | 🟢 Active | Python |
+| [SwarmChat](https://github.com/Pranjal2041/swarmchat) _(new)_ | 🟡 Recent | Python |
 | [SwarmClaw](https://github.com/swarmclawai/swarmclaw) _(new)_ | 🟠 Slow | TypeScript |
 | [SwarmForge](https://github.com/unclebob/swarm-forge) _(new)_ | 🟠 Slow | Clojure |
 | [SWE-AF](https://github.com/Agent-Field/SWE-AF) _(new)_ | 🟢 Active | Go |
@@ -576,7 +576,7 @@ The "keep running until done" pattern — a single goal driven through a retry-u
 | [LoopGate](https://github.com/rxdt/loopgate_harness) _(new)_ | 🟡 Recent | Python |
 | [LoopTroop](https://github.com/looptroop-ai/LoopTroop) | 🟢 Active | TypeScript |
 | [MartinLoop](https://github.com/Keesan12/martin-loop) | 🟢 Active | TypeScript |
-| [Open Ralph Wiggum](https://github.com/Th0rgal/open-ralph-wiggum) _(new)_ | 🟠 Slow | TypeScript |
+| [Open Ralph Wiggum](https://github.com/Th0rgal/open-ralph-wiggum) _(new)_ | 🟢 Active | TypeScript |
 | [ordewell](https://github.com/ordewell/ordewell) | 🟢 Active | TypeScript |
 | [Pickle Rick for Claude Code](https://github.com/gregorydickson/pickle-rick-claude) _(new)_ | 🟡 Recent | JavaScript |
 | [Ralph](https://github.com/aymenfurter/ralph) _(new)_ | 🟠 Slow | TypeScript |
@@ -695,7 +695,7 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [aweb](https://github.com/awebai/aweb) _(new)_ | 🟢 Active | Python |
 | [AX](https://github.com/google/ax) | 🟢 Active | Go |
 | [Babysitter](https://github.com/a5c-ai/babysitter) _(new)_ | 🟠 Slow | JavaScript |
-| [Citadel](https://github.com/SethGammon/Citadel) _(new)_ | 🟢 Active | JavaScript |
+| [Citadel](https://github.com/SethGammon/Citadel) _(new)_ | 🟡 Recent | JavaScript |
 | [claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) | 🟢 Active | JavaScript |
 | [ClaudeCTL](https://github.com/mercurialsolo/claudectl) _(new)_ | 🟡 Recent | Rust |
 | [Claudexor](https://github.com/razzant/claudexor) | 🟢 Active | TypeScript |
@@ -712,7 +712,7 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [Crewplane](https://github.com/crewplaneai/crewplane) | 🟢 Active | Python |
 | [Culture](https://github.com/agentculture/culture) _(new)_ | 🟢 Active | Python |
 | [deja-vu](https://github.com/vshulcz/deja-vu) | 🟢 Active | Go |
-| [devspace](https://github.com/Waishnav/devspace) _(new)_ | 🟢 Active | TypeScript |
+| [devspace](https://github.com/Waishnav/devspace) _(new)_ | 🟡 Recent | TypeScript |
 | [dsh-super-agent](https://github.com/vicfei/dsh-super-agent) | 🟢 Active | TypeScript |
 | [fanout](https://github.com/Breadstick-Crumbs/fanout) | 🟢 Active | JavaScript |
 | [Farm Table](https://github.com/scion-frontiers/farmtable) _(new)_ | 🟠 Slow | Go |
@@ -744,7 +744,7 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [Omnara](https://github.com/omnara-ai/omnara) _(new)_ | 🟢 Active | Go |
 | [omnigent](https://github.com/omnigent-ai/omnigent) | 🟢 Active | Python |
 | [Open Multi-Agent](https://github.com/open-multi-agent/open-multi-agent) | 🟢 Active | TypeScript |
-| [openfang](https://github.com/RightNow-AI/openfang) | 🟠 Slow | Rust |
+| [openfang](https://github.com/RightNow-AI/openfang) | 📦 Archived | Rust |
 | [OpenHermit](https://github.com/HCF-STUDIOS/openhermit) _(new)_ | 🟢 Active | TypeScript |
 | [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | 🟡 Recent | TypeScript |
 | [Orchestrator](https://github.com/backnotprop/orchestrator) _(new)_ | 🟠 Slow | TypeScript |
@@ -829,7 +829,7 @@ Always-on agents you reach over chat or a desktop app. They remember across sess
 | [taOS](https://github.com/jaylfc/taOS) | 🟢 Active | Python |
 | [Tiny Claw](https://github.com/warengonzaga/tinyclaw) _(new)_ | 🟠 Slow | TypeScript |
 | [Trinity](https://github.com/Abilityai/trinity) _(new)_ | 🟢 Active | Python |
-| [Xiryn](https://github.com/SouravBeraAkaSpeed/xiryn) | 🟢 Active | TypeScript |
+| [Xiryn](https://github.com/SouravBeraAkaSpeed/xiryn) | 🟡 Recent | TypeScript |
 | [zclaw](https://github.com/tnm/zclaw) | 🟠 Slow | C |
 | [zeroclaw](https://github.com/zeroclaw-labs/zeroclaw) | 🟢 Active | Rust |
 
