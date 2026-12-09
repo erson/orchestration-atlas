@@ -955,3 +955,9 @@ After successful Monday discovery, the README editor uses ZenMux to select and a
 The starting list, its categories, and its one-line descriptions come from [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators), released under CC0-1.0. The descriptions here are shortened rewrites; the originals are kept in `data/projects.json` as `list_description`.
 
 The list starts from [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) (CC0-1.0) and adds projects that list does not cover.
+
+## License
+
+- **Code** (scripts, workflows, and the HTML/JavaScript of the catalogue): [MIT](LICENSE).
+- **Data** (the dataset files under `data/` and the catalogue outputs authored by the atlas: metrics, classifications, features, and the atlas's own descriptions): [CC BY 4.0](LICENSE-DATA). Credit it as "orchestration-atlas by Recep Kursad Erson".
+- **Not licensed by this repository:** third-party text, namely repository descriptions written by repo owners (`github_description` in `data/metrics.json`, `description` in `data/candidates.json`), and project names and trademarks. `list_description` comes from [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators) under CC0-1.0. Facts sourced from the GitHub API remain subject to GitHub's terms.
