@@ -1,0 +1,57 @@
+orchestration-atlas dataset licence
+===================================
+
+The dataset files in this repository that are authored by orchestration-atlas are licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+
+Canonical legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Licence summary:      https://creativecommons.org/licenses/by/4.0/
+
+Covered files
+-------------
+- data/projects.csv, data/projects.json (except the fields listed under "Not covered" below)
+- data/metrics.json (except the fields listed under "Not covered" below)
+- data/weekly-history.json, data/features.json, data/discovery.json, data/discovery-state.json,
+  data/discovery-stats.json, data/issue-samples.json
+- The catalogue outputs generated from these files: catalog.html and the tables in README.md
+
+Covered material
+----------------
+Metrics collected through the GitHub API (stars, forks, commit counts, contributor counts, release
+dates, detected licence identifiers, languages, topics and similar), the classifications and status
+labels assigned by the atlas, the feature labels, and the descriptions written by the atlas itself
+(the `description` field in data/projects.json and data/projects.csv).
+
+Attribution
+-----------
+When you share or adapt the covered material, credit it as:
+
+    orchestration-atlas by Recep Kursad Erson
+
+and link to https://github.com/erson/orchestration-atlas and to the licence
+https://creativecommons.org/licenses/by/4.0/. Indicate if you made changes.
+
+Not covered: third-party content
+--------------------------------
+This repository does not license third-party text. The following is excluded from CC BY 4.0:
+
+- Repository descriptions written by the owners of the listed repositories: `github_description` in
+  data/metrics.json and `description` in data/candidates.json.
+- Project names, repository names and trademarks. They belong to their respective owners.
+- `list_description` in data/projects.json: it comes from
+  andyrewlee/awesome-agent-orchestrators (https://github.com/andyrewlee/awesome-agent-orchestrators)
+  and is released by that project under CC0-1.0.
+
+Facts sourced from the GitHub API remain subject to GitHub's Terms of Service and Acceptable Use
+Policies. Facts themselves may not be protected by copyright, but your use of them must still comply
+with those terms.
+
+Code
+----
+The code of this repository (scripts, workflows and the HTML/JavaScript of the catalogue) is licensed
+separately under the MIT Licence. See LICENSE.
+
+No warranty
+-----------
+As stated in CC BY 4.0, the licensed material is provided as-is and as-available, without warranties
+of any kind.
