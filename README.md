@@ -10,13 +10,13 @@ Filter by task, feature, language, or activity and compare up to four projects s
 +----- [ INDEX SNAPSHOT ] ----+
 |                             |
 |  Available projects   638   |
-|  Active in 30 days    443   |
+|  Active in 30 days    442   |
 |  Combined stars       3.8M  |
 |                             |
 +-----------------------------+
 ```
 
-*Metrics collected 2026-12-04 to 2026-12-09 (UTC). The index tracks 645 projects across 9 categories.*
+*Metrics collected 2026-12-05 to 2026-12-10 (UTC). The index tracks 645 projects across 9 categories.*
 
 ## Choose a task
 
@@ -44,11 +44,11 @@ Use **last commit** for recency, **latest release** for shipping cadence, and **
 
 | Projects tracked | Total stars | Median contributors | Median days since last commit |
 |:-:|:-:|:-:|:-:|
-| **645** | **3,834,177** | **7** | **5** |
+| **645** | **3,839,154** | **7** | **5** |
 
 | 🟢 Active | 🟡 Recent | 🟠 Slow | 🔴 Stale | 📦 Archived | ⚫ Unavailable |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| **443** | **70** | **115** | **3** | **7** | **7** |
+| **442** | **71** | **115** | **3** | **7** | **7** |
 
 Status is the age of the last commit on the default branch: Active up to 30 days, Recent up to 90, Slow up to a year, Stale beyond that. See [Methodology](#methodology).
 
@@ -64,7 +64,7 @@ Share of the 638 projects whose README, description, or topics mention each feat
 | **Isolation** | Git worktrees **45%** · Containers **42%** · Sandbox / VM **38%** · tmux **22%** |
 | **Interface** | Desktop app **35%** · Web UI **30%** · TUI **25%** · Mobile **15%** · IDE extension **2%** |
 | **Protocols** | MCP **56%** · ACP **14%** · A2A **5%** |
-| **Workflow** | Scheduled runs **21%** · Kanban / task board **18%** |
+| **Workflow** | Scheduled runs **22%** · Kanban / task board **18%** |
 
 </details>
 
@@ -102,7 +102,7 @@ Share of the 638 projects whose README, description, or topics mention each feat
 | 11 | [AutoGen](https://github.com/microsoft/autogen) | Adjacent frameworks | 61,966 | 440 | 📦 Archived |
 | 12 | [crewAI](https://github.com/crewAIInc/crewAI) | Swarms | 61,654 | 367 | 🟢 Active |
 | 13 | [multica](https://github.com/multica-ai/multica) | Task runners | 59,218 | 406 | 🟢 Active |
-| 14 | [herdr](https://github.com/herdrdev/herdr) | Terminal | 54,135 | 87 | 🟢 Active |
+| 14 | [herdr](https://github.com/herdrdev/herdr) | Terminal | 55,118 | 87 | 🟢 Active |
 | 15 | [nanobot](https://github.com/HKUDS/nanobot) | Assistants | 50,613 | 394 | 🟢 Active |
 
 </details>
@@ -111,21 +111,21 @@ Share of the 638 projects whose README, description, or topics mention each feat
 
 | # | Project | Category | Last commit | Commits (90d) | Status |
 |--:|---|---|---|--:|---|
-| 1 | [Pi Herdsman](https://github.com/boadij/pi-herdsman) _(new)_ | Swarms | 2026-12-09 | 809 | 🟢 Active |
-| 2 | [ADE](https://github.com/arul28/DAEX) _(new)_ | Desktop & web | 2026-12-09 | 3,211 | 🟢 Active |
-| 3 | [Caprock](https://github.com/dspv/caprock) | Desktop & web | 2026-12-09 | 1,871 | 🟢 Active |
-| 4 | [jean](https://github.com/coollabsio/jean) | Desktop & web | 2026-12-09 | 1,096 | 🟢 Active |
-| 5 | [Alook](https://github.com/alookai/alook) | Swarms | 2026-12-09 | 1,239 | 🟢 Active |
-| 6 | [buzz](https://github.com/block/buzz) | Swarms | 2026-12-09 | 1,240 | 🟢 Active |
-| 7 | [crewAI](https://github.com/crewAIInc/crewAI) | Swarms | 2026-12-09 | 496 | 🟢 Active |
-| 8 | [Harness by Autonomous](https://github.com/autonomous-ai/openharness) | Desktop & web | 2026-12-09 | 5,640 | 🟢 Active |
-| 9 | [CompozyOS](https://github.com/compozy/compozy) _(new)_ | Infrastructure | 2026-12-09 | 1,259 | 🟢 Active |
-| 10 | [OmO](https://github.com/code-yeongyu/oh-my-openagent) _(new)_ | Swarms | 2026-12-09 | 26,223 | 🟢 Active |
-| 11 | [aGiTrack](https://github.com/core-aix/agitrack) | Infrastructure | 2026-12-09 | 174 | 🟢 Active |
-| 12 | [agent-swarm](https://github.com/desplega-ai/agent-swarm) _(new)_ | Swarms | 2026-12-09 | 2,246 | 🟢 Active |
-| 13 | [loki-mode](https://github.com/asklokesh/loki-mode) | Swarms | 2026-12-09 | 8,630 | 🟢 Active |
-| 14 | [Claude Command Center (CCC)](https://github.com/amirfish1/claude-command-center) | Desktop & web | 2026-12-09 | 4,200 | 🟢 Active |
-| 15 | [Solenta](https://github.com/currentbits/solenta) | Desktop & web | 2026-12-09 | 749 | 🟢 Active |
+| 1 | [gh-aw](https://github.com/github/gh-aw) | Task runners | 2026-12-10 | 3,906 | 🟢 Active |
+| 2 | [Rakazo](https://github.com/elie222/rakazo) | Assistants | 2026-12-10 | 5,433 | 🟢 Active |
+| 3 | [Gas City](https://github.com/gastownhall/gascity) _(new)_ | Infrastructure | 2026-12-10 | 2,162 | 🟢 Active |
+| 4 | [Hive](https://github.com/hivecommons/hive) _(new)_ | Task runners | 2026-12-10 | 11,777 | 🟢 Active |
+| 5 | [Heym](https://github.com/heymrun/heym) | Infrastructure | 2026-12-10 | 705 | 🟢 Active |
+| 6 | [nodeterm](https://github.com/eneskirca/nodeterm) _(new)_ | Desktop & web | 2026-12-10 | 2,131 | 🟢 Active |
+| 7 | [Intent](https://github.com/intent-hq/intent) | Desktop & web | 2026-12-10 | 5,329 | 🟢 Active |
+| 8 | [open-swe](https://github.com/langchain-ai/open-swe) | Task runners | 2026-12-10 | 2,995 | 🟢 Active |
+| 9 | [bb](https://github.com/get-bb/bb) | Desktop & web | 2026-12-10 | 2,875 | 🟢 Active |
+| 10 | [Taskuary](https://github.com/ldbumble/taskuary) | Task runners | 2026-12-10 | 9,769 | 🟢 Active |
+| 11 | [NEEDLE](https://github.com/jedarden/NEEDLE) | Task runners | 2026-12-10 | 1,403 | 🟢 Active |
+| 12 | [parallel-code](https://github.com/johannesjo/parallel-code) | Desktop & web | 2026-12-10 | 1,400 | 🟢 Active |
+| 13 | [kandev](https://github.com/kdlbs/kandev) | Desktop & web | 2026-12-10 | 1,583 | 🟢 Active |
+| 14 | [Ling Stack](https://github.com/ling-stack-org/ling-stack) _(new)_ | Desktop & web | 2026-12-10 | 993 | 🟢 Active |
+| 15 | [pi-dispatch](https://github.com/edgehero/pi-dispatch) _(new)_ | Task runners | 2026-12-10 | 1,758 | 🟢 Active |
 
 </details>
 
@@ -137,7 +137,7 @@ Share of the 638 projects whose README, description, or topics mention each feat
 | [Calyx](https://github.com/yuuichieguchi/Calyx) | 100% | 1 | 1,008 | 🟢 Active |
 | [openkanban](https://github.com/TechDufus/openkanban) | 100% | 1 | 118 | 🟠 Slow |
 | [tmux-ide](https://github.com/wavyrai/tmux-ide) | 100% | 2 | 5,199 | 🟢 Active |
-| [Craig](https://github.com/hallsamuel90/craig) | 100% | 1 | 322 | 🟢 Active |
+| [Craig](https://github.com/hallsamuel90/craig) | 100% | 1 | 326 | 🟢 Active |
 | [Mercury CLI](https://github.com/Whq02/MercuryCLI) | 100% | 1 | 27,034 | 🟢 Active |
 | [pando](https://github.com/xseman/pando) | 100% | 1 | 600 | 🟢 Active |
 | [pohunek](https://github.com/zajca/pohunek) | 100% | 1 | 5,340 | 🟢 Active |
@@ -246,7 +246,7 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [AGX](https://github.com/ramarlina/agx) | 🟠 Slow | TypeScript |
 | [ai-maestro](https://github.com/23blocks-OS/ai-maestro) | 🟢 Active | TypeScript |
 | [AI4Kanban](https://github.com/wildcrane-ai/wildcrane) | 🟢 Active | TypeScript |
-| [AionUi](https://github.com/iOfficeAI/AionUi) _(new)_ | 🟢 Active | TypeScript |
+| [AionUi](https://github.com/iOfficeAI/AionUi) _(new)_ | 🟡 Recent | TypeScript |
 | [aizen](https://github.com/vivy-company/aizen) | 🟠 Slow | Swift |
 | [alas](https://github.com/mrmans0n/alas) | 🟢 Active | Swift |
 | [Alchemist Coder](https://github.com/Alekla0126/alchemist-coder) | 🟡 Recent | TypeScript |
