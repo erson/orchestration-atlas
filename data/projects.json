@@ -3996,6 +3996,16 @@
       "description": "Self-hostable control center that runs its own agent or drives Claude Code and Codex."
     },
     {
+      "repo": "integry/propr",
+      "name": "ProPR",
+      "category": "tasks",
+      "origin": "discovered",
+      "list_description": "",
+      "source_note": null,
+      "description": "Self-hosted GitHub issue-to-PR orchestration, running coding agents in parallel with a separate Docker container and Git worktree for each task.",
+      "how_found": "Project submission (propr.dev)"
+    },
+    {
       "repo": "orbi-build/orbi",
       "name": "Orbi",
       "category": "tasks",
