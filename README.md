@@ -3,7 +3,7 @@
   <img src="assets/catalog/wordmark.svg" alt="Orchestration Atlas" width="540">
 </picture></a></h1>
 
-<p align="center">A field guide to <strong>645 open-source and source-available tools</strong> for running AI agents.</p>
+<p align="center">A field guide to <strong>637 open-source and source-available tools</strong> for running AI agents.</p>
 
 <p align="center"><strong><a href="https://erson.github.io/orchestration-atlas/">Open the Atlas</a></strong> · <a href="#choose-a-task">Browse on GitHub</a></p>
 
@@ -27,21 +27,21 @@ Pick a task to open the explorer or a count to browse here. Counts show unarchiv
 
 | Category | I want to… |
 |:---:|---|
-| <a href="https://erson.github.io/orchestration-atlas/?category=terminal#directory"><img alt="Terminal" src="assets/catalog/readme/terminal.webp" width="112"></a> | **[Run parallel coding sessions in a terminal](https://erson.github.io/orchestration-atlas/?category=terminal#directory)**<br>[49/61](#parallel-coding-agents--terminal-tuicli) with recent commits |
-| <a href="https://erson.github.io/orchestration-atlas/?category=desktop#directory"><img alt="Desktop &amp; web" src="assets/catalog/readme/desktop.webp" width="112"></a> | **[Manage coding agents in a desktop or web UI](https://erson.github.io/orchestration-atlas/?category=desktop#directory)**<br>[165/192](#parallel-coding-agents--desktop--web) with recent commits |
-| <a href="https://erson.github.io/orchestration-atlas/?category=swarms#directory"><img alt="Swarms" src="assets/catalog/readme/swarms.webp" width="112"></a> | **[Coordinate a team of agents](https://erson.github.io/orchestration-atlas/?category=swarms#directory)**<br>[84/116](#multi-agent-swarms) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=terminal#directory"><img alt="Terminal" src="assets/catalog/readme/terminal.webp" width="112"></a> | **[Run parallel coding sessions in a terminal](https://erson.github.io/orchestration-atlas/?category=terminal#directory)**<br>[47/59](#parallel-coding-agents--terminal-tuicli) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=desktop#directory"><img alt="Desktop &amp; web" src="assets/catalog/readme/desktop.webp" width="112"></a> | **[Manage coding agents in a desktop or web UI](https://erson.github.io/orchestration-atlas/?category=desktop#directory)**<br>[162/189](#parallel-coding-agents--desktop--web) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=swarms#directory"><img alt="Swarms" src="assets/catalog/readme/swarms.webp" width="112"></a> | **[Coordinate a team of agents](https://erson.github.io/orchestration-atlas/?category=swarms#directory)**<br>[83/115](#multi-agent-swarms) with recent commits |
 | <a href="https://erson.github.io/orchestration-atlas/?category=loops#directory"><img alt="Loop runners" src="assets/catalog/readme/loops.webp" width="112"></a> | **[Repeat an agent loop until a condition is met](https://erson.github.io/orchestration-atlas/?category=loops#directory)**<br>[21/31](#autonomous-loop-runners) with recent commits |
 | <a href="https://erson.github.io/orchestration-atlas/?category=tasks#directory"><img alt="Task runners" src="assets/catalog/readme/tasks.webp" width="112"></a> | **[Delegate a task to an autonomous runner](https://erson.github.io/orchestration-atlas/?category=tasks#directory)**<br>[47/58](#autonomous-task-runners) with recent commits |
-| <a href="https://erson.github.io/orchestration-atlas/?category=infra#directory"><img alt="Infrastructure" src="assets/catalog/readme/infra.webp" width="112"></a> | **[Build on orchestration infrastructure](https://erson.github.io/orchestration-atlas/?category=infra#directory)**<br>[72/84](#agent-infrastructure--primitives) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=infra#directory"><img alt="Infrastructure" src="assets/catalog/readme/infra.webp" width="112"></a> | **[Build on orchestration infrastructure](https://erson.github.io/orchestration-atlas/?category=infra#directory)**<br>[70/82](#agent-infrastructure--primitives) with recent commits |
 | <a href="https://erson.github.io/orchestration-atlas/?category=assistants#directory"><img alt="Assistants" src="assets/catalog/readme/assistants.webp" width="112"></a> | **[Set up a personal assistant](https://erson.github.io/orchestration-atlas/?category=assistants#directory)**<br>[46/58](#personal-assistants) with recent commits |
 | <a href="https://erson.github.io/orchestration-atlas/?category=resting#directory"><img alt="Resting" src="assets/catalog/readme/resting.webp" width="112"></a> | **[Explore the resting collection](https://erson.github.io/orchestration-atlas/?category=resting#directory)**<br>[1/17](#resting) with recent commits |
 | <a href="https://erson.github.io/orchestration-atlas/?category=adjacent#directory"><img alt="Adjacent frameworks" src="assets/catalog/readme/adjacent.webp" width="112"></a> | **[Build with a general-purpose agent SDK](https://erson.github.io/orchestration-atlas/?category=adjacent#directory)**<br>[23/28](#adjacent-frameworks-general-purpose-agent-sdks) with recent commits |
 
 ## Read the signals
 
-Available **638** · Active within 30 days **440** · Combined stars **3.9M**
+Available **630** · Active within 30 days **434** · Combined stars **3.9M**
 
-[![Activity across 645 projects. 440 active, 68 recent, 119 slow, 3 stale, 8 archived, 7 unavailable](assets/activity.svg)](https://erson.github.io/orchestration-atlas/#insights)
+[![Activity across 637 projects. 434 active, 66 recent, 119 slow, 3 stale, 8 archived, 7 unavailable](assets/activity.svg)](https://erson.github.io/orchestration-atlas/#insights)
 
 *Collected 2026-12-08 to 2026-12-14 (UTC) across 9 categories. [Methodology](#methodology)*
 
@@ -53,14 +53,14 @@ Choosing between two tools? Check **releases** for what shipped and **top author
 
 | Across the index | Value |
 |---|---:|
-| Total stars | 3,881,167 |
-| Median contributors | 7 |
+| Total stars | 3,881,122 |
+| Median contributors | 7.5 |
 | Median days since last commit | 3 |
 
 | Status | Projects |
 |---|---:|
-| 🟢 Active | 440 |
-| 🟡 Recent | 68 |
+| 🟢 Active | 434 |
+| 🟡 Recent | 66 |
 | 🟠 Slow | 119 |
 | 🔴 Stale | 3 |
 | 📦 Archived | 8 |
@@ -70,12 +70,12 @@ Choosing between two tools? Check **releases** for what shipped and **top author
 
 <details><summary>Feature mentions</summary>
 
-Share of the 638 projects whose README, description, or topics mention each feature. Verify matches in the project docs. Find individual matches in the explorer or [CSV](data/projects.csv).
+Share of the 630 projects whose README, description, or topics mention each feature. Verify matches in the project docs. Find individual matches in the explorer or [CSV](data/projects.csv).
 
 | Group | Mentioned by |
 |---|---|
-| **Agents** | Claude Code **78%** · Codex **74%** · OpenCode **50%** · Cursor **40%** · Copilot **26%** · Gemini CLI **24%** · Qwen Code **8%** · Kiro **8%** · Aider **7%** · Cline **7%** · Goose **5%** · Amp **3%** |
-| **Isolation** | Git worktrees **45%** · Containers **42%** · Sandbox / VM **38%** · tmux **22%** |
+| **Agents** | Claude Code **78%** · Codex **74%** · OpenCode **50%** · Cursor **39%** · Copilot **27%** · Gemini CLI **24%** · Qwen Code **9%** · Kiro **8%** · Aider **7%** · Cline **7%** · Goose **5%** · Amp **3%** |
+| **Isolation** | Git worktrees **45%** · Containers **43%** · Sandbox / VM **38%** · tmux **22%** |
 | **Interface** | Desktop app **35%** · Web UI **30%** · TUI **25%** · Mobile **15%** · IDE extension **2%** |
 | **Protocols** | MCP **57%** · ACP **15%** · A2A **5%** |
 | **Workflow** | Scheduled runs **21%** · Kanban / task board **17%** |
@@ -84,20 +84,20 @@ Share of the 638 projects whose README, description, or topics mention each feat
 
 <details><summary>Main languages</summary>
 
-Top languages among 634 projects with a known main language.
+Top languages among 626 projects with a known main language.
 
 | Language | Projects | Share |
 |---|--:|--:|
-| TypeScript | 287 | 45% |
-| Python | 110 | 17% |
+| TypeScript | 283 | 45% |
+| Python | 109 | 17% |
 | Rust | 82 | 13% |
 | Go | 62 | 10% |
-| JavaScript | 34 | 5% |
-| Shell | 22 | 3% |
+| JavaScript | 32 | 5% |
+| Shell | 22 | 4% |
 | Swift | 15 | 2% |
 | Elixir | 5 | 1% |
-| C# | 4 | 1% |
 | Zig | 4 | 1% |
+| C# | 3 | <1% |
 
 </details>
 
@@ -149,12 +149,12 @@ Top author's share of human contributions in non-archived projects with at least
 - [Calyx](https://github.com/yuuichieguchi/Calyx) · **100%** · 1 contributor · 1,022 total commits · 🟢 Active
 - [openkanban](https://github.com/TechDufus/openkanban) · **100%** · 1 contributor · 118 total commits · 🟠 Slow
 - [tmux-ide](https://github.com/wavyrai/tmux-ide) · **100%** · 2 contributors · 5,262 total commits · 🟢 Active
-- [Craig](https://github.com/hallsamuel90/craig) · **100%** · 1 contributor · 326 total commits · 🟢 Active
 - [Mercury CLI](https://github.com/Whq02/MercuryCLI) · **100%** · 1 contributor · 27,034 total commits · 🟢 Active
 - [pando](https://github.com/xseman/pando) · **100%** · 1 contributor · 653 total commits · 🟢 Active
 - [pohunek](https://github.com/zajca/pohunek) · **100%** · 1 contributor · 5,653 total commits · 🟢 Active
-- [taskpods](https://github.com/yanairon/taskpods) · **100%** · 1 contributor · 129 total commits · 🟡 Recent
 - [OpenCode Mission Control](https://github.com/nigel-dev/opencode-mission-control) _(new)_ · **100%** · 1 contributor · 157 total commits · 🟢 Active
+- [Agent CLI Farm](https://github.com/waskosky/agent-cli-farm) _(new)_ · **100%** · 1 contributor · 187 total commits · 🟢 Active
+- [GridBash](https://github.com/jasonsuhari/gridbash) _(new)_ · **100%** · 1 contributor · 606 total commits · 🟢 Active
 
 </details>
 
@@ -164,7 +164,7 @@ _(new)_ marks projects we found outside the original list, regardless of age.
 
 Run and supervise several agent sessions side by side from a terminal — tmux panes, git worktrees, and TUI dashboards.
 
-<details><summary>Browse 61 projects by name</summary>
+<details><summary>Browse 59 projects by name</summary>
 
 | Project · Language | Activity |
 |---|---|
@@ -190,7 +190,6 @@ Run and supervise several agent sessions side by side from a terminal — tmux p
 | [claude-tmux](https://github.com/nielsgroen/claude-tmux) _(new)_ · Rust | 🟠 Slow |
 | [CLI Agent Orchestrator (CAO)](https://github.com/awslabs/cli-agent-orchestrator) _(new)_ · Python | 🟢 Active |
 | [cmux](https://github.com/manaflow-ai/cmux) · Swift | 🟢 Active |
-| [Craig](https://github.com/hallsamuel90/craig) · TypeScript | 🟢 Active |
 | [Cyclops](https://github.com/cyclops-team/cyclops) · Rust | 🟠 Slow |
 | [DevThrottle](https://github.com/thefrederiksen/devthrottle) · — | ⚫ Unavailable |
 | [dmux](https://github.com/standardagents/dmux) · HTML | 🟠 Slow |
@@ -217,7 +216,6 @@ Run and supervise several agent sessions side by side from a terminal — tmux p
 | [repomon](https://github.com/AliHamzaAzam/repomon) · Rust | 🟢 Active |
 | [Rove](https://github.com/Sma1lboy/rove) · TypeScript | 🟢 Active |
 | [Rune](https://github.com/unstablebuild/rune) _(new)_ · Go | 🟢 Active |
-| [taskpods](https://github.com/yanairon/taskpods) · Python | 🟡 Recent |
 | [termany](https://github.com/thinkany-ai/termany) · TypeScript | 🟢 Active |
 | [Termio](https://github.com/termio-sh/termio) · Swift | 🟢 Active |
 | [thurbox](https://github.com/Thurbeen/thurbox) · Rust | 🟢 Active |
@@ -238,7 +236,7 @@ Run and supervise several agent sessions side by side from a terminal — tmux p
 
 The same parallel-sessions workflow as a desktop app or browser/mobile dashboard, with diff review and merge.
 
-<details><summary>Browse 192 projects by name</summary>
+<details><summary>Browse 189 projects by name</summary>
 
 | Project · Language | Activity |
 |---|---|
@@ -340,14 +338,12 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [KanVibe](https://github.com/rookedsysc/kanvibe) _(new)_ · TypeScript | 🟢 Active |
 | [Kimaki](https://github.com/remorses/kimaki) _(new)_ · TypeScript | 🟢 Active |
 | [Ling Stack](https://github.com/ling-stack-org/ling-stack) _(new)_ · TypeScript | 🟢 Active |
-| [Lookout for VS Code](https://github.com/nimrod-teich/lookout) · TypeScript | 🟢 Active |
 | [Luvus](https://github.com/RizRiyz/luvus) _(new)_ · Rust | 🟢 Active |
 | [Maestro](https://github.com/RunMaestro/Maestro) _(new)_ · TypeScript | 🟢 Active |
 | [Meldwork](https://github.com/Ryder-Sun/Meldwork) _(new)_ · JavaScript | 🟢 Active |
 | [Mexus](https://github.com/yofine/Mexus) _(new)_ · TypeScript | 🟠 Slow |
 | [Monet](https://github.com/zenolab124/monet) _(new)_ · Rust | 🟢 Active |
 | [MonoCode](https://github.com/hardbeat920/monocode) · Rust | 🟢 Active |
-| [Moonfold](https://github.com/Mr-Dark-debug/Moonfold) · TypeScript | 🟢 Active |
 | [MulmoTerminal](https://github.com/receptron/mulmoterminal) · TypeScript | 🟢 Active |
 | [MultiCC](https://github.com/lsjwzh/MultiCC) · Rust | 🟢 Active |
 | [muxel](https://github.com/ProjectHax/muxel) · Rust | 🟢 Active |
@@ -405,7 +401,6 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [synara](https://github.com/Emanuele-web04/synara) · TypeScript | 🟢 Active |
 | [t3code](https://github.com/pingdotgg/t3code) · TypeScript | 🟢 Active |
 | [takopi](https://github.com/banteg/takopi) · Python | 🟠 Slow |
-| [Talavine Code](https://github.com/scrossen/talavine-code) _(new)_ · C# | 🟢 Active |
 | [TaskHandoff](https://github.com/edgestorage/task-handoff) · TypeScript | 🟢 Active |
 | [Tempest](https://github.com/tempestai-dev/tempest) · TypeScript | 🟡 Recent |
 | [Termexo](https://github.com/gemron/Termexo) _(new)_ · TypeScript | 🟢 Active |
@@ -443,7 +438,7 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 
 Systems where multiple specialized agents actively coordinate, communicate, and delegate toward a shared goal.
 
-<details><summary>Browse 116 projects by name</summary>
+<details><summary>Browse 115 projects by name</summary>
 
 | Project · Language | Activity |
 |---|---|
@@ -477,7 +472,6 @@ Systems where multiple specialized agents actively coordinate, communicate, and 
 | [ClawTeam-OpenClaw](https://github.com/win4r/ClawTeam-OpenClaw) _(new)_ · Python | 🟢 Active |
 | [CodeMachine](https://github.com/moazbuilds/CodeMachine-CLI) _(new)_ · TypeScript | 🟠 Slow |
 | [Codewhale](https://github.com/codewhale-hq/Codewhale) _(new)_ · Rust | 🟢 Active |
-| [Codex Autopilot Kit](https://github.com/crunaldo/codex-autopilot-kit) · JavaScript | 🟡 Recent |
 | [Commonly](https://github.com/Team-Commonly/commonly) · JavaScript | 🟢 Active |
 | [CompanyHelm](https://github.com/CompanyHelm/companyhelm) · TypeScript | 🟠 Slow |
 | [CORAL](https://github.com/Human-Agent-Society/CORAL) _(new)_ · Python | 🟠 Slow |
@@ -687,7 +681,7 @@ Unattended agents driven by an external source — an issue queue, a work board,
 
 Control planes, coordination protocols, harness adapters, and runtimes — the layer beneath your agents rather than the surface you work in.
 
-<details><summary>Browse 84 projects by name</summary>
+<details><summary>Browse 82 projects by name</summary>
 
 | Project · Language | Activity |
 |---|---|
@@ -717,7 +711,6 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [ClawFleet](https://github.com/clawfleet/ClawFleet) _(new)_ · Go | 🟠 Slow |
 | [ClawManager](https://github.com/Yuan-lab-LLM/ClawManager) _(new)_ · Go | 🟢 Active |
 | [codecast](https://github.com/codecast-sh/codecast) · TypeScript | 🟢 Active |
-| [Cognipeer Agent SDK](https://github.com/Cognipeer/agent-sdk) · TypeScript | 🟢 Active |
 | [CompozyOS](https://github.com/compozy/compozy) _(new)_ · Go | 🟢 Active |
 | [Concord MCP](https://github.com/Get-Concord-AI/concord-mcp) · TypeScript | 🟢 Active |
 | [Cotal](https://github.com/Cotal-AI/Cotal) · TypeScript | 🟢 Active |
@@ -728,7 +721,6 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [deja-vu](https://github.com/vshulcz/deja-vu) · Go | 🟢 Active |
 | [devspace](https://github.com/Waishnav/devspace) _(new)_ · TypeScript | 🟡 Recent |
 | [dsh-super-agent](https://github.com/vicfei/dsh-super-agent) · TypeScript | 🟢 Active |
-| [fanout](https://github.com/Breadstick-Crumbs/fanout) · JavaScript | 🟢 Active |
 | [Farm Table](https://github.com/scion-frontiers/farmtable) _(new)_ · Go | 🟠 Slow |
 | [Flue](https://github.com/withastro/flue) · TypeScript | 🟢 Active |
 | [foremerge](https://github.com/naw103/foremerge) · Rust | 🟢 Active |
