@@ -2,6 +2,7 @@
 
 from datetime import timedelta
 import json
+import os
 import time
 
 if __package__:
@@ -77,16 +78,21 @@ def main():
         if partial.get("months") == months:
             records.update({k: v for k, v in partial["repos"].items() if k in eligible})
     pending = [name for key, name in eligible.items() if key not in records]
-    if not pending and records == previous:
-        return
     for start in range(0, len(pending), 12):
         batch = pending[start:start + 12]
         records.update(fetch(batch, periods))
         update.write_atomic(progress, json.dumps({"months": months, "repos": records}))
         if start % 120 == 0:
             print(f"{len(records)} histories available", flush=True)
-    if len(records) < len(eligible) * .9:
+    coverage = f"{months[0]} through {months[-1]}: {len(records)}/{len(eligible)} eligible projects"
+    print(coverage)
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as log:
+            print("## Monthly commit coverage\n\n" + coverage, file=log)
+    if not eligible or len(records) < len(eligible) * .9:
         raise RuntimeError("Incomplete monthly run, retaining the previous dataset")
+    if len(records) < len(eligible):
+        print(f"::warning::{len(eligible) - len(records)} monthly histories missing. Retrying next run.")
     if records != previous:
         output = {"months": months, "repos": records}
         update.write_atomic(path, json.dumps(output, indent=2, sort_keys=True, ensure_ascii=False) + "\n")

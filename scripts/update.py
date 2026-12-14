@@ -26,7 +26,7 @@ import statistics
 import subprocess
 import sys
 import time
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -151,13 +151,15 @@ Run `python3 scripts/update.py` to refresh old records. Add a flag to change wha
 
 For network updates, sign in with the GitHub CLI (`gh`). The script waits when rate limits run low. Add rejected candidates to `rejected` in [discovery.json](data/discovery.json) to skip them in future searches. Edit [features.json](data/features.json) to change feature keywords.
 
-[GitHub Actions](.github/workflows/update.yml) refreshes metrics daily. The job summary shows successful refreshes, seven-day coverage and the oldest snapshot. Before pushing, the bot checks generated files against the cache. Pull requests touching data, scripts or workflows get offline validation and a README and CSV preview.
+[GitHub Actions](.github/workflows/update.yml) refreshes metrics daily. Monthly history must pass its coverage check. Pull requests rebuild the standalone site and README, run offline tests and check desktop and mobile layouts in Chrome. Changes to the C++ renderer trigger an artwork rebuild. Pages verifies generated files before publishing.
 
 On Mondays the bot updates the `candidates` issue with new finds, matching searches, evidence and last observation. The `maintenance` issue lists moved or missing repositories. The weekly summary counts moved, unavailable and archived projects, matches per query, unique finds and review outcomes. Acceptance rates cover reviewed candidates only. Earlier results include only matches still present when tracking began.
 
 Discovery resumes interrupted searches. A weekly README search and a rotating monthly sample of older, recently active projects share the eight-minute search budget.
 
-After successful Monday discovery, the README editor uses ZenMux to select and arrange verified findings for the weekly brief. The editor runs in the `Orchestrate` environment with `ZENMUX_API_KEY`. DeepSeek is the primary model and HY4 is the provider fallback. The editor sends at most 24 short facts in one request with a 512-token output limit. Daily renders reuse the last published brief. The editor can also switch the index snapshot between inline adaptations of the Spec and Stat designs from [MDXCN](https://www.mdxcn.dev/docs).
+The Monday commercial check searches public GitHub READMEs for orchestration and billing evidence, and compares plan text on the vendor pages in [COMMERCIAL.md](COMMERCIAL.md). Leads and possible changes require human review. Vendors may block automated access or render prices in JavaScript. After reviewing a change, update the guide and run `python3 scripts/commercial_watch.py --acknowledge "Product name"` to accept the new baseline.
+
+The weekly editor can send up to 24 verified facts to ZenMux in the `Orchestrate` environment. It accepts only references to those facts. If the provider is unavailable or returns an invalid selection, the editor publishes a local selection and records the fallback in the job summary. Daily builds reuse the brief.
 
 </details>
 """
@@ -1441,6 +1443,24 @@ def parse_commercial(markdown):
     return {"reviewed": review[2], "groups": groups, "products": products}
 
 
+def commercial_guide():
+    guide = parse_commercial((ROOT / "COMMERCIAL.md").read_text(encoding="utf-8"))
+    path = ROOT / "data/commercial-watch.json"
+    if path.exists():
+        watch = json.loads(path.read_text(encoding="utf-8"))
+        guide["checked"] = date.fromisoformat(watch["date"]).isoformat()
+        for item in guide["products"]:
+            result = watch["products"].get(item["name"])
+            if result and result["source"] == [item["pricing"], item["plan"]]:
+                if result["changed"]:
+                    item["notice"] = "Plan page changed · verify"
+                elif not result["readable"]:
+                    item["notice"] = "Check directly with vendor"
+            else:
+                item["notice"] = "Awaiting check"
+    return guide
+
+
 def render_explorer(doc, rows, weeks=None):
     keys = ("repo", "name", "category", "status", "language", "stars", "forks", "features", "description",
             "contributors", "commits_90d", "latest_release_at", "last_commit_at", "license",
@@ -1457,7 +1477,7 @@ def render_explorer(doc, rows, weeks=None):
     samples = json.loads(sample_file.read_text()) if sample_file.exists() else {}
     for entry in entries:
         counts = monthly.get("repos", {}).get(entry["repo"].lower())
-        if counts is not None:
+        if counts is not None and entry.get("status") not in ("Unavailable", "Not fetched"):
             if len(counts) != len(months) or any(n is not None and (type(n) is not int or n < 0) for n in counts):
                 raise ValueError(f"Invalid monthly history for {entry['repo']}")
             entry["monthly"] = counts
@@ -1471,7 +1491,7 @@ def render_explorer(doc, rows, weeks=None):
     if weeks is None:
         weeks = history.load(HISTORY_FILE)["weeks"]
     payload = {"snapshot": snapshot, "projects": entries, "history": weeks, "months": months,
-               "commercial": parse_commercial((ROOT / "COMMERCIAL.md").read_text(encoding="utf-8")),
+               "commercial": commercial_guide(),
                "categories": {c["id"]: TASKS.get(c["id"], c["title"]) for c in doc["categories"]}}
     # JSON script contents must never contain an HTML closing tag from a project description.
     encoded = json.dumps(payload, separators=(",", ":")).replace("<", r"\u003c")

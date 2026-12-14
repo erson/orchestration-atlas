@@ -1,0 +1,6 @@
+{
+  "name": "atlas-browser-checks",
+  "private": true,
+  "scripts": { "test": "node check.mjs" },
+  "devDependencies": { "playwright-core": "1.66.0" }
+}

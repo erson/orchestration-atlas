@@ -977,13 +977,15 @@ Run `python3 scripts/update.py` to refresh old records. Add a flag to change wha
 
 For network updates, sign in with the GitHub CLI (`gh`). The script waits when rate limits run low. Add rejected candidates to `rejected` in [discovery.json](data/discovery.json) to skip them in future searches. Edit [features.json](data/features.json) to change feature keywords.
 
-[GitHub Actions](.github/workflows/update.yml) refreshes metrics daily. The job summary shows successful refreshes, seven-day coverage and the oldest snapshot. Before pushing, the bot checks generated files against the cache. Pull requests touching data, scripts or workflows get offline validation and a README and CSV preview.
+[GitHub Actions](.github/workflows/update.yml) refreshes metrics daily. Monthly history must pass its coverage check. Pull requests rebuild the standalone site and README, run offline tests and check desktop and mobile layouts in Chrome. Changes to the C++ renderer trigger an artwork rebuild. Pages verifies generated files before publishing.
 
 On Mondays the bot updates the `candidates` issue with new finds, matching searches, evidence and last observation. The `maintenance` issue lists moved or missing repositories. The weekly summary counts moved, unavailable and archived projects, matches per query, unique finds and review outcomes. Acceptance rates cover reviewed candidates only. Earlier results include only matches still present when tracking began.
 
 Discovery resumes interrupted searches. A weekly README search and a rotating monthly sample of older, recently active projects share the eight-minute search budget.
 
-After successful Monday discovery, the README editor uses ZenMux to select and arrange verified findings for the weekly brief. The editor runs in the `Orchestrate` environment with `ZENMUX_API_KEY`. DeepSeek is the primary model and HY4 is the provider fallback. The editor sends at most 24 short facts in one request with a 512-token output limit. Daily renders reuse the last published brief. The editor can also switch the index snapshot between inline adaptations of the Spec and Stat designs from [MDXCN](https://www.mdxcn.dev/docs).
+The Monday commercial check searches public GitHub READMEs for orchestration and billing evidence, and compares plan text on the vendor pages in [COMMERCIAL.md](COMMERCIAL.md). Leads and possible changes require human review. Vendors may block automated access or render prices in JavaScript. After reviewing a change, update the guide and run `python3 scripts/commercial_watch.py --acknowledge "Product name"` to accept the new baseline.
+
+The weekly editor can send up to 24 verified facts to ZenMux in the `Orchestrate` environment. It accepts only references to those facts. If the provider is unavailable or returns an invalid selection, the editor publishes a local selection and records the fallback in the job summary. Daily builds reuse the brief.
 
 </details>
 

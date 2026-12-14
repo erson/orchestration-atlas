@@ -1,16 +1,16 @@
 name: Validate
 
 # Checks the hand-edited data files and the script before they reach the daily update run.
-# - Read-only token, no secrets, no network calls from the script: safe for pull requests from forks.
+# - Pull requests run with read-only access. Only trusted main pushes may sync generated files.
 # - The update workflow's own commits carry [skip ci] and are pushed with the workflow token, so they never
 #   start this workflow.
 
 on:
   pull_request:
-    paths: ["README.md", "COMMERCIAL.md", "assets/**", "data/**", "scripts/**", ".github/workflows/**"]
+    paths: ["README.md", "COMMERCIAL.md", "catalog.html", "art/**", "assets/**", "data/**", "scripts/**", ".github/**"]
   push:
     branches: [main]
-    paths: ["README.md", "COMMERCIAL.md", "assets/**", "data/**", "scripts/**", ".github/workflows/**"]
+    paths: ["README.md", "COMMERCIAL.md", "catalog.html", "art/**", "assets/**", "data/**", "scripts/**", ".github/**"]
   workflow_dispatch:
 
 permissions: {}
@@ -22,7 +22,9 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
+    outputs:
+      drift: ${{ steps.generated.outputs.drift }}
     permissions:
       contents: read
     steps:
@@ -32,13 +34,45 @@ jobs:
           # The first parent of the PR merge commit is the exact base used for this preview.
           fetch-depth: ${{ github.event_name == 'pull_request' && 2 || 1 }}
 
-      - name: Check data files
+      - uses: ./.github/actions/rebuild
+      - name: Check data files and automation
         run: |
-          python3 scripts/update.py --check
-          python3 -m unittest scripts.test_catalog_guide
+          python3 -m unittest scripts.test_catalog_guide scripts.test_automation
+      - uses: ./.github/actions/browser
+      - id: generated
+        name: Identify stale generated files
+        run: |
+          if [ -n "$(git status --porcelain -- README.md catalog.html assets/activity.svg assets/catalog data/projects.csv)" ]; then
+            echo "drift=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::Generated files differ. Main will synchronize them after validation."
+            git status --short >> "$GITHUB_STEP_SUMMARY"
+          fi
 
       - name: Preview generated index changes
         if: github.event_name == 'pull_request'
         run: |
-          python3 scripts/update.py --render-only
           python3 scripts/preview.py HEAD^1 >> "$GITHUB_STEP_SUMMARY"
+
+  sync:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.check.outputs.drift == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/rebuild
+      - name: Commit generated changes on the validated revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add README.md catalog.html assets/activity.svg assets/catalog data/projects.csv
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild Atlas outputs [skip ci]"
+          gh auth setup-git
+          git push origin HEAD:main
