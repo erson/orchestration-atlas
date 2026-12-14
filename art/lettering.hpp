@@ -60,15 +60,15 @@ inline Glyph glyph(char c) {
   }
 }
 
-inline void draw(bool symbol) {
+inline void draw(bool symbol, bool lightInk = false) {
   std::ostringstream paths;
   const std::string_view title = symbol ? "O" : "Orchestration Atlas";
-  const char *color = "#103e32";
+  const char *color = lightInk ? "#f9faf4" : "#103e32";
   int x = 0;
   for (char letter : title) {
     if (letter == ' ') {
       x += 15;
-      color = "#087754";
+      color = lightInk ? "#71e7ac" : "#087754";
       continue;
     }
     auto g = glyph(letter);
@@ -80,7 +80,8 @@ inline void draw(bool symbol) {
   // Two halves of a compass needle occupy the open counter of the capital O.
   paths << "<path fill=\"#e38a26\" d=\"M47 24L43 45 29 38Z\"/>\n"
            "<path fill=\"#13936a\" d=\"M25 60L29 38 43 45Z\"/>\n";
-  std::ofstream svg(symbol ? "compass.svg" : "wordmark.svg", std::ios::binary);
+  const char *file = symbol ? "compass.svg" : lightInk ? "wordmark-dark.svg" : "wordmark.svg";
+  std::ofstream svg(file, std::ios::binary);
   svg << "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-2 0 " << x + 1
       << " 84\" fill-rule=\"evenodd\" role=\"img\"><title>Orchestration "
          "Atlas</title>\n"

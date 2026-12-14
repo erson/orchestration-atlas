@@ -1,10 +1,11 @@
 # The Commons · Orchestration Atlas
 
-The C++20 program generates two vector brand assets, eleven transparent halftone illustrations and four full-color WebPs. The standalone HTML preview includes the illustrations, lettering, typefaces and catalog data.
+The C++20 program generates the compass and wordmarks, twelve transparent halftone illustrations and four full-color scenes. The standalone HTML preview includes the illustrations, lettering, typefaces and catalog data.
 
 ## Files
 
-- `assets/catalog/covers/` holds nine task illustrations, a telescope for the project map and a miniature chart for Insights. All eleven are 960 × 540 monochrome WebPs.
+- `assets/catalog/covers/` holds nine task illustrations, a telescope for the project map, a miniature chart for Insights and a storefront for Commercial. All twelve are 960 × 540 monochrome WebPs.
+- `assets/catalog/readme/` contains smaller prints on solid backgrounds for GitHub. The covers command exports these alongside the transparent versions. The lettering command also generates `wordmark-dark.svg` for dark mode.
 - `art/press.hpp` contains the original miniature scenes, contour decisions, print screen and accent strokes. The terminal shares the plaza renderer's workstation geometry.
 
 - `assets/catalog/plaza.webp` is the 1920 × 1080 canal square.
@@ -29,7 +30,7 @@ python art/render.py --only covers --out study
 python art/render.py
 ```
 
-The last command replaces all fifteen WebPs and both SVGs under `assets/catalog`. Use `--out` for experiments. The preview halves raster dimensions and reduces lighting samples. Raw four-channel frames and executables live in a temporary folder. The WebP encoder preserves alpha.
+The last command replaces all generated images under `assets/catalog`. Use `--out` for experiments. The preview halves scene dimensions and reduces lighting samples. Raw four-channel frames and executables live in a temporary folder. Only the GitHub thumbnails have opaque backgrounds.
 
 ## Editing the illustrated covers
 

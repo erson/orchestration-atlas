@@ -28,6 +28,7 @@ import sys
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 
 if __package__:
     from . import discovery_stats, history, readme_editor
@@ -164,7 +165,7 @@ CREDITS = """## Credits
 
 The starting list, its categories, and its one-line descriptions come from [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators), released under CC0-1.0. The descriptions here are shortened rewrites; the originals are kept in `data/projects.json` as `list_description`.
 
-The banner uses [ascii.rest](https://ascii.rest/docs/readme/) lettering by [bas3line](https://github.com/bas3line/ascii) in a custom pixel landscape.
+The compass lettering and halftone illustrations are generated in C++. See the [artwork source and rendering instructions](art/README.md) for the editable scenes and renderer credits.
 
 ## License
 
@@ -1280,27 +1281,37 @@ def activity_summary(counts):
 def render_activity(rows):
     """Use the entire index as the denominator, including unavailable projects."""
     counts = activity_counts(rows)
-    colors = {"Active": "#75edd0", "Recent": "#ffdc88", "Slow": "#ffab75", "Stale": "#ff909e",
-              "Archived": "#bdafff", "Unavailable": "#97a8c7", "Not fetched": "#d3dfec"}
-    height = 72 + 38 * len(counts)
+    colors = {"Active": "#b5eb24", "Recent": "#9687ff", "Slow": "#ff681d", "Stale": "#28dccc",
+              "Archived": "#ff63b1", "Unavailable": "#ffca24", "Not fetched": "#aab3b3"}
+    columns = 48
+    legend = 76 + 10 * ((len(rows) + columns - 1) // columns)
+    height = legend + 33 * len(counts) + 24
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="512" height="{height}" viewBox="0 0 512 {height}">',
         f'<title>Project activity across the index. {activity_summary(counts)}</title>',
-        '<rect width="100%" height="100%" rx="12" fill="#101931"/>',
-        '<g font-family="system-ui, sans-serif" font-size="21" fill="#edf5ff">',
+        '<style>@media (prefers-color-scheme:dark){.paper{fill:#0d1117} text{fill:#f0f6fc}}</style>',
+        '<rect class="paper" width="100%" height="100%" fill="#fff"/>',
+        '<g font-family="system-ui, sans-serif" font-size="21" fill="#101713">',
         f'<text x="18" y="37" font-weight="bold">All {len(rows):,} projects</text>',
-        '<text x="418" y="37" text-anchor="end" fill="#bfcee8">Count</text>',
-        '<text x="494" y="37" text-anchor="end" fill="#bfcee8">Share</text>',
+        '<text x="494" y="37" text-anchor="end" font-size="18">1 square = 1 project</text>',
+        f'<text x="18" y="{legend}" font-weight="bold">Activity</text>',
+        f'<text x="365" y="{legend}" text-anchor="end">Count</text>',
+        f'<text x="494" y="{legend}" text-anchor="end">Share</text>',
     ]
+    offset = 0
     for i, (status, n) in enumerate(counts.items()):
-        y = 75 + i * 38
+        y = legend + 32 + i * 33
         share = n / len(rows) if rows else 0
+        squares = "".join(f"M{17 + j % columns * 10} {54 + j // columns * 10}h8v8h-8z"
+                          for j in range(offset, offset + n))
+        offset += n
+        if squares:
+            parts.append(f'<path fill="{colors[status]}" d="{squares}"/>')
         parts.extend([
-            f'<text x="18" y="{y + 7}">{status}</text>',
-            f'<rect x="158" y="{y - 7}" width="200" height="14" rx="3" fill="#263453"/>',
-            f'<rect x="158" y="{y - 7}" width="{200 * share:.2f}" height="14" rx="3" fill="{colors[status]}"/>',
-            f'<text x="418" y="{y + 7}" text-anchor="end" font-weight="bold">{n:,}</text>',
-            f'<text x="494" y="{y + 7}" text-anchor="end" fill="#bfcee8">{html.escape(pct(share))}</text>',
+            f'<circle cx="27" cy="{y - 7}" r="8" stroke="#101713" fill="{colors[status]}"/>',
+            f'<text x="48" y="{y}">{status}</text>',
+            f'<text x="365" y="{y}" text-anchor="end" font-weight="bold">{n:,}</text>',
+            f'<text x="494" y="{y}" text-anchor="end">{html.escape(pct(share))}</text>',
         ])
     return "\n".join([*parts, "</g>", "</svg>", ""])
 
@@ -1396,6 +1407,40 @@ EXPLORER_FILE = ROOT / "catalog.html"
 HISTORY_FILE = ROOT / "data" / "weekly-history.json"
 
 
+def parse_commercial(markdown):
+    """Read the guide's two-link entries, keeping them outside the repository metrics."""
+    review = re.search(r"^\*\*(\d+) candidates? reviewed on (.+?)\*\*$", markdown, re.M)
+    if not review:
+        raise ValueError("COMMERCIAL.md: missing review date and product count")
+    product = re.compile(r"- \*\*\[([^]]+)\]\(([^ ]+)\)\*\* — (.+) \[([^]]+)\]\(([^ ]+)\)")
+    groups, products, names = [], [], set()
+    heading = None
+    for line_no, line in enumerate(markdown.splitlines(), 1):
+        if line.startswith("## "):
+            heading = line[3:].strip()
+        if not line.startswith("- **"):
+            continue
+        match = product.fullmatch(line.rstrip())
+        where = f"COMMERCIAL.md:{line_no}"
+        if not match or not heading:
+            raise ValueError(f"{where}: expected a product and plan link under a heading")
+        name, url, description, plan, pricing = match.groups()
+        for link in (url, pricing):
+            parsed = urlsplit(link)
+            if parsed.scheme != "https" or not parsed.hostname or any(c.isspace() for c in link):
+                raise ValueError(f"{where}: expected an HTTPS product link")
+        if name.casefold() in names:
+            raise ValueError(f"{where}: duplicate product {name}")
+        names.add(name.casefold())
+        if heading not in groups:
+            groups.append(heading)
+        products.append(dict(name=name, url=url, description=description, plan=plan,
+                             pricing=pricing, group=heading))
+    if not products or len(products) != int(review[1]):
+        raise ValueError(f"COMMERCIAL.md: expected {review[1]} products, found {len(products)}")
+    return {"reviewed": review[2], "groups": groups, "products": products}
+
+
 def render_explorer(doc, rows, weeks=None):
     keys = ("repo", "name", "category", "status", "language", "stars", "forks", "features", "description",
             "contributors", "commits_90d", "latest_release_at", "last_commit_at", "license",
@@ -1426,6 +1471,7 @@ def render_explorer(doc, rows, weeks=None):
     if weeks is None:
         weeks = history.load(HISTORY_FILE)["weeks"]
     payload = {"snapshot": snapshot, "projects": entries, "history": weeks, "months": months,
+               "commercial": parse_commercial((ROOT / "COMMERCIAL.md").read_text(encoding="utf-8")),
                "categories": {c["id"]: TASKS.get(c["id"], c["title"]) for c in doc["categories"]}}
     # JSON script contents must never contain an HTML closing tag from a project description.
     encoded = json.dumps(payload, separators=(",", ":")).replace("<", r"\u003c")
@@ -1435,8 +1481,9 @@ def render_explorer(doc, rows, weeks=None):
     template = (source / "catalog.html").read_text(encoding="utf-8")
     css = (source / "catalog.css").read_text(encoding="utf-8")
     css += "\n" + (source / "stories.css").read_text(encoding="utf-8")
+    css += "\n" + (source / "commercial.css").read_text(encoding="utf-8")
     modules = ("directory.js", "project-map.js", "inspect.js", "history.js", "share-view.js",
-               "insights.js", "stories.js", "catalog.js")
+               "insights.js", "stories.js", "commercial.js", "catalog.js")
     scripts = "\n".join((source / name).read_text(encoding="utf-8") for name in modules)
     licenses = "\n".join((assets / name).read_text(encoding="utf-8")
                          for name in ("Inter-OFL.txt", "Fraunces-OFL.txt"))
@@ -1454,6 +1501,17 @@ def render_explorer(doc, rows, weeks=None):
     return template.replace("/*__EXPLORER_MODULES__*/", scripts).replace("__CATALOG_JSON__", encoded)
 
 
+def readme_feature_links():
+    links = [("projectMap", "Map"), ("insights", "Insights"), ("commercial", "Plans")]
+    cells = [
+        f'<td align="center" valign="top" width="33%"><a href="{EXPLORER_URL}#{route}">'
+        f'<img src="assets/catalog/readme/{route}.webp" alt="" width="240"><br>'
+        f'<strong>{label}</strong></a></td>'
+        for route, label in links
+    ]
+    return "\n".join(['<table align="center"><tr>', *cells, '</tr></table>'])
+
+
 def render_readme(doc, rows, features):
     cats = doc["categories"]
     dates = sorted({as_of(r).isoformat() for r in rows if r.get("fetched_at")})
@@ -1463,20 +1521,29 @@ def render_readme(doc, rows, features):
     editorial = json.loads(readme_editor.STATE.read_text()) if readme_editor.STATE.exists() else {}
     metrics = [("Available", f"{len(live):,}"), ("Active within 30 days", f"{active:,}"),
                ("Combined stars", short_num(sum(r.get("stars") or 0 for r in live)))]
+    guide = parse_commercial((ROOT / "COMMERCIAL.md").read_text(encoding="utf-8"))
     parts = [
-        f'<h1 align="center"><a href="{EXPLORER_URL}"><img src="assets/atlas.svg" alt="{TITLE}" width="100%"></a></h1>', "",
-        f"👋 **Welcome to {TITLE}.** Before you spend a weekend building a way to run AI agents "
-        "together, take a look around. Someone may have built just what you need.", "",
-        f"**[Explore {len(rows):,} projects]({EXPLORER_URL})** · [Choose a task](#choose-a-task) · "
-        "[Commercial tools](COMMERCIAL.md) · "
+        f'<h1 align="center"><a href="{EXPLORER_URL}"><picture>',
+        '  <source media="(prefers-color-scheme: dark)" srcset="assets/catalog/wordmark-dark.svg">',
+        f'  <img src="assets/catalog/wordmark.svg" alt="{TITLE}" width="540">',
+        '</picture></a></h1>', "",
+        f'<p align="center">A field guide to <strong>{len(rows):,} open-source and source-available tools</strong> '
+        'for running AI agents.</p>', "",
+        f'<p align="center"><strong><a href="{EXPLORER_URL}">Open the Atlas</a></strong> · '
+        '<a href="#choose-a-task">Browse on GitHub</a></p>', "",
+        readme_feature_links(), "",
+        f"Running several agents on one codebase? [Search the directory]({EXPLORER_URL}#directory) "
+        "to compare up to four projects and share your shortlist.", "",
+        f"- Find busy projects with few stars on the [project map]({EXPLORER_URL}#projectMap).",
+        f"- Check six months of commit history in [Insights]({EXPLORER_URL}#insights).",
+        f"- Compare workflows and plans for [**{len(guide['products'])} commercial tools**]"
+        f"({EXPLORER_URL}#commercial) in a [separate guide](COMMERCIAL.md).", "",
         "[Offline copy](https://github.com/erson/orchestration-atlas/raw/refs/heads/main/catalog.html) · "
-        "[CSV](data/projects.csv)", "",
-        f"Browse the [project map]({EXPLORER_URL}#projectMap) or filter open-source and source-available "
-        "tools by task, language or activity. Compare up to four side by side and share your shortlist.", "",
+        "[Downloadable CSV](data/projects.csv) · [Methodology](#methodology)", "",
         "## Choose a task", "",
-        "Pick a task to see all matching projects in the explorer, or select a count to browse here. "
-        "**90d** counts unarchived projects with a default-branch commit in the past 90 days.", "",
-        "| I want to… | 90d/All |", "|---|---:|",
+        "Pick a task to open the explorer or a count to browse here. Counts show unarchived projects "
+        "with a commit in the last 90 days out of all projects in that category.", "",
+        "| Category | I want to… |", "|:---:|---|",
     ]
     collections = [(c, [r for r in rows if r["category"] == c["id"]]) for c in cats]
     for cat, members in collections:
@@ -1484,11 +1551,16 @@ def render_readme(doc, rows, features):
             continue
         lively = sum(r["status"] in ("Active", "Recent") for r in members)
         title = TASKS.get(cat["id"], cat["title"])
-        parts.append(f"| [{title}]({EXPLORER_URL}?category={cat['id']}#directory) "
-                     f"| [{lively}/{len(members)}](#{anchor(cat['title'])}) |")
+        url = f"{EXPLORER_URL}?category={cat['id']}#directory"
+        cover = f"assets/catalog/readme/{cat['id']}.webp"
+        label = SHORT.get(cat["id"], cat["title"])
+        thumbnail = (f'<a href="{url}"><img alt="{html.escape(label)}" src="{cover}" width="112"></a>'
+                     if (ROOT / cover).is_file() else cell(label))
+        parts.append(f"| {thumbnail} | **[{title}]({url})**<br>"
+                     f"[{lively}/{len(members)}](#{anchor(cat['title'])}) with recent commits |")
     parts += ["", "## Read the signals", "",
               readme_editor.snapshot_figure(metrics, editorial.get("snapshot", "spec")), "",
-              f"![Activity across {len(rows):,} projects. {activity_summary(activity_counts(rows))}](assets/activity.svg)", "",
+              f"[![Activity across {len(rows):,} projects. {activity_summary(activity_counts(rows))}](assets/activity.svg)]({EXPLORER_URL}#insights)", "",
               f"*Collected {snapshot} (UTC) across {len(cats)} categories. [Methodology](#methodology)*", "",
               "**Active** means a commit in the last 30 days, **Recent** means 31–90 days and **Slow** means "
               "91–365 days. **Stale** means over a year or no recorded commit.", "",

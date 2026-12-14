@@ -11,6 +11,28 @@ from scripts import monthly_commits, update
 
 
 class CatalogGuideTests(unittest.TestCase):
+    def test_commercial_guide_embeds_documented_links_separately(self):
+        guide = (update.ROOT / "COMMERCIAL.md").read_text(encoding="utf-8")
+        page = update.render_explorer({"categories": []}, [], weeks=[])
+        data = json.loads(page.split('id="catalog">', 1)[1].split("</script>", 1)[0])
+        self.assertEqual(data["projects"], [])
+        commercial = data["commercial"]
+        self.assertEqual(len(commercial["products"]), guide.count("- **["))
+        self.assertIn('href="#commercial"', page)
+        for product in commercial["products"]:
+            self.assertIn(f"**[{product['name']}]({product['url']})**", guide)
+            self.assertIn(f"[{product['plan']}]({product['pricing']})", guide)
+            self.assertIn(product["group"], commercial["groups"])
+
+    def test_commercial_guide_rejects_bad_counts_duplicates_and_non_https_links(self):
+        entry = "- **[Tool](https://test.example/docs)** — Runs agents. [Pro](https://test.example/plans)"
+        header = "**1 candidates reviewed on 14 December 2026**\n## Editors\n"
+        for text in (header, header.replace("1 candidates", "2 candidates") + entry + "\n" + entry,
+                     header + entry.replace("https://test.example/docs", "javascript:alert(1)"),
+                     header + entry.replace("https://test.example/plans", "file:///local")):
+            with self.subTest(markdown=text), self.assertRaises(ValueError):
+                update.parse_commercial(text)
+
     def test_history_uses_complete_utc_months_including_leap_day(self):
         periods = monthly_commits.intervals(date(2024, 3, 12))
         self.assertEqual(len(periods), 6)
@@ -68,8 +90,25 @@ class CatalogGuideTests(unittest.TestCase):
         self.assertIn("50%", labels)
         self.assertEqual(labels.count("25%"), 2)
         self.assertIn("Not fetched", labels)
+        self.assertEqual(sum(path.get("d").count("M") for path in chart.findall(".//{*}path")), len(rows))
         self.assertIn(update.activity_summary(update.activity_counts(rows)), chart.find("{*}title").text)
         self.assertNotIn("Not fetched", update.render_activity([]))
+
+    def test_readme_uses_the_site_guide_and_illustrated_routes(self):
+        doc = json.loads(update.PROJECTS_FILE.read_text(encoding="utf-8"))
+        rows = update.build_rows(doc["projects"], {})
+        readme = update.render_readme(doc, rows, [])
+        for name in ("wordmark.svg", "wordmark-dark.svg"):
+            self.assertIn(f"assets/catalog/{name}", readme)
+            ET.parse(update.ROOT / "assets/catalog" / name)
+        for route in ("projectMap", "insights", "commercial"):
+            self.assertIn(f'href="{update.EXPLORER_URL}#{route}"', readme)
+        for name in ["projectMap", "insights", "commercial", *(c["id"] for c in doc["categories"])]:
+            path = f"assets/catalog/readme/{name}.webp"
+            self.assertIn(f'src="{path}"', readme)
+            self.assertEqual((update.ROOT / path).read_bytes()[8:12], b"WEBP")
+        guide = update.parse_commercial((update.ROOT / "COMMERCIAL.md").read_text(encoding="utf-8"))
+        self.assertIn(f"{len(guide['products'])} commercial tools", readme)
 
     def test_task_links_open_full_categories_and_counts_link_to_readme(self):
         projects = [{"repo": f"org/{name}", "name": name, "origin": "awesome-list",

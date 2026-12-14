@@ -8,6 +8,12 @@ from tempfile import TemporaryDirectory
 ROOT = Path(__file__).resolve().parent
 SCENES = {"plaza": (1920, 1080), "mobile": (1080, 1920), "mark": (1024, 1024),
           "terminal": (1024, 850)}
+BACKGROUNDS = {
+    "terminal": "#c2f34b", "desktop": "#a69afb", "swarms": "#ff6a40",
+    "loops": "#45e4ce", "tasks": "#ff96c9", "infra": "#ffc843",
+    "assistants": "#68c9ff", "resting": "#ffac72", "adjacent": "#8ae59b",
+    "projectMap": "#a69afb", "insights": "#c2f34b", "commercial": "#ff9661",
+}
 
 
 def main():
@@ -25,7 +31,7 @@ def main():
              ROOT / "atlas.cpp", "-o", exe], check=True, cwd=work)
         if options.only in (None, "lettering"):
             run([exe, "lettering"], check=True, cwd=work)
-            for logo in ("wordmark.svg", "compass.svg"):
+            for logo in ("wordmark.svg", "wordmark-dark.svg", "compass.svg"):
                 (out / logo).write_bytes((work / logo).read_bytes())
         if options.preview:
             settings.extend(["--samples=4", "--ss=1"])
@@ -33,11 +39,19 @@ def main():
             w, h = (480, 270) if options.preview else (960, 540)
             run([exe, "covers", str(w), str(h)], check=True, cwd=work)
             (out / "covers").mkdir(exist_ok=True)
+            (out / "readme").mkdir(exist_ok=True)
             for raw in sorted(work.glob("*.rgba")):
                 dest = out / "covers" / (raw.stem + ".webp")
                 run(["magick", "-size", f"{w}x{h}", "-depth", "8", "rgba:" + raw.name,
                      "-quality", "90", "-define", "webp:alpha-quality=100", dest], cwd=work, check=True)
                 print(dest)
+                # GitHub Markdown has no CSS backgrounds. Export a second, small
+                # print of each plate on the same solid color as the site.
+                width = 544 if raw.stem in ("projectMap", "insights", "commercial") else 224
+                run(["magick", "-size", f"{w}x{h}", "-depth", "8", "rgba:" + raw.name,
+                     "-background", BACKGROUNDS[raw.stem], "-alpha", "remove", "-alpha", "off",
+                     "-resize", f"{width}x", "-quality", "88", out / "readme" / dest.name],
+                    cwd=work, check=True)
         for name, (w,h) in SCENES.items():
             if options.only and name != options.only:
                 continue

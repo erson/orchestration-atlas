@@ -1,6 +1,7 @@
 // Shared views reference repository names so links survive changes to the catalog order.
 const shareControls = ['search', 'category', 'status', 'feature', 'language', 'sort', 'dimension'];
-function viewParameters() {
+function viewParameters(route = view) {
+    if (route === 'commercial') return commercial.parameters();
     const params = new URLSearchParams();
     for (const id of shareControls) {
         const value = el(id).value;
@@ -11,7 +12,7 @@ function viewParameters() {
     if (volume) params.set('volume', volume);
     if (stories.key()) params.set('segment', stories.key());
     if (stories.measure() === 'commits') params.set('measure', 'commits');
-    if (view !== 'explore' && (el('perPage').value !== '6' || page)) params.set('perPage', el('perPage').value);
+    if (route !== 'explore' && (el('perPage').value !== '6' || page)) params.set('perPage', el('perPage').value);
     if (page) params.set('page', String(page + 1));
     for (const repo of selected) params.append('compare', repo);
     const mapState = projectMap.exportState();
@@ -21,6 +22,10 @@ function viewParameters() {
 
 function restoreView() {
     const params = new URLSearchParams(history.state?.query ?? location.search);
+    if (location.hash === '#commercial') {
+        commercial.restore(params);
+        return;
+    }
     for (const id of shareControls) {
         if (!params.has(id)) continue;
         const control = el(id);
@@ -47,16 +52,17 @@ async function copyView() {
     const url = new URL('https://erson.github.io/orchestration-atlas/');
     url.search = viewParameters().toString();
     url.hash = view === 'directory' && selected.size ? 'shortlist' : view;
+    const status = el(view === 'commercial' ? 'toolShareStatus' : 'shareStatus');
+    const input = el(view === 'commercial' ? 'toolShareFallback' : 'shareFallback');
     try {
         await navigator.clipboard.writeText(url.href);
-        el('shareStatus').textContent = 'Link copied.';
-        el('shareFallback').hidden = true;
+        status.textContent = 'Link copied.';
+        input.hidden = true;
     } catch {
-        const input = el('shareFallback');
         input.value = url.href;
         input.hidden = false;
         input.focus();
         input.select();
-        el('shareStatus').textContent = 'Copy the selected link.';
+        status.textContent = 'Copy the selected link.';
     }
 }

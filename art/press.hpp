@@ -177,6 +177,31 @@ struct Plate : Commons {
         arc(p + Y * .8f, .39f + i * .255f, PI * d - .84f, 1.68f, .047f);
   }
 
+  // A developer's shop. The awning shades a terminal in the display window.
+  void storefront() {
+    az = 23;
+    el = 15;
+    box({0,.08f,0},{5.35f,.16f,2.86f},dark,.065f);
+    box({0,.22f,0},{5.28f,.18f,2.79f},paper,.065f);
+    box({0,1.54f,-.26f},{4.74f,2.52f,1.81f},paper,.068f);
+    box({0,2.85f,-.26f},{5.03f,.22f,2.11f},dark,.07f);
+    box({0,3.04f,-.26f},{5.13f,.18f,2.23f},paper,.055f);
+    box({-.82f,1.42f,.67f},{2.54f,1.44f,.08f},dark,.035f);
+    box({-.82f,.67f,.73f},{2.77f,.14f,.26f},metal,.03f);
+    stroke({-1.57f,1.74f,.738f},{-1.13f,1.42f,.738f},.081f,paper);
+    stroke({-1.13f,1.42f,.738f},{-1.57f,1.1f,.738f},.081f,paper);
+    stroke({-.86f,1.1f,.738f},{-.21f,1.1f,.738f},.078f,paper);
+    box({1.36f,1.25f,.68f},{1.29f,1.93f,.08f},dark,.039f);
+    box({1.36f,1.25f,.74f},{1.05f,1.79f,.06f},metal,.026f);
+    orb({1.69f,1.13f,.808f},ONE*.088f,dark);
+    for(int i=0;i<9;i++){
+      const float x=(i-4)*.558f;
+      const Ink cloth=i%2?paper:dark;
+      beam({x,2.84f,.68f},{x,2.33f,1.45f},.112f,.558f,cloth,X);
+      box({x,2.24f,1.45f},{.557f,.244f,.12f},cloth,.03f);
+      cyl({x,2.13f,1.39f},{x,2.13f,1.51f},.27f,cloth);
+    }
+  }
   void telescope() {
     el=9; az=15;
     const V pivot{0,1.67f,0};
@@ -335,6 +360,11 @@ inline vector<Stroke> accents(const string &name) {
     sparkle(24, 12, 1.45f);
     sparkle(81, 24, 2.35f);
   }
+  if (name == "commercial") {
+    burst(22,12,3.9f);
+    sparkle(87,23,2.25f);
+    sparkle(92,15,1.3f);
+  }
   if (name == "insights") burst(22,23,3.88f);
   if (name == "terminal") {
     burst(28, 13, 3.68f);
@@ -489,6 +519,7 @@ inline void renderCovers(int w, int h) {
     void (Plate::*build)();
   };
   for (auto scene : std::initializer_list<Scene>{{"desktop", &Plate::windows},
+                                                 {"commercial", &Plate::storefront},
                                                  {"projectMap", &Plate::telescope},
                                                  {"insights", &Plate::trend},
                                                  {"swarms", &Plate::swarm},

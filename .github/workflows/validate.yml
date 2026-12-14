@@ -7,10 +7,10 @@ name: Validate
 
 on:
   pull_request:
-    paths: ["data/**", "scripts/**", ".github/workflows/**"]
+    paths: ["README.md", "COMMERCIAL.md", "assets/**", "data/**", "scripts/**", ".github/workflows/**"]
   push:
     branches: [main]
-    paths: ["data/**", "scripts/**", ".github/workflows/**"]
+    paths: ["README.md", "COMMERCIAL.md", "assets/**", "data/**", "scripts/**", ".github/workflows/**"]
   workflow_dispatch:
 
 permissions: {}

@@ -131,6 +131,10 @@ document.addEventListener('keydown', (event) => {
   )
     return;
   event.preventDefault();
+  if (view === 'commercial') {
+    el('toolSearch').focus();
+    return;
+  }
   if (el('sky').hidden) navigate('directory');
   el('search').focus();
 });
@@ -139,7 +143,7 @@ function projectCount(n) {
   return n.toLocaleString('en-US') + (n === 1 ? ' project' : ' projects');
 }
 
-const sections = ['explore', 'directory', 'projectMap', 'insights', 'changes', 'shortlist'];
+const sections = ['explore', 'directory', 'projectMap', 'insights', 'changes', 'shortlist', 'commercial'];
 let view;
 function resetFilters() {
   page = 0;
@@ -162,7 +166,7 @@ function writeLocation(push = false) {
 function navigate(next, push = true) {
   const changed = view !== next;
   view = next;
-  el('sky').hidden = view === 'changes';
+  el('sky').hidden = view === 'changes' || view === 'commercial';
   el('sky').classList.toggle('home', view === 'explore');
   el('sky').classList.toggle('story-view',view === 'insights' || view === 'projectMap');
   for (const id of sections) el(id).hidden = id !== view;
@@ -177,7 +181,8 @@ function navigate(next, push = true) {
       a.setAttribute('aria-current', 'page');
     else a.removeAttribute('aria-current');
   }
-  el('workspace').hidden = view === 'explore' || view === 'changes';
+  el('workspace').hidden = view === 'explore' || view === 'changes' || view === 'commercial';
+  el('snapshot').hidden = view === 'commercial';
   el('exploreResults').hidden = view !== 'projectMap' && view !== 'insights';
   el('sort').hidden = view !== 'directory';
   el('compare').hidden = view === 'shortlist';
@@ -192,11 +197,17 @@ function loadView() {
   selected.clear();
   restoreView();
   const hash = location.hash.slice(1);
-  const fallback = selected.size ? 'shortlist' : viewParameters().size ? 'directory' : 'explore';
+  const fallback = selected.size ? 'shortlist' : viewParameters('directory').size ? 'directory' : 'explore';
   navigate(sections.includes(hash) ? hash : fallback, false);
 }
 
 function draw() {
+  if (view === 'commercial') {
+    document.title = 'Commercial tools · Orchestration Atlas';
+    commercial.render();
+    writeLocation();
+    return;
+  }
   el('shareStatus').textContent = '';
   el('shareFallback').hidden = true;
   const f = currentFilters();
