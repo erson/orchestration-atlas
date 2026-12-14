@@ -158,6 +158,16 @@ Top author's share of human contributions in non-archived projects with at least
 
 </details>
 
+## What changed
+
+*Week of 2026-12-14 (UTC)* · [Explore weekly changes](https://erson.github.io/orchestration-atlas/#changes)
+
+- [O2eg/prompt-and-agent-engineering](https://github.com/O2eg/prompt-and-agent-engineering) was discovered and awaits review.
+- [tlbx-ai/tlbx](https://github.com/tlbx-ai/tlbx) published a release on 2026-12-14.
+- [hi-harness/hi-harness](https://github.com/hi-harness/hi-harness) was discovered and awaits review.
+- [langchain-ai/open-swe](https://github.com/langchain-ai/open-swe) published a release on 2026-12-14.
+- [ichikuruma22-star/agent-hub](https://github.com/ichikuruma22-star/agent-hub) was discovered and awaits review.
+
 _(new)_ marks projects we found outside the original list, regardless of age.
 
 ## Parallel Coding Agents — Terminal (TUI/CLI)

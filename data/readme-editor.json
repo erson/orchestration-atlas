@@ -1,0 +1,104 @@
+{
+  "layout": "bullets",
+  "snapshot": "spec",
+  "items": [
+    {
+      "kind": "pending",
+      "repo": "O2eg/prompt-and-agent-engineering"
+    },
+    {
+      "kind": "release",
+      "repo": "tlbx-ai/tlbx",
+      "day": "2026-12-14"
+    },
+    {
+      "kind": "pending",
+      "repo": "hi-harness/hi-harness"
+    },
+    {
+      "kind": "release",
+      "repo": "langchain-ai/open-swe",
+      "day": "2026-12-14"
+    },
+    {
+      "kind": "pending",
+      "repo": "ichikuruma22-star/agent-hub"
+    }
+  ],
+  "date": "2026-12-14",
+  "revision": "e7b22fad75875341f3f36f77daa4bda06272a2c8",
+  "observed": [
+    {
+      "kind": "pending",
+      "repo": "O2eg/prompt-and-agent-engineering"
+    },
+    {
+      "kind": "pending",
+      "repo": "hi-harness/hi-harness"
+    },
+    {
+      "kind": "pending",
+      "repo": "ichikuruma22-star/agent-hub"
+    },
+    {
+      "kind": "pending",
+      "repo": "ssesweb/local-mcp"
+    },
+    {
+      "kind": "pending",
+      "repo": "swarmcns/swarmcns"
+    },
+    {
+      "kind": "pending",
+      "repo": "cbeeswax/karkhana"
+    },
+    {
+      "kind": "pending",
+      "repo": "11wonder/poe2-foundry"
+    },
+    {
+      "kind": "pending",
+      "repo": "stefanpenner/git-mq"
+    },
+    {
+      "kind": "release",
+      "repo": "tlbx-ai/tlbx",
+      "day": "2026-12-14"
+    },
+    {
+      "kind": "release",
+      "repo": "langchain-ai/open-swe",
+      "day": "2026-12-14"
+    },
+    {
+      "kind": "release",
+      "repo": "im4codes/imcodes",
+      "day": "2026-12-14"
+    },
+    {
+      "kind": "release",
+      "repo": "aicodeking/pandacode",
+      "day": "2026-12-14"
+    },
+    {
+      "kind": "release",
+      "repo": "agno-agi/agno",
+      "day": "2026-12-14"
+    },
+    {
+      "kind": "release",
+      "repo": "agentrq/agentrq",
+      "day": "2026-12-14"
+    },
+    {
+      "kind": "release",
+      "repo": "aeonfun/aeon",
+      "day": "2026-12-14"
+    },
+    {
+      "kind": "release",
+      "repo": "ZaxbyHub/opencode-swarm",
+      "day": "2026-12-14"
+    }
+  ]
+}
