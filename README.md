@@ -28,7 +28,7 @@ Pick a task to open the explorer or a count to browse here. Counts show unarchiv
 | Category | I want to… |
 |:---:|---|
 | <a href="https://erson.github.io/orchestration-atlas/?category=terminal#directory"><img alt="Terminal" src="assets/catalog/readme/terminal.webp" width="112"></a> | **[Run parallel coding sessions in a terminal](https://erson.github.io/orchestration-atlas/?category=terminal#directory)**<br>[47/59](#parallel-coding-agents--terminal-tuicli) with recent commits |
-| <a href="https://erson.github.io/orchestration-atlas/?category=desktop#directory"><img alt="Desktop &amp; web" src="assets/catalog/readme/desktop.webp" width="112"></a> | **[Manage coding agents in a desktop or web UI](https://erson.github.io/orchestration-atlas/?category=desktop#directory)**<br>[162/189](#parallel-coding-agents--desktop--web) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=desktop#directory"><img alt="Desktop &amp; web" src="assets/catalog/readme/desktop.webp" width="112"></a> | **[Manage coding agents in a desktop or web UI](https://erson.github.io/orchestration-atlas/?category=desktop#directory)**<br>[163/189](#parallel-coding-agents--desktop--web) with recent commits |
 | <a href="https://erson.github.io/orchestration-atlas/?category=swarms#directory"><img alt="Swarms" src="assets/catalog/readme/swarms.webp" width="112"></a> | **[Coordinate a team of agents](https://erson.github.io/orchestration-atlas/?category=swarms#directory)**<br>[83/115](#multi-agent-swarms) with recent commits |
 | <a href="https://erson.github.io/orchestration-atlas/?category=loops#directory"><img alt="Loop runners" src="assets/catalog/readme/loops.webp" width="112"></a> | **[Repeat an agent loop until a condition is met](https://erson.github.io/orchestration-atlas/?category=loops#directory)**<br>[21/31](#autonomous-loop-runners) with recent commits |
 | <a href="https://erson.github.io/orchestration-atlas/?category=tasks#directory"><img alt="Task runners" src="assets/catalog/readme/tasks.webp" width="112"></a> | **[Delegate a task to an autonomous runner](https://erson.github.io/orchestration-atlas/?category=tasks#directory)**<br>[47/58](#autonomous-task-runners) with recent commits |
@@ -39,9 +39,9 @@ Pick a task to open the explorer or a count to browse here. Counts show unarchiv
 
 ## Read the signals
 
-Available **630** · Active within 30 days **434** · Combined stars **3.9M**
+Available **630** · Active within 30 days **435** · Combined stars **3.9M**
 
-[![Activity across 637 projects. 434 active, 66 recent, 119 slow, 3 stale, 8 archived, 7 unavailable](assets/activity.svg)](https://erson.github.io/orchestration-atlas/#insights)
+[![Activity across 637 projects. 435 active, 66 recent, 118 slow, 3 stale, 8 archived, 7 unavailable](assets/activity.svg)](https://erson.github.io/orchestration-atlas/#insights)
 
 *Collected 2026-12-08 to 2026-12-14 (UTC) across 9 categories. [Methodology](#methodology)*
 
@@ -53,15 +53,15 @@ Choosing between two tools? Check **releases** for what shipped and **top author
 
 | Across the index | Value |
 |---|---:|
-| Total stars | 3,881,122 |
+| Total stars | 3,883,600 |
 | Median contributors | 7.5 |
 | Median days since last commit | 3 |
 
 | Status | Projects |
 |---|---:|
-| 🟢 Active | 434 |
+| 🟢 Active | 435 |
 | 🟡 Recent | 66 |
-| 🟠 Slow | 119 |
+| 🟠 Slow | 118 |
 | 🔴 Stale | 3 |
 | 📦 Archived | 8 |
 | ⚫ Unavailable | 7 |
@@ -108,7 +108,7 @@ Top languages among 626 projects with a known main language.
 3. [Orca](https://github.com/stablyai/orca) · Desktop & web · **179,375 stars** · 464 contributors · 🟢 Active
 4. [paperclip](https://github.com/paperclipai/paperclip) · Swarms · **121,309 stars** · 243 contributors · 🟢 Active
 5. [t3code](https://github.com/pingdotgg/t3code) · Desktop & web · **97,980 stars** · 474 contributors · 🟢 Active
-6. [OpenHands](https://github.com/OpenHands/OpenHands) · Task runners · **95,143 stars** · 456 contributors · 🟢 Active
+6. [OpenHands](https://github.com/OpenHands/OpenHands) · Task runners · **95,550 stars** · 456 contributors · 🟢 Active
 7. [DeerFlow](https://github.com/bytedance/deer-flow) _(new)_ · Adjacent frameworks · **86,309 stars** · 454 contributors · 🟢 Active
 8. [ruflo](https://github.com/ruvnet/ruflo) · Swarms · **84,164 stars** · 87 contributors · 🟢 Active
 9. [MetaGPT](https://github.com/FoundationAgents/MetaGPT) · Adjacent frameworks · **71,691 stars** · 116 contributors · 🟠 Slow
@@ -123,21 +123,21 @@ Top languages among 626 projects with a known main language.
 
 <details><summary>Most recent commits</summary>
 
-1. [Open Walnut](https://github.com/EvanZhang008/open-walnut) · Desktop & web · **2026-12-14** · 11,334 commits in 90 days · 🟢 Active
-2. [nanobot](https://github.com/HKUDS/nanobot) · Assistants · **2026-12-14** · 1,408 commits in 90 days · 🟢 Active
-3. [Dodaios](https://github.com/Dodaios/Dodaios) · Assistants · **2026-12-14** · 3,114 commits in 90 days · 🟢 Active
-4. [hermes-agent](https://github.com/NousResearch/hermes-agent) · Assistants · **2026-12-14** · 51,865 commits in 90 days · 🟢 Active
-5. [Poracode](https://github.com/Porabuild/Poracode) · Desktop & web · **2026-12-14** · 1,222 commits in 90 days · 🟢 Active
-6. [scion](https://github.com/GoogleCloudPlatform/scion) · Swarms · **2026-12-14** · 5,591 commits in 90 days · 🟢 Active
-7. [Ekko Studio](https://github.com/EKKOLearnAI/ekko-studio) _(new)_ · Desktop & web · **2026-12-14** · 548 commits in 90 days · 🟢 Active
-8. [Cotal](https://github.com/Cotal-AI/Cotal) · Infrastructure · **2026-12-14** · 12,489 commits in 90 days · 🟢 Active
-9. [open-swe](https://github.com/langchain-ai/open-swe) · Task runners · **2026-12-14** · 3,057 commits in 90 days · 🟢 Active
-10. [MindFlock](https://github.com/MindFlock/MindFlock) · Task runners · **2026-12-14** · 2,890 commits in 90 days · 🟢 Active
-11. [Kangentic](https://github.com/Kangentic/kangentic) · Desktop & web · **2026-12-14** · 3,021 commits in 90 days · 🟢 Active
-12. [NTM](https://github.com/Dicklesworthstone/ntm) _(new)_ · Terminal · **2026-12-14** · 1,743 commits in 90 days · 🟢 Active
-13. [Munder Difflin](https://github.com/HarnessMD/munder-difflin) _(new)_ · Swarms · **2026-12-14** · 392 commits in 90 days · 🟢 Active
-14. [MCP Agent Mail (Rust)](https://github.com/Dicklesworthstone/mcp_agent_mail_rust) _(new)_ · Infrastructure · **2026-12-14** · 2,514 commits in 90 days · 🟢 Active
-15. [tuios](https://github.com/Gaurav-Gosain/tuios) _(new)_ · Terminal · **2026-12-14** · 7,179 commits in 90 days · 🟢 Active
+1. [Rove](https://github.com/Sma1lboy/rove) · Terminal · **2026-12-14** · 2,464 commits in 90 days · 🟢 Active
+2. [Paradev](https://github.com/ParadevAI/Paradev) · Desktop & web · **2026-12-14** · 2,350 commits in 90 days · 🟢 Active
+3. [aeon](https://github.com/aeonfun/diel-cloud) · Task runners · **2026-12-14** · 342 commits in 90 days · 🟢 Active
+4. [AgentRQ](https://github.com/agentrq/agentrq) _(new)_ · Task runners · **2026-12-14** · 1,401 commits in 90 days · 🟢 Active
+5. [Threadlines](https://github.com/Threadlines/threadlines) · Desktop & web · **2026-12-14** · 1,091 commits in 90 days · 🟢 Active
+6. [Agent Substrate](https://github.com/agent-substrate/substrate) _(new)_ · Infrastructure · **2026-12-14** · 1,057 commits in 90 days · 🟢 Active
+7. [agent-of-empires](https://github.com/agent-of-empires/agent-of-empires) · Terminal · **2026-12-14** · 1,435 commits in 90 days · 🟢 Active
+8. [Orb](https://github.com/Th0rgal/orb) _(new)_ · Desktop & web · **2026-12-14** · 3,710 commits in 90 days · 🟢 Active
+9. [OpenHands](https://github.com/OpenHands/OpenHands) · Task runners · **2026-12-14** · 1,267 commits in 90 days · 🟢 Active
+10. [AgentTeams](https://github.com/agentscope-ai/AgentTeams) _(new)_ · Swarms · **2026-12-14** · 410 commits in 90 days · 🟢 Active
+11. [OpenCode Swarm](https://github.com/ZaxbyHub/opencode-swarm) _(new)_ · Swarms · **2026-12-14** · 3,816 commits in 90 days · 🟢 Active
+12. [Orchestrator.inc](https://github.com/OrchestratorInc/agent-orchestrator) · Desktop & web · **2026-12-14** · 2,691 commits in 90 days · 🟢 Active
+13. [muxel](https://github.com/ProjectHax/muxel) · Desktop & web · **2026-12-14** · 694 commits in 90 days · 🟢 Active
+14. [Pi Dash](https://github.com/The-AI-Republic/pi-dash) _(new)_ · Desktop & web · **2026-12-14** · 2,433 commits in 90 days · 🟢 Active
+15. [Agetor](https://github.com/alamops/agetor) · Desktop & web · **2026-12-14** · 311 commits in 90 days · 🟢 Active
 
 </details>
 
@@ -149,7 +149,7 @@ Top author's share of human contributions in non-archived projects with at least
 - [Calyx](https://github.com/yuuichieguchi/Calyx) · **100%** · 1 contributor · 1,022 total commits · 🟢 Active
 - [openkanban](https://github.com/TechDufus/openkanban) · **100%** · 1 contributor · 118 total commits · 🟠 Slow
 - [tmux-ide](https://github.com/wavyrai/tmux-ide) · **100%** · 2 contributors · 5,262 total commits · 🟢 Active
-- [Mercury CLI](https://github.com/Whq02/MercuryCLI) · **100%** · 1 contributor · 27,034 total commits · 🟢 Active
+- [Mercury CLI](https://github.com/Whq02/MercuryCLI) · **100%** · 1 contributor · 29,747 total commits · 🟢 Active
 - [pando](https://github.com/xseman/pando) · **100%** · 1 contributor · 653 total commits · 🟢 Active
 - [pohunek](https://github.com/zajca/pohunek) · **100%** · 1 contributor · 5,653 total commits · 🟢 Active
 - [OpenCode Mission Control](https://github.com/nigel-dev/opencode-mission-control) _(new)_ · **100%** · 1 contributor · 157 total commits · 🟢 Active
@@ -304,7 +304,7 @@ The same parallel-sessions workflow as a desktop app or browser/mobile dashboard
 | [EvoFlux](https://github.com/evoelsewhere/evo-harness) · Rust | 🟢 Active |
 | [FleetCode](https://github.com/built-by-as/FleetCode) _(new)_ · TypeScript | 🟠 Slow |
 | [Fletch](https://github.com/fwdai/fletch) · Rust | 🟢 Active |
-| [Flock](https://github.com/Onelevenvy/flock) _(new)_ · Rust | 🟠 Slow |
+| [Flock](https://github.com/Onelevenvy/flock) _(new)_ · Rust | 🟢 Active |
 | [Friday](https://github.com/splashxmoon/friday-code) · TypeScript | 🟢 Active |
 | [Garcon](https://github.com/cfal/garcon) · Rust | 🟢 Active |
 | [Gas Town GUI](https://github.com/web3dev1337/gastown-gui) _(new)_ · JavaScript | 🟠 Slow |
@@ -520,7 +520,7 @@ Systems where multiple specialized agents actively coordinate, communicate, and 
 | [openswarm](https://github.com/openswarm-ai/openswarm) · JavaScript | 🟡 Recent |
 | [openteams](https://github.com/openteams-lab/openteams) _(new)_ · TypeScript | 🟢 Active |
 | [orc](https://github.com/spencermarx/orc) · Shell | 🟠 Slow |
-| [Orca](https://github.com/VirtusLab/orca) _(new)_ · Scala | 🟢 Active |
+| [Orca](https://github.com/VirtusLab/orca) _(new)_ · Scala | 🟡 Recent |
 | [ORCH](https://github.com/oxgeneral/ORCH) · TypeScript | 🟢 Active |
 | [Orkas](https://github.com/Orkas-AI/Orkas) · JavaScript | 🟢 Active |
 | [OtoDock](https://github.com/OtoDock/oto-dock) · Python | 🟢 Active |
@@ -616,7 +616,7 @@ Unattended agents driven by an external source — an issue queue, a work board,
 |---|---|
 | [20x](https://github.com/peakflo/20x) _(new)_ · TypeScript | 🟢 Active |
 | [ABCA](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents) _(new)_ · TypeScript | 🟢 Active |
-| [aeon](https://github.com/aeonfun/aeon) · JavaScript | 🟢 Active |
+| [aeon](https://github.com/aeonfun/diel-cloud) · JavaScript | 🟢 Active |
 | [agent-qa](https://github.com/vostride/agent-qa) · TypeScript | 🟢 Active |
 | [AgentConnect](https://github.com/agentconnect-md/agentconnect) _(new)_ · TypeScript | 🟢 Active |
 | [AgentRQ](https://github.com/agentrq/agentrq) _(new)_ · Go | 🟢 Active |
@@ -688,7 +688,7 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [acpx](https://github.com/openclaw/acpx) _(new)_ · TypeScript | 🟢 Active |
 | [Agent Barn](https://github.com/aai-labs/agent-barn) · Python | 🟢 Active |
 | [Agent Messaging Protocol](https://github.com/agentmessaging/protocol) · — | 🟢 Active |
-| [Agent Network Protocol (ANP)](https://github.com/agent-network-protocol/AgentNetworkProtocol) _(new)_ · HTML | 🟡 Recent |
+| [Agent Network Protocol (ANP)](https://github.com/agent-network-protocol/AgentNetworkProtocol) _(new)_ · HTML | 🟢 Active |
 | [Agent Substrate](https://github.com/agent-substrate/substrate) _(new)_ · Go | 🟢 Active |
 | [agent-runbook](https://github.com/KnoxOps/agent-runbook) · Python | 🟠 Slow |
 | [Agent2Agent (A2A) Protocol](https://github.com/a2aproject/A2A) _(new)_ · Shell | 🟢 Active |
@@ -703,7 +703,7 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [aweb](https://github.com/awebai/aweb) _(new)_ · Python | 🟢 Active |
 | [AX](https://github.com/google/ax) · Go | 🟢 Active |
 | [Babysitter](https://github.com/a5c-ai/babysitter) _(new)_ · JavaScript | 🟠 Slow |
-| [Citadel](https://github.com/SethGammon/Citadel) _(new)_ · JavaScript | 🟡 Recent |
+| [Citadel](https://github.com/SethGammon/Citadel) _(new)_ · JavaScript | 🟢 Active |
 | [claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) · JavaScript | 🟢 Active |
 | [ClaudeCTL](https://github.com/mercurialsolo/claudectl) _(new)_ · Rust | 🟡 Recent |
 | [Claudexor](https://github.com/razzant/claudexor) · TypeScript | 🟢 Active |
@@ -746,7 +746,7 @@ Control planes, coordination protocols, harness adapters, and runtimes — the l
 | [NullBoiler](https://github.com/nullclaw/nullboiler) _(new)_ · Zig | 🟡 Recent |
 | [NullHub](https://github.com/nullclaw/nullhub) _(new)_ · Zig | 🟡 Recent |
 | [oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) · TypeScript | 🟢 Active |
-| [Okto Nexus](https://github.com/OktoLabsAI/okto-nexus) _(new)_ · Python | 🟢 Active |
+| [Okto Nexus](https://github.com/OktoLabsAI/okto-nexus) _(new)_ · Python | 🟡 Recent |
 | [Omnara](https://github.com/omnara-ai/omnara) _(new)_ · Go | 🟢 Active |
 | [omnigent](https://github.com/omnigent-ai/omnigent) · Python | 🟢 Active |
 | [Open Multi-Agent](https://github.com/open-multi-agent/open-multi-agent) · TypeScript | 🟢 Active |

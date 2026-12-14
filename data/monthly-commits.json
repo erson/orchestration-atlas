@@ -840,14 +840,6 @@
       null,
       11
     ],
-    "breadstick-crumbs/fanout": [
-      null,
-      null,
-      null,
-      null,
-      84,
-      19
-    ],
     "buhuipao/agent-console": [
       null,
       23,
@@ -1088,14 +1080,6 @@
       1813,
       2344
     ],
-    "cognipeer/agent-sdk": [
-      6,
-      33,
-      15,
-      12,
-      65,
-      47
-    ],
     "coleam00/archon": [
       81,
       146,
@@ -1222,14 +1206,6 @@
       0,
       0,
       0,
-      0
-    ],
-    "crunaldo/codex-autopilot-kit": [
-      null,
-      null,
-      null,
-      null,
-      50,
       0
     ],
     "currentbits/solenta": [
@@ -1903,14 +1879,6 @@
       223,
       235,
       278
-    ],
-    "hallsamuel90/craig": [
-      93,
-      49,
-      45,
-      12,
-      43,
-      20
     ],
     "happier-dev/happier": [
       317,
@@ -2824,14 +2792,6 @@
       0,
       0
     ],
-    "mr-dark-debug/moonfold": [
-      null,
-      null,
-      null,
-      null,
-      4428,
-      1025
-    ],
     "mraza007/baton": [
       0,
       0,
@@ -2999,14 +2959,6 @@
       383,
       507,
       301
-    ],
-    "nimrod-teich/lookout": [
-      null,
-      null,
-      null,
-      null,
-      112,
-      21
     ],
     "nitodeco/ralph": [
       0,
@@ -3992,14 +3944,6 @@
       0,
       0
     ],
-    "scrossen/talavine-code": [
-      null,
-      null,
-      null,
-      null,
-      22,
-      11
-    ],
     "seemseam/claude_codex_bridge": [
       413,
       554,
@@ -4919,14 +4863,6 @@
       null,
       258,
       1353
-    ],
-    "yanairon/taskpods": [
-      0,
-      0,
-      0,
-      28,
-      1,
-      0
     ],
     "yaoapp/yao": [
       48,
