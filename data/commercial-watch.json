@@ -66,7 +66,7 @@
     },
     "ClawIDE": {
       "baseline": "369face34ec401be6d430204a38547471a929282e251fbad3c8b9f4b23e70d21",
-      "changed": false,
+      "changed": true,
       "last_ok": "2026-12-14",
       "readable": true,
       "source": [
@@ -196,7 +196,7 @@
     },
     "Morphy": {
       "baseline": "37abd9437d1b79bf28f64bdebdec0c5b64bd778cafecbb0424a2ee8ffb14140e",
-      "changed": false,
+      "changed": true,
       "last_ok": "2026-12-14",
       "readable": true,
       "source": [
@@ -236,7 +236,7 @@
     },
     "OpenAI Codex": {
       "baseline": "c63b687211ef3ef944cfedf966f025f59c06e0a805ac36acdad538e08309538e",
-      "changed": false,
+      "changed": true,
       "last_ok": "2026-12-14",
       "readable": true,
       "source": [
@@ -255,10 +255,10 @@
       ]
     },
     "Replit Agent": {
-      "baseline": null,
+      "baseline": "b7601aa213ea3d2524155f70bef760c02c3c54268080430435530b43c79be602",
       "changed": false,
-      "last_ok": null,
-      "readable": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
       "source": [
         "https://replit.com/pricing",
         "Subscription and usage billing"
@@ -306,7 +306,7 @@
     },
     "VibeiDE": {
       "baseline": "ad668a6af7517a5c0d31218cbaa171d472a7b1ab216475c1a9220bb7219d1bc1",
-      "changed": false,
+      "changed": true,
       "last_ok": "2026-12-14",
       "readable": true,
       "source": [

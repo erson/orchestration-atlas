@@ -12,6 +12,12 @@
         "topic:claude-code multi-agent"
       ]
     },
+    "11wonder/poe2-foundry": {
+      "decision": "open",
+      "queries": [
+        "\"agent harness\" in:name,description"
+      ]
+    },
     "1molchuan/trizano": {
       "decision": "open",
       "queries": [
@@ -45,6 +51,12 @@
         "orchestrate agents in:name,description"
       ]
     },
+    "abrantess/vps-cybersec-orchestrator": {
+      "decision": "open",
+      "queries": [
+        "orchestrate agents in:name,description"
+      ]
+    },
     "aciceri/omfp": {
       "decision": "open",
       "queries": [
@@ -61,6 +73,12 @@
       "decision": "open",
       "queries": [
         "topic:claude-code multi-agent"
+      ]
+    },
+    "actava-ai/lattice": {
+      "decision": "open",
+      "queries": [
+        "\"agent harness\" in:name,description"
       ]
     },
     "adityaagarw/pantheon": {
@@ -91,6 +109,12 @@
         "topic:claude-code multi-agent"
       ]
     },
+    "agentrail-co/software-factory": {
+      "decision": "open",
+      "queries": [
+        "topic:claude-code multi-agent"
+      ]
+    },
     "ai-timon/timon": {
       "decision": "open",
       "queries": [
@@ -109,6 +133,12 @@
       "decision": "open",
       "queries": [
         "topic:agent-orchestration"
+      ]
+    },
+    "aias00/agent-task-orchestrator": {
+      "decision": "open",
+      "queries": [
+        "orchestrate agents in:name,description"
       ]
     },
     "aiden-ml/vera-harness": {
@@ -134,6 +164,12 @@
       "decision": "open",
       "queries": [
         "topic:agent-orchestration"
+      ]
+    },
+    "alchaincyf/antigravity-orange-book": {
+      "decision": "open",
+      "queries": [
+        "topic:agentic-coding"
       ]
     },
     "alexj11324/mikka": {
@@ -199,6 +235,12 @@
         "orchestrate agents in:name,description"
       ]
     },
+    "attack030130/crossnode": {
+      "decision": "open",
+      "queries": [
+        "topic:claude-code multi-agent"
+      ]
+    },
     "axia-growth/operationkit": {
       "decision": "open",
       "queries": [
@@ -249,6 +291,13 @@
         "topic:agent-orchestration"
       ]
     },
+    "busson/agent_harness_2027": {
+      "decision": "open",
+      "queries": [
+        "\"agent harness\" in:name,description",
+        "orchestrate agents in:name,description"
+      ]
+    },
     "c1982/imece": {
       "decision": "open",
       "queries": [
@@ -271,6 +320,12 @@
       "decision": "open",
       "queries": [
         "topic:agent-orchestration",
+        "topic:claude-code multi-agent"
+      ]
+    },
+    "cbeeswax/karkhana": {
+      "decision": "open",
+      "queries": [
         "topic:claude-code multi-agent"
       ]
     },
@@ -339,6 +394,12 @@
         "topic:agent-orchestration"
       ]
     },
+    "cresohq/cresoedit": {
+      "decision": "open",
+      "queries": [
+        "topic:agentic-coding"
+      ]
+    },
     "crommaai/crommacode": {
       "decision": "open",
       "queries": [
@@ -357,6 +418,27 @@
         "\"parallel agents\" in:name,description"
       ]
     },
+    "datawhalechina/agentic-robotics": {
+      "decision": "open",
+      "queries": [
+        "topic:agent-harness"
+      ]
+    },
+    "developer-hq/devatlas": {
+      "decision": "open",
+      "queries": [
+        "topic:agent-orchestration",
+        "topic:claude-code orchestrator",
+        "topic:claude-code parallel",
+        "topic:codex orchestrator"
+      ]
+    },
+    "dhruvil-codes/airgap": {
+      "decision": "open",
+      "queries": [
+        "topic:agentic-coding"
+      ]
+    },
     "diffuspace/clover-35b-a3b-preview": {
       "decision": "open",
       "queries": [
@@ -367,6 +449,12 @@
       "decision": "open",
       "queries": [
         "orchestrate agents in:name,description"
+      ]
+    },
+    "drophubsuporte-web/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide": {
+      "decision": "open",
+      "queries": [
+        "\"parallel agents\" in:name,description"
       ]
     },
     "duongvuit/video-short-animation": {
@@ -553,6 +641,12 @@
         "topic:agentic-coding"
       ]
     },
+    "hi-harness/hi-harness": {
+      "decision": "open",
+      "queries": [
+        "topic:agent-harness"
+      ]
+    },
     "hiseax/dsh-windows-superagent": {
       "decision": "open",
       "queries": [
@@ -568,6 +662,12 @@
         "topic:claude-code multi-agent",
         "topic:claude-code worktree",
         "worktree agents in:name,description"
+      ]
+    },
+    "hooosberg/sop.md": {
+      "decision": "open",
+      "queries": [
+        "topic:claude-code multi-agent"
       ]
     },
     "hovocope135-tech/dsh-projects": {
@@ -587,6 +687,13 @@
       "queries": [
         "topic:claude-code worktree",
         "worktree agents in:name,description"
+      ]
+    },
+    "ichikuruma22-star/agent-hub": {
+      "decision": "open",
+      "queries": [
+        "topic:agentic-coding",
+        "topic:claude-code multi-agent"
       ]
     },
     "icodehq/icode-workbench": {
@@ -619,6 +726,12 @@
       "decision": "open",
       "queries": [
         "topic:agent-orchestration"
+      ]
+    },
+    "interstellarninja/auto-hillclimb": {
+      "decision": "open",
+      "queries": [
+        "\"agent harness\" in:name,description"
       ]
     },
     "invariant0x/hornhoof": {
@@ -678,7 +791,8 @@
       "queries": [
         "\"multi-agent\" orchestrator in:name,description",
         "orchestrate agents in:name,description",
-        "topic:agent-orchestration"
+        "topic:agent-orchestration",
+        "worktree agents in:name,description"
       ]
     },
     "josevdr95new/opencode-team": {
@@ -799,6 +913,12 @@
         "worktree agents in:name,description"
       ]
     },
+    "lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide": {
+      "decision": "open",
+      "queries": [
+        "orchestrate agents in:name,description"
+      ]
+    },
     "launchapp-dev/animus-cli": {
       "decision": "open",
       "queries": [
@@ -903,10 +1023,23 @@
         "\"agent harness\" in:name,description"
       ]
     },
+    "maxingaussian/all-in-1-swarm": {
+      "decision": "open",
+      "queries": [
+        "topic:claude-code multi-agent",
+        "topic:claude-code orchestrator"
+      ]
+    },
     "maxont/aisync": {
       "decision": "open",
       "queries": [
         "topic:claude-code multi-agent"
+      ]
+    },
+    "mayhopar/starquix": {
+      "decision": "open",
+      "queries": [
+        "\"agent harness\" in:name,description"
       ]
     },
     "mestrecs/skills": {
@@ -968,6 +1101,21 @@
         "topic:claude-code multi-agent"
       ]
     },
+    "multi-zhangyang/commandcodex": {
+      "decision": "open",
+      "queries": [
+        "topic:codex orchestrator"
+      ]
+    },
+    "murongg/cove": {
+      "decision": "open",
+      "queries": [
+        "topic:claude-code multi-agent",
+        "topic:claude-code parallel",
+        "topic:claude-code worktree",
+        "worktree agents in:name,description"
+      ]
+    },
     "myco-ai/myco": {
       "decision": "open",
       "queries": [
@@ -1001,10 +1149,28 @@
         "topic:claude-code multi-agent"
       ]
     },
+    "nicolascarrasco/trumanbox": {
+      "decision": "open",
+      "queries": [
+        "topic:claude-code multi-agent"
+      ]
+    },
     "niuwoai/willdeep-cli": {
       "decision": "open",
       "queries": [
         "topic:agent-orchestration"
+      ]
+    },
+    "o2eg/prompt-and-agent-engineering": {
+      "decision": "open",
+      "queries": [
+        "topic:agentic-coding"
+      ]
+    },
+    "open-free-llm-api/openlapwing": {
+      "decision": "open",
+      "queries": [
+        "topic:claude-code multi-agent"
       ]
     },
     "open-rua/uni-robot-agent": {
@@ -1152,6 +1318,12 @@
         "topic:claude-code multi-agent"
       ]
     },
+    "remorser58/dotomation": {
+      "decision": "open",
+      "queries": [
+        "topic:agent-orchestration"
+      ]
+    },
     "renjiegod/dsh-godbot": {
       "decision": "open",
       "queries": [
@@ -1213,6 +1385,12 @@
       "decision": "open",
       "queries": [
         "topic:agent-orchestrator"
+      ]
+    },
+    "sahinmola5-rgb/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide": {
+      "decision": "open",
+      "queries": [
+        "\"parallel agents\" in:name,description"
       ]
     },
     "sametcelikbicak/opencode-team": {
@@ -1295,6 +1473,14 @@
         "\"agent harness\" in:name,description"
       ]
     },
+    "ssesweb/local-mcp": {
+      "decision": "open",
+      "queries": [
+        "\"agent orchestration\" in:name,description",
+        "\"agent orchestrator\" in:name,description",
+        "orchestrate agents in:name,description"
+      ]
+    },
     "sshah03/recalc": {
       "decision": "open",
       "queries": [
@@ -1306,6 +1492,13 @@
       "decision": "open",
       "queries": [
         "topic:agentic-coding"
+      ]
+    },
+    "stefanpenner/git-mq": {
+      "decision": "open",
+      "queries": [
+        "\"parallel coding agents\" \"worktrees\" in:readme",
+        "worktree agents in:name,description"
       ]
     },
     "stevenmichaelthomas/numbrone": {
@@ -1320,6 +1513,16 @@
     "stochasticresult/cto-agent-team": {
       "decision": "open",
       "queries": [
+        "topic:claude-code multi-agent"
+      ]
+    },
+    "swarmcns/swarmcns": {
+      "decision": "open",
+      "queries": [
+        "swarm agents in:name,description",
+        "topic:agent-harness",
+        "topic:agent-orchestration",
+        "topic:agentic-coding",
         "topic:claude-code multi-agent"
       ]
     },
@@ -1422,6 +1625,12 @@
       "queries": [
         "topic:agent-orchestration",
         "topic:claude-code multi-agent"
+      ]
+    },
+    "ucas-ztc/pelago": {
+      "decision": "open",
+      "queries": [
+        "topic:agent-orchestration"
       ]
     },
     "unitshaperextol/legion-os": {
@@ -1627,88 +1836,88 @@
   },
   "queries": {
     "\"agent harness\" in:name,description": {
-      "pages": 4,
-      "raw": 68
+      "pages": 5,
+      "raw": 84
     },
     "\"agent orchestration\" in:name,description": {
-      "pages": 4,
-      "raw": 19
+      "pages": 5,
+      "raw": 25
     },
     "\"agent orchestrator\" in:name,description": {
-      "pages": 4,
-      "raw": 19
+      "pages": 5,
+      "raw": 25
     },
     "\"coding agents\" parallel in:name,description": {
       "pages": 4,
       "raw": 12
     },
     "\"multi-agent\" orchestrator in:name,description": {
-      "pages": 3,
-      "raw": 11
+      "pages": 4,
+      "raw": 13
     },
     "\"parallel agents\" in:name,description": {
-      "pages": 3,
-      "raw": 8
+      "pages": 4,
+      "raw": 10
     },
     "\"parallel coding agents\" \"worktrees\" in:readme": {
-      "pages": 4,
-      "raw": 7
+      "pages": 5,
+      "raw": 11
     },
     "orchestrate agents in:name,description": {
-      "pages": 4,
-      "raw": 52
+      "pages": 5,
+      "raw": 67
     },
     "swarm agents in:name,description": {
-      "pages": 3,
-      "raw": 35
+      "pages": 4,
+      "raw": 44
     },
     "topic:agent-harness": {
-      "pages": 4,
-      "raw": 22
+      "pages": 5,
+      "raw": 29
     },
     "topic:agent-orchestration": {
-      "pages": 5,
-      "raw": 158
+      "pages": 6,
+      "raw": 179
     },
     "topic:agent-orchestrator": {
-      "pages": 5,
+      "pages": 6,
       "raw": 12
     },
     "topic:agentic-coding": {
-      "pages": 4,
-      "raw": 36
+      "pages": 5,
+      "raw": 46
     },
     "topic:ai-orchestration": {
-      "pages": 4,
+      "pages": 5,
       "raw": 1
     },
     "topic:claude-code multi-agent": {
-      "pages": 4,
-      "raw": 138
+      "pages": 5,
+      "raw": 172
     },
     "topic:claude-code orchestrator": {
-      "pages": 4,
-      "raw": 18
+      "pages": 5,
+      "raw": 24
     },
     "topic:claude-code parallel": {
-      "pages": 4,
-      "raw": 25
+      "pages": 5,
+      "raw": 31
     },
     "topic:claude-code worktree": {
-      "pages": 4,
-      "raw": 28
+      "pages": 5,
+      "raw": 34
     },
     "topic:codex orchestrator": {
-      "pages": 4,
-      "raw": 9
+      "pages": 5,
+      "raw": 13
     },
     "topic:multi-agent-orchestration": {
-      "pages": 4,
+      "pages": 5,
       "raw": 0
     },
     "worktree agents in:name,description": {
-      "pages": 3,
-      "raw": 29
+      "pages": 4,
+      "raw": 40
     }
   }
 }

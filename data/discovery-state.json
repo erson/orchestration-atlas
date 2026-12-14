@@ -1,6 +1,6 @@
 {
-  "next_query": "\"parallel agents\" in:name,description",
+  "next_query": "\"coding agents\" parallel in:name,description",
   "older_month": "2026-12",
   "older_topic": "topic:agent-orchestrator",
-  "readme_week": "2026-12-07"
+  "readme_week": "2026-12-14"
 }

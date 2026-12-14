@@ -1,7 +1,32 @@
 {
-  "generated_at": "2026-12-07T17:35:51+00:00",
-  "window_start": "2026-11-07",
+  "generated_at": "2026-12-14T23:31:56+00:00",
+  "window_start": "2026-11-14",
   "candidates": [
+    {
+      "repo": "microsoft/FreeHand",
+      "url": "https://github.com/microsoft/FreeHand",
+      "description": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+      "stars": 11793,
+      "language": "Python",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "created_at": "2026-11-17T09:07:41Z",
+      "pushed_at": "2026-12-14T16:57:04Z",
+      "features": [],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-harness",
+        "\"agent harness\" in:name,description"
+      ]
+    },
     {
       "repo": "amosblomqvist/learnharness",
       "url": "https://github.com/amosblomqvist/learnharness",
@@ -18,35 +43,10 @@
       ]
     },
     {
-      "repo": "microsoft/FreeHand",
-      "url": "https://github.com/microsoft/FreeHand",
-      "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
-      "stars": 5225,
-      "language": "Python",
-      "topics": [
-        "agent-harness",
-        "agentopt",
-        "ai-agents",
-        "cli",
-        "coding-agent",
-        "llm-agents",
-        "terminal-agent"
-      ],
-      "created_at": "2026-11-17T09:07:41Z",
-      "pushed_at": "2026-12-07T16:57:59Z",
-      "features": [],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:agent-harness",
-        "\"agent harness\" in:name,description"
-      ]
-    },
-    {
       "repo": "pierridotite/mobile-agent-testers",
       "url": "https://github.com/pierridotite/mobile-agent-testers",
-      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
-      "stars": 3951,
+      "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
+      "stars": 4565,
       "language": "Python",
       "topics": [
         "ai-agents",
@@ -71,12 +71,13 @@
         "ui-testing"
       ],
       "created_at": "2026-11-16T19:11:44Z",
-      "pushed_at": "2026-12-06T12:05:34Z",
+      "pushed_at": "2026-12-14T09:26:31Z",
       "features": [
-        "Claude Code"
+        "Claude Code",
+        "Mobile"
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:claude-code parallel",
         "\"coding agents\" parallel in:name,description"
@@ -156,6 +157,43 @@
       ]
     },
     {
+      "repo": "ThreatDefence/agentic-attack-detections",
+      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "description": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.",
+      "stars": 2104,
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "ai-security",
+        "blue-team",
+        "defender-xdr",
+        "detection-engineering",
+        "ioc",
+        "kql",
+        "llm-security",
+        "microsoft-sentinel",
+        "sigma",
+        "stix",
+        "suricata",
+        "threat-detection",
+        "threat-hunting",
+        "threat-intelligence",
+        "yara",
+        "yara-rules",
+        "zeek",
+        "deception",
+        "honeytokens"
+      ],
+      "created_at": "2026-11-20T00:06:24Z",
+      "pushed_at": "2026-12-14T21:23:10Z",
+      "features": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "swarm agents in:name,description"
+      ]
+    },
+    {
       "repo": "reason-machines/reason-network",
       "url": "https://github.com/reason-machines/reason-network",
       "description": "Reason Network: your team's coding agents, talking to each other. The engine behind `reason network`.",
@@ -189,43 +227,6 @@
       ]
     },
     {
-      "repo": "ThreatDefence/agentic-attack-detections",
-      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
-      "description": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1.",
-      "stars": 1418,
-      "language": "Python",
-      "topics": [
-        "agentic-ai",
-        "ai-security",
-        "blue-team",
-        "defender-xdr",
-        "detection-engineering",
-        "ioc",
-        "kql",
-        "llm-security",
-        "microsoft-sentinel",
-        "sigma",
-        "sigma-rules",
-        "stix",
-        "suricata",
-        "suricata-rules",
-        "threat-detection",
-        "threat-hunting",
-        "threat-intelligence",
-        "yara",
-        "yara-rules",
-        "zeek"
-      ],
-      "created_at": "2026-11-20T00:06:24Z",
-      "pushed_at": "2026-12-06T20:42:25Z",
-      "features": [],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "swarm agents in:name,description"
-      ]
-    },
-    {
       "repo": "huggingface/pybot",
       "url": "https://github.com/huggingface/pybot",
       "description": "PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules.",
@@ -239,6 +240,35 @@
       "last_seen": "2026-12-07",
       "queries": [
         "swarm agents in:name,description"
+      ]
+    },
+    {
+      "repo": "infinitary-labs/infinitary-apps",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "stars": 1297,
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "claude",
+        "codex",
+        "desktop-app",
+        "multi-agent",
+        "open-source"
+      ],
+      "created_at": "2026-11-19T16:28:22Z",
+      "pushed_at": "2026-12-14T23:27:12Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Desktop app",
+        "Mobile"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-orchestration"
       ]
     },
     {
@@ -285,7 +315,7 @@
       "repo": "w01fb0ss/PiBot",
       "url": "https://github.com/w01fb0ss/PiBot",
       "description": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry.",
-      "stars": 872,
+      "stars": 973,
       "language": "TypeScript",
       "topics": [
         "acp",
@@ -310,7 +340,7 @@
         "self-hosted"
       ],
       "created_at": "2026-11-21T06:54:24Z",
-      "pushed_at": "2026-12-07T15:11:08Z",
+      "pushed_at": "2026-12-13T00:43:54Z",
       "features": [
         "Claude Code",
         "Codex",
@@ -320,7 +350,7 @@
         "ACP"
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:claude-code multi-agent"
       ]
@@ -362,39 +392,10 @@
       ]
     },
     {
-      "repo": "infinitary-labs/infinitary-apps",
-      "url": "https://github.com/infinitary-labs/infinitary-apps",
-      "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
-      "stars": 815,
-      "language": "TypeScript",
-      "topics": [
-        "agent-orchestration",
-        "ai-agents",
-        "claude",
-        "codex",
-        "desktop-app",
-        "multi-agent",
-        "open-source"
-      ],
-      "created_at": "2026-11-19T16:28:22Z",
-      "pushed_at": "2026-12-07T17:33:31Z",
-      "features": [
-        "Claude Code",
-        "Codex",
-        "Desktop app",
-        "Mobile"
-      ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:agent-orchestration"
-      ]
-    },
-    {
       "repo": "hovocope135-tech/DSH-projects",
       "url": "https://github.com/hovocope135-tech/DSH-projects",
       "description": "探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.",
-      "stars": 715,
+      "stars": 809,
       "language": "JavaScript",
       "topics": [
         "ai-agents",
@@ -404,12 +405,12 @@
         "task-management"
       ],
       "created_at": "2026-11-17T07:42:18Z",
-      "pushed_at": "2026-11-23T09:50:32Z",
+      "pushed_at": "2026-12-14T13:48:17Z",
       "features": [
         "Claude Code"
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:claude-code parallel"
       ]
@@ -418,7 +419,7 @@
       "repo": "fahniazz/claude-shorts-skills",
       "url": "https://github.com/fahniazz/claude-shorts-skills",
       "description": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.",
-      "stars": 591,
+      "stars": 717,
       "language": "TypeScript",
       "topics": [
         "animation",
@@ -429,14 +430,94 @@
         "youtube-shorts"
       ],
       "created_at": "2026-11-18T07:33:11Z",
-      "pushed_at": "2026-12-07T07:32:39Z",
+      "pushed_at": "2026-12-14T13:09:23Z",
       "features": [
         "Claude Code"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:claude-code multi-agent"
+      ]
+    },
+    {
+      "repo": "morajabi/poo",
+      "url": "https://github.com/morajabi/poo",
+      "description": "💩 Find and safely free the disk space your dev work eats: builds, caches, simulators and agent worktrees. macOS menu bar app, CLI and MCP server.",
+      "stars": 711,
+      "language": "Rust",
+      "topics": [
+        "cleanup",
+        "disk-cleanup",
+        "disk-space",
+        "menu-bar-app"
+      ],
+      "created_at": "2026-11-15T18:39:06Z",
+      "pushed_at": "2026-12-14T15:26:00Z",
+      "features": [
+        "Git worktrees",
+        "MCP"
+      ],
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:claude-code worktree",
+        "worktree agents in:name,description"
+      ]
+    },
+    {
+      "repo": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "stars": 675,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-coding",
+        "ai-agents",
+        "code-review",
+        "context-engineering",
+        "large-language-models",
+        "llm-evaluation",
+        "prompt-engineering",
+        "spec-driven-development",
+        "textbook"
+      ],
+      "created_at": "2026-12-10T21:52:25Z",
+      "pushed_at": "2026-12-14T12:50:36Z",
+      "features": [],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agentic-coding"
+      ]
+    },
+    {
+      "repo": "itsthecsguy/ratchet",
+      "url": "https://github.com/itsthecsguy/ratchet",
+      "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+      "stars": 572,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "linter",
+        "rust"
+      ],
+      "created_at": "2026-11-28T03:22:29Z",
+      "pushed_at": "2026-12-13T01:15:13Z",
+      "features": [
+        "Claude Code",
+        "Codex"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "\"agent harness\" in:name,description"
       ]
     },
     {
@@ -453,31 +534,6 @@
       "last_seen": "2026-11-30",
       "queries": [
         "\"agent harness\" in:name,description"
-      ]
-    },
-    {
-      "repo": "morajabi/poo",
-      "url": "https://github.com/morajabi/poo",
-      "description": "💩 Find and safely free the disk space your dev work eats: builds, caches, simulators and agent worktrees. macOS menu bar app, CLI and MCP server.",
-      "stars": 494,
-      "language": "Rust",
-      "topics": [
-        "cleanup",
-        "disk-cleanup",
-        "disk-space",
-        "menu-bar-app"
-      ],
-      "created_at": "2026-11-15T18:39:06Z",
-      "pushed_at": "2026-12-07T15:28:58Z",
-      "features": [
-        "Git worktrees",
-        "MCP"
-      ],
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:claude-code worktree",
-        "worktree agents in:name,description"
       ]
     },
     {
@@ -547,34 +603,6 @@
       "last_seen": "2026-11-19",
       "queries": [
         "topic:agent-orchestration"
-      ]
-    },
-    {
-      "repo": "itsthecsguy/ratchet",
-      "url": "https://github.com/itsthecsguy/ratchet",
-      "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-      "stars": 473,
-      "language": "Rust",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "cursor",
-        "developer-tools",
-        "linter",
-        "rust"
-      ],
-      "created_at": "2026-11-28T03:22:29Z",
-      "pushed_at": "2026-12-02T23:56:32Z",
-      "features": [
-        "Claude Code",
-        "Codex"
-      ],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "\"agent harness\" in:name,description"
       ]
     },
     {
@@ -655,7 +683,7 @@
       "repo": "leostera/git-twig",
       "url": "https://github.com/leostera/git-twig",
       "description": "lightweight git-worktrees for agents",
-      "stars": 396,
+      "stars": 448,
       "language": "Rust",
       "topics": [
         "agents",
@@ -663,14 +691,41 @@
         "worktrees"
       ],
       "created_at": "2026-11-15T11:12:07Z",
-      "pushed_at": "2026-12-06T03:03:29Z",
+      "pushed_at": "2026-12-10T02:04:15Z",
       "features": [
         "Git worktrees"
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "worktree agents in:name,description"
+      ]
+    },
+    {
+      "repo": "hi-harness/hi-harness",
+      "url": "https://github.com/hi-harness/hi-harness",
+      "description": "Turn Codex, Pi, or OpenClaw into a personal agent that remembers the plan and follows up for you.",
+      "stars": 425,
+      "language": "TypeScript",
+      "topics": [
+        "agent-harness",
+        "codex-cli",
+        "desktop-app",
+        "openclaw",
+        "personal-agent",
+        "proactive-agent",
+        "ai-agents",
+        "typescript"
+      ],
+      "created_at": "2026-11-30T13:47:11Z",
+      "pushed_at": "2026-12-14T16:26:14Z",
+      "features": [
+        "Codex"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-harness"
       ]
     },
     {
@@ -800,7 +855,7 @@
     {
       "repo": "Johnson-Durui/ApexCluster",
       "url": "https://github.com/Johnson-Durui/ApexCluster",
-      "description": "旗舰级 6 大厂商多 Agent 集群：自动场景路由（Claude Design / Astra 6.2 Max + Claude Science）、Fabel 快速编排、GrokBot/Muse 一键部署直聊、小模型去重直答与 14 项内置开源 Skills | 6-lab multi-agent workbench: auto design/academic routing, Fabel orchestration, GrokBot/Muse 1-click deploy, small-model guard & 14 open-source skills.",
+      "description": "ApexCluster v2.0 — Local-First Multi-Lab Agent Command OS: 6 Frontier Labs, Fabel DAG, Git Worktrees, Split Diff Review, Streaming Terminal, Live Preview & Shared Memory | 本地优先多厂商 Agent 指挥操作系统",
       "stars": 336,
       "language": "TypeScript",
       "topics": [
@@ -808,33 +863,35 @@
         "react",
         "typescript",
         "agent-orchestration",
-        "ai-software-engineering",
-        "anthropic",
-        "autonomous-agents",
         "cross-provider",
         "deepseek",
-        "docker-sandbox",
         "gemini",
         "grok",
-        "llm-agents",
         "openai",
-        "prd",
-        "product-management",
         "agent-skills",
-        "workflow-orchestration"
+        "workflow-orchestration",
+        "claude",
+        "code-review",
+        "command-os",
+        "developer-tools",
+        "git-worktree",
+        "local-first",
+        "meta-muse",
+        "ai-agents"
       ],
       "created_at": "2026-11-19T01:31:12Z",
-      "pushed_at": "2026-12-02T12:31:51Z",
+      "pushed_at": "2026-12-09T11:27:55Z",
       "features": [
-        "Containers",
-        "Sandbox / VM"
+        "Claude Code",
+        "Git worktrees"
       ],
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:agent-orchestration",
         "\"multi-agent\" orchestrator in:name,description",
-        "orchestrate agents in:name,description"
+        "orchestrate agents in:name,description",
+        "worktree agents in:name,description"
       ]
     },
     {
@@ -904,6 +961,53 @@
       "first_seen": "2026-11-15",
       "queries": [
         "\"agent harness\" in:name,description"
+      ]
+    },
+    {
+      "repo": "keli-wen/cospan",
+      "url": "https://github.com/keli-wen/cospan",
+      "description": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
+      "stars": 280,
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "antigravity-plugin",
+        "claude-code",
+        "claude-code-plugin",
+        "code-review",
+        "codex",
+        "codex-plugin",
+        "coding-agent",
+        "deepseek-harness",
+        "dsh-plugin",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "subagents",
+        "agent-orchestration",
+        "agentic-workflow",
+        "grok",
+        "workflow-orchestration"
+      ],
+      "created_at": "2026-11-15T18:09:13Z",
+      "pushed_at": "2026-12-14T18:50:04Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "MCP"
+      ],
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:claude-code orchestrator",
+        "topic:claude-code multi-agent",
+        "topic:codex orchestrator",
+        "orchestrate agents in:name,description",
+        "topic:agent-orchestration",
+        "\"agent orchestrator\" in:name,description",
+        "\"agent orchestration\" in:name,description"
       ]
     },
     {
@@ -1029,6 +1133,52 @@
       "last_seen": "2026-11-30",
       "queries": [
         "\"agent harness\" in:name,description"
+      ]
+    },
+    {
+      "repo": "ichikuruma22-star/agent-hub",
+      "url": "https://github.com/ichikuruma22-star/agent-hub",
+      "description": "One private room for all your AI tools — self-starting Desktop app, Auto-Wake @mentions, 1-click setup for 35 apps incl. Hermes, Git diff/PR, 29 MCP tools, Rust Tauri v2.",
+      "stars": 237,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "local-first",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "sqlite",
+        "zero-dependency",
+        "a2a",
+        "agentic-coding",
+        "gemini-cli",
+        "mcp-server",
+        "opencode",
+        "windsurf",
+        "gemini-cli-extension",
+        "mcp-apps"
+      ],
+      "created_at": "2026-11-26T06:30:05Z",
+      "pushed_at": "2026-12-14T22:43:37Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "OpenCode",
+        "Desktop app",
+        "MCP",
+        "A2A"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agentic-coding",
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -1183,50 +1333,23 @@
       ]
     },
     {
-      "repo": "keli-wen/cospan",
-      "url": "https://github.com/keli-wen/cospan",
-      "description": "Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.",
-      "stars": 211,
+      "repo": "ssesweb/local-mcp",
+      "url": "https://github.com/ssesweb/local-mcp",
+      "description": "LocalMCP - Guarded stateless MCP server & cross-platform desktop client with smart tunneling and cross-agent orchestration",
+      "stars": 219,
       "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "antigravity",
-        "antigravity-plugin",
-        "claude-code",
-        "claude-code-plugin",
-        "code-review",
-        "codex",
-        "codex-plugin",
-        "coding-agent",
-        "deepseek-harness",
-        "dsh-plugin",
-        "mcp",
-        "mcp-server",
-        "multi-agent",
-        "subagents",
-        "agent-orchestration",
-        "agentic-workflow",
-        "grok",
-        "workflow-orchestration"
-      ],
-      "created_at": "2026-11-15T18:09:13Z",
-      "pushed_at": "2026-12-07T16:47:52Z",
+      "topics": [],
+      "created_at": "2026-12-03T04:12:36Z",
+      "pushed_at": "2026-12-14T16:24:57Z",
       "features": [
-        "Claude Code",
-        "Codex",
         "MCP"
       ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:claude-code orchestrator",
-        "topic:claude-code multi-agent",
-        "topic:codex orchestrator",
-        "orchestrate agents in:name,description",
-        "topic:agent-orchestration",
         "\"agent orchestrator\" in:name,description",
-        "\"agent orchestration\" in:name,description"
+        "\"agent orchestration\" in:name,description",
+        "orchestrate agents in:name,description"
       ]
     },
     {
@@ -1267,6 +1390,43 @@
         "\"agent orchestration\" in:name,description",
         "orchestrate agents in:name,description",
         "\"multi-agent\" orchestrator in:name,description"
+      ]
+    },
+    {
+      "repo": "gluztm/dsh-chief",
+      "url": "https://github.com/gluztm/dsh-chief",
+      "description": "AI 协作范式革命：你的AI助手，从管理对话到管理任务。对话可以换，任务接着做。任务线串起目标、任务板与工程档案，支持只读复核和项目记忆隔离。DeepSeek Harness task lines keep goals, boards and project notes across chats.",
+      "stars": 202,
+      "language": "JavaScript",
+      "topics": [
+        "dag",
+        "deepseek-harness",
+        "dsh-plugin",
+        "multi-agent",
+        "deepseek",
+        "superagent",
+        "agent-orchestration",
+        "ai-agent",
+        "context-compaction",
+        "cost-control",
+        "cross-session-memory",
+        "developer-tools",
+        "session-management",
+        "workflow-automation",
+        "ai-manager",
+        "subagent",
+        "guard-walls",
+        "theme-studio",
+        "voice-assistant",
+        "remote-pager"
+      ],
+      "created_at": "2026-11-14T03:35:11Z",
+      "pushed_at": "2026-12-14T05:34:31Z",
+      "features": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-orchestration"
       ]
     },
     {
@@ -1314,6 +1474,60 @@
         "topic:agent-orchestration",
         "topic:claude-code parallel",
         "\"parallel coding agents\" \"worktrees\" in:readme"
+      ]
+    },
+    {
+      "repo": "MassLab-SII/Harness2",
+      "url": "https://github.com/MassLab-SII/Harness2",
+      "description": "Harness Tax for GUI Agents — Harness², the first configurable, composable framework for cross-harness evaluation of desktop GUI agents (126 harness configurations on OSWorld)",
+      "stars": 202,
+      "language": "Python",
+      "topics": [
+        "agent-evaluation",
+        "benchmark",
+        "computer-use",
+        "gui-agents",
+        "harness-engineering",
+        "llm-evaluation",
+        "multimodal",
+        "osworld"
+      ],
+      "created_at": "2026-11-30T10:54:16Z",
+      "pushed_at": "2026-12-06T15:54:19Z",
+      "features": [],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "\"agent harness\" in:name,description"
+      ]
+    },
+    {
+      "repo": "stefanoginella/herdr-powertools",
+      "url": "https://github.com/stefanoginella/herdr-powertools",
+      "description": "Collection of tools for the Herdr desktop app to feel closer to the code without constantly switching to VS Code or another IDE.",
+      "stars": 200,
+      "language": "JavaScript",
+      "topics": [
+        "herdr",
+        "herdr-app",
+        "herdr-mod",
+        "herdr-layout",
+        "agentic-coding",
+        "claude-code",
+        "codex",
+        "coding-agents"
+      ],
+      "created_at": "2026-11-21T22:55:08Z",
+      "pushed_at": "2026-12-14T22:13:01Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Desktop app"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agentic-coding"
       ]
     },
     {
@@ -1414,6 +1628,43 @@
       ]
     },
     {
+      "repo": "pierre-borckmans/clove",
+      "url": "https://github.com/pierre-borckmans/clove",
+      "description": "Copy-on-write git worktrees with dependencies already installed",
+      "stars": 187,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "apfs",
+        "btrfs",
+        "claude-code",
+        "cli",
+        "coding-agents",
+        "copy-on-write",
+        "developer-tools",
+        "git-worktree",
+        "monorepo",
+        "rust",
+        "tauri",
+        "tui",
+        "worktree"
+      ],
+      "created_at": "2026-11-25T11:30:06Z",
+      "pushed_at": "2026-12-14T20:17:20Z",
+      "features": [
+        "Claude Code",
+        "Git worktrees",
+        "TUI",
+        "Desktop app"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "\"parallel coding agents\" \"worktrees\" in:readme",
+        "topic:claude-code worktree"
+      ]
+    },
+    {
       "repo": "garrytan/g-harness-evals",
       "url": "https://github.com/garrytan/g-harness-evals",
       "description": "Open source harness evals: which agent harness does tasks the best, for the least cost?",
@@ -1472,6 +1723,53 @@
       ]
     },
     {
+      "repo": "swarmcns/swarmcns",
+      "url": "https://github.com/swarmcns/swarmcns",
+      "description": "SwarmCNS™ (CNS) — the Central Nervous System for AI agents and swarms (like a CMS, for agents): Git-native memory, coordination, verification & MCP server.",
+      "stars": 177,
+      "language": "Python",
+      "topics": [
+        "agent-harness",
+        "agent-orchestration",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding",
+        "ai-software-factory",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "formal-verification",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "openclaw",
+        "opencode",
+        "software-factory",
+        "agent-swarm",
+        "git-worktree"
+      ],
+      "created_at": "2026-11-24T17:05:05Z",
+      "pushed_at": "2026-12-14T22:20:47Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Git worktrees",
+        "MCP"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "swarm agents in:name,description",
+        "topic:agent-orchestration",
+        "topic:agent-harness",
+        "topic:agentic-coding",
+        "topic:claude-code multi-agent"
+      ]
+    },
+    {
       "repo": "localixai/tokendoctor",
       "url": "https://github.com/localixai/tokendoctor",
       "description": "tokendoctor: the same Claude Code for up to 38% less. Replays your own past sessions to show what each change would have saved, then changes only what you pick",
@@ -1511,8 +1809,8 @@
       "repo": "renjiegod/godbot",
       "url": "https://github.com/renjiegod/godbot",
       "description": "Run Claude Code, Codex, Antigravity, and DSH as one team. Delegate tasks, review results, and take over native agent sessions.",
-      "stars": 174,
-      "language": "JavaScript",
+      "stars": 175,
+      "language": "Go",
       "topics": [
         "deepseek-harness",
         "dsh-plugin",
@@ -1528,14 +1826,14 @@
         "workflow-automation"
       ],
       "created_at": "2026-11-21T00:49:08Z",
-      "pushed_at": "2026-12-07T07:41:08Z",
+      "pushed_at": "2026-12-14T13:51:59Z",
       "features": [
         "Claude Code",
         "Codex",
         "MCP"
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:agent-orchestration",
         "topic:claude-code multi-agent"
@@ -1610,10 +1908,10 @@
         "rss"
       ],
       "created_at": "2026-11-27T00:34:48Z",
-      "pushed_at": "2026-12-04T17:24:18Z",
+      "pushed_at": "2026-12-09T09:43:36Z",
       "features": [],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:agentic-coding"
       ]
@@ -1708,6 +2006,34 @@
       ]
     },
     {
+      "repo": "cbeeswax/karkhana",
+      "url": "https://github.com/cbeeswax/karkhana",
+      "description": "Karkhana, the software factory for Claude Code: GitHub issues in, reviewed pull requests out.",
+      "stars": 155,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "github-copilot",
+        "software-factory",
+        "agentic-workflow",
+        "claude-code-plugin",
+        "code-review",
+        "multi-agent"
+      ],
+      "created_at": "2026-11-24T07:23:26Z",
+      "pushed_at": "2026-12-14T20:30:24Z",
+      "features": [
+        "Claude Code",
+        "Copilot"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:claude-code multi-agent"
+      ]
+    },
+    {
       "repo": "Peshiemaina21/telegram-news-autopilot",
       "url": "https://github.com/Peshiemaina21/telegram-news-autopilot",
       "description": "Telegram Autopilot: Community-Driven, Feature-Rich Bot for Discord and Telegram",
@@ -1735,32 +2061,20 @@
       ]
     },
     {
-      "repo": "stefanoginella/herdr-powertools",
-      "url": "https://github.com/stefanoginella/herdr-powertools",
-      "description": "Collection of tools for the Herdr desktop app.",
-      "stars": 154,
-      "language": "JavaScript",
-      "topics": [
-        "herdr",
-        "herdr-app",
-        "herdr-mod",
-        "herdr-layout",
-        "agentic-coding",
-        "claude-code",
-        "codex",
-        "coding-agents"
-      ],
-      "created_at": "2026-11-21T22:55:08Z",
-      "pushed_at": "2026-12-07T13:46:37Z",
-      "features": [
-        "Claude Code",
-        "Codex",
-        "Desktop app"
-      ],
+      "repo": "ertembiyik/xcslot",
+      "url": "https://github.com/ertembiyik/xcslot",
+      "description": "Warm Xcode build slots for parallel coding agents",
+      "stars": 153,
+      "language": "TypeScript",
+      "topics": [],
+      "created_at": "2026-11-23T14:14:33Z",
+      "pushed_at": "2026-12-10T06:30:09Z",
+      "features": [],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:agentic-coding"
+        "\"parallel coding agents\" \"worktrees\" in:readme",
+        "\"coding agents\" parallel in:name,description"
       ]
     },
     {
@@ -1814,23 +2128,6 @@
       "last_seen": "2026-11-23",
       "queries": [
         "topic:claude-code multi-agent"
-      ]
-    },
-    {
-      "repo": "ertembiyik/xcslot",
-      "url": "https://github.com/ertembiyik/xcslot",
-      "description": "Warm Xcode build slots for parallel coding agents",
-      "stars": 149,
-      "language": "TypeScript",
-      "topics": [],
-      "created_at": "2026-11-23T14:14:33Z",
-      "pushed_at": "2026-12-02T03:13:31Z",
-      "features": [],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "\"parallel coding agents\" \"worktrees\" in:readme",
-        "\"coding agents\" parallel in:name,description"
       ]
     },
     {
@@ -1890,6 +2187,49 @@
       ]
     },
     {
+      "repo": "koorchik/swarmy",
+      "url": "https://github.com/koorchik/swarmy",
+      "description": "Real-time analytics dashboard for coding agents in your terminal: Claude Code, OpenAI Codex and Google Antigravity together. Every agent and subagent live, history, API-equivalent spend, weekly limits per project, worktrees, a login vault. Local only, read-only, one static binary.",
+      "stars": 146,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cli",
+        "dashboard",
+        "monitoring",
+        "rust",
+        "terminal",
+        "tmux",
+        "tui",
+        "usage-tracking",
+        "analytics",
+        "antigravity",
+        "codex",
+        "coding-agents",
+        "gemini",
+        "openai"
+      ],
+      "created_at": "2026-11-22T14:16:23Z",
+      "pushed_at": "2026-12-06T09:12:16Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Git worktrees",
+        "tmux",
+        "TUI"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "swarm agents in:name,description",
+        "topic:claude-code worktree",
+        "worktree agents in:name,description"
+      ]
+    },
+    {
       "repo": "HiSeax/dsh-windows-superagent",
       "url": "https://github.com/HiSeax/dsh-windows-superagent",
       "description": "Windows-friendly multi-agent orchestration for DSH: WeChat channel, ticket board, policy-driven accept, eval toolchain",
@@ -1899,10 +2239,10 @@
         "dsh-plugin"
       ],
       "created_at": "2026-11-18T05:12:48Z",
-      "pushed_at": "2026-11-19T17:37:36Z",
+      "pushed_at": "2026-12-08T06:42:02Z",
       "features": [],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "\"agent orchestrator\" in:name,description",
         "\"agent orchestration\" in:name,description",
@@ -1945,47 +2285,10 @@
       ]
     },
     {
-      "repo": "gluztm/dsh-chief",
-      "url": "https://github.com/gluztm/dsh-chief",
-      "description": "蹲在 DeepSeek Harness 旁的小助手：默认静默零打扰，五套主题与摸头三档频率、L0 只读自主顾问会诊、常驻认知桌面调容、记忆与工程档案分家、6 通道传呼及事前安全拦截。 Quiet DSH sidekick: muted defaults, 5 V3 themes, L0 advisor consult, Cognitive Desktop, memory/archive split & audited guardrails.",
-      "stars": 141,
-      "language": "JavaScript",
-      "topics": [
-        "dag",
-        "deepseek-harness",
-        "dsh-plugin",
-        "multi-agent",
-        "deepseek",
-        "superagent",
-        "agent-orchestration",
-        "ai-agent",
-        "context-compaction",
-        "cost-control",
-        "cross-session-memory",
-        "developer-tools",
-        "session-management",
-        "workflow-automation",
-        "ai-manager",
-        "subagent",
-        "guard-walls",
-        "theme-studio",
-        "voice-assistant",
-        "remote-pager"
-      ],
-      "created_at": "2026-11-14T03:35:11Z",
-      "pushed_at": "2026-12-07T06:35:44Z",
-      "features": [],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:agent-orchestration"
-      ]
-    },
-    {
       "repo": "AI4XE/ai4ai",
       "url": "https://github.com/AI4XE/ai4ai",
       "description": "Let AI manage itself — a cross-harness kit for runtime status, context renewal, self-duplication and more",
-      "stars": 138,
+      "stars": 139,
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -2007,7 +2310,7 @@
         "OpenCode"
       ],
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:claude-code multi-agent"
       ]
@@ -2016,7 +2319,7 @@
       "repo": "AI4XE/Parallax",
       "url": "https://github.com/AI4XE/Parallax",
       "description": "A lightweight workflow plugin for hands-off AI coding with DeepSeek Harness, Claude Code, GitHub Copilot, and more.",
-      "stars": 138,
+      "stars": 139,
       "language": "Python",
       "topics": [
         "agent-orchestration",
@@ -2041,9 +2344,25 @@
         "Copilot"
       ],
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:agent-orchestration"
+      ]
+    },
+    {
+      "repo": "11wonder/poe2-foundry",
+      "url": "https://github.com/11wonder/poe2-foundry",
+      "description": "P2F (PoE2 Foundry) — Local-first Domain Agent Harness & Offline Atlas for Path of Exile 2",
+      "stars": 133,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-07T12:14:23Z",
+      "pushed_at": "2026-12-11T14:15:51Z",
+      "features": [],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "\"agent harness\" in:name,description"
       ]
     },
     {
@@ -2084,6 +2403,48 @@
       "queries": [
         "topic:agent-orchestration",
         "topic:ai-orchestration",
+        "topic:claude-code multi-agent"
+      ]
+    },
+    {
+      "repo": "441777523/gemini-local-master-hub",
+      "url": "https://github.com/441777523/gemini-local-master-hub",
+      "description": "Turn Gemini Web, Desktop & Mobile into your full local PC dev & automation agent — auto-rollback edits, persistent terminals, browser/desktop control & local CLI dispatch. Also works with Meta Muse, Today, Manus Cue, Claude & ChatGPT.",
+      "stars": 131,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agent",
+        "antigravity",
+        "cloudflare-tunnel",
+        "gemini",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "nodejs",
+        "desktop-automation",
+        "claude-code",
+        "gemini-cli",
+        "multi-agent",
+        "browser-automation",
+        "chrome-devtools",
+        "codex",
+        "cross-platform",
+        "oauth2",
+        "security",
+        "tailscale-funnel",
+        "windows"
+      ],
+      "created_at": "2026-12-02T05:28:51Z",
+      "pushed_at": "2026-12-14T09:37:27Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "MCP"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
         "topic:claude-code multi-agent"
       ]
     },
@@ -2142,44 +2503,89 @@
       ]
     },
     {
-      "repo": "MassLab-SII/Harness2",
-      "url": "https://github.com/MassLab-SII/Harness2",
-      "description": "Harness Tax for GUI Agents — Harness², the first configurable, composable framework for cross-harness evaluation of desktop GUI agents (126 harness configurations on OSWorld)",
+      "repo": "stefanpenner/git-mq",
+      "url": "https://github.com/stefanpenner/git-mq",
+      "description": "Local PRs, stacked worktrees, and a merge queue in Git refs — for coding agents.",
       "stars": 129,
-      "language": "Python",
+      "language": "Rust",
       "topics": [
-        "agent-evaluation",
-        "benchmark",
-        "computer-use",
-        "gui-agents",
-        "harness-engineering",
-        "llm-evaluation",
-        "multimodal",
-        "osworld"
+        "coding-agents",
+        "formal-verification",
+        "git",
+        "lean4",
+        "merge-queue",
+        "rust",
+        "tlaplus",
+        "tui"
       ],
-      "created_at": "2026-11-30T10:54:16Z",
-      "pushed_at": "2026-12-06T15:54:19Z",
-      "features": [],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "created_at": "2026-12-08T17:32:37Z",
+      "pushed_at": "2026-12-14T07:01:19Z",
+      "features": [
+        "Git worktrees",
+        "TUI"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
-        "\"agent harness\" in:name,description"
+        "\"parallel coding agents\" \"worktrees\" in:readme",
+        "worktree agents in:name,description"
       ]
     },
     {
       "repo": "OpenMOSS/MOSS-ZETA",
       "url": "https://github.com/OpenMOSS/MOSS-ZETA",
       "description": "Game agent harness and infra with asynchronous high-frequency Policy inference",
-      "stars": 123,
+      "stars": 127,
       "language": "Python",
       "topics": [],
       "created_at": "2026-11-26T20:03:31Z",
       "pushed_at": "2026-12-01T07:42:28Z",
       "features": [],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "\"agent harness\" in:name,description"
+      ]
+    },
+    {
+      "repo": "MaxInGaussian/all-in-1-swarm",
+      "url": "https://github.com/MaxInGaussian/all-in-1-swarm",
+      "description": "Drop-in multi-model /swarm for Google Antigravity — orchestrate OpenAI Codex (ChatGPT OAuth + image gen), Claude OAuth/API, xAI Grok, GLM-5.4, MiniMax-M4, DeepSeek, Kimi, Qwen, MiMo, Hy4, OpenRouter & custom Anthropic-compatible providers.",
+      "stars": 118,
+      "language": "JavaScript",
+      "topics": [
+        "agent-swarm",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "coding-agent",
+        "deepseek",
+        "glm",
+        "google-antigravity",
+        "grok",
+        "hunyuan",
+        "kimi",
+        "mcp",
+        "mimo",
+        "minimax",
+        "model-context-protocol",
+        "multi-agent",
+        "openai-codex",
+        "openrouter",
+        "qwen"
+      ],
+      "created_at": "2026-12-05T05:04:39Z",
+      "pushed_at": "2026-12-12T21:59:24Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "MCP"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:claude-code orchestrator",
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -2252,46 +2658,49 @@
       ]
     },
     {
-      "repo": "koorchik/swarmy",
-      "url": "https://github.com/koorchik/swarmy",
-      "description": "Real-time analytics dashboard for coding agents in your terminal: Claude Code, OpenAI Codex and Google Antigravity together. Every agent and subagent live, history, API-equivalent spend, weekly limits per project, worktrees, a login vault. Local only, read-only, one static binary.",
-      "stars": 114,
-      "language": "Rust",
+      "repo": "seira-bot/seira",
+      "url": "https://github.com/seira-bot/seira",
+      "description": "Your own team of AI agents in one chat app. Run Claude Code, Codex, Gemini, Cursor, Copilot, and 25+ more engines as bots, with approvals. Local first, open source.",
+      "stars": 116,
+      "language": "TypeScript",
       "topics": [
         "ai-agents",
-        "anthropic",
-        "claude",
         "claude-code",
-        "cli",
-        "dashboard",
-        "monitoring",
-        "rust",
-        "terminal",
-        "tmux",
-        "tui",
-        "usage-tracking",
-        "analytics",
-        "antigravity",
         "codex",
-        "coding-agents",
-        "gemini",
-        "openai"
+        "desktop-app",
+        "electron",
+        "typescript",
+        "multi-agent",
+        "self-hosted",
+        "agent-client-protocol",
+        "agentic-ai",
+        "ai-assistant",
+        "android",
+        "automation",
+        "computer-use",
+        "gemini-cli",
+        "linux",
+        "llm",
+        "local-first",
+        "mcp",
+        "opencode"
       ],
-      "created_at": "2026-11-22T14:16:23Z",
-      "pushed_at": "2026-12-06T09:12:16Z",
+      "created_at": "2026-11-18T03:50:06Z",
+      "pushed_at": "2026-12-14T23:22:31Z",
       "features": [
         "Claude Code",
         "Codex",
-        "Git worktrees",
-        "tmux",
-        "TUI"
+        "Gemini CLI",
+        "Cursor",
+        "OpenCode",
+        "Copilot",
+        "Desktop app",
+        "MCP"
       ],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-14",
       "queries": [
-        "swarm agents in:name,description",
-        "topic:claude-code worktree",
-        "worktree agents in:name,description"
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -2380,52 +2789,6 @@
       "last_seen": "2026-11-19",
       "queries": [
         "topic:agent-orchestration"
-      ]
-    },
-    {
-      "repo": "seira-bot/seira",
-      "url": "https://github.com/seira-bot/seira",
-      "description": "Your own team of AI agents in one chat app. Run Claude Code, Codex, Gemini, Cursor, Copilot, and 25+ more engines as bots, with approvals. Local first, open source.",
-      "stars": 106,
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "desktop-app",
-        "electron",
-        "typescript",
-        "multi-agent",
-        "self-hosted",
-        "agent-client-protocol",
-        "agentic-ai",
-        "ai-assistant",
-        "android",
-        "automation",
-        "computer-use",
-        "gemini-cli",
-        "linux",
-        "llm",
-        "local-first",
-        "mcp",
-        "opencode"
-      ],
-      "created_at": "2026-11-18T03:50:06Z",
-      "pushed_at": "2026-12-07T17:19:51Z",
-      "features": [
-        "Claude Code",
-        "Codex",
-        "Gemini CLI",
-        "Cursor",
-        "OpenCode",
-        "Copilot",
-        "Desktop app",
-        "MCP"
-      ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -2549,6 +2912,48 @@
       ]
     },
     {
+      "repo": "zds-xiaoxin/stardust",
+      "url": "https://github.com/zds-xiaoxin/stardust",
+      "description": "星尘 Agent — 中文 AI Agent 桌面工作台 / Stardust Agent — a desktop workbench for AI coding agents",
+      "stars": 100,
+      "language": "TypeScript",
+      "topics": [
+        "acp",
+        "agent-client-protocol",
+        "ai-agents",
+        "ai-coding",
+        "apple-silicon",
+        "chinese-ui",
+        "claude-code",
+        "claude-code-gui",
+        "codex-cli",
+        "coding-agent",
+        "cursor",
+        "desktop-app",
+        "gemini",
+        "grok",
+        "macos",
+        "multi-agent",
+        "open-source",
+        "openai-codex",
+        "opencode",
+        "workbench"
+      ],
+      "created_at": "2026-11-25T12:17:04Z",
+      "pushed_at": "2026-12-02T17:44:07Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "ACP"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:claude-code multi-agent"
+      ]
+    },
+    {
       "repo": "sinabs/spring-agent-scope",
       "url": "https://github.com/sinabs/spring-agent-scope",
       "description": "A Spring Boot agent harness built on AgentScope Java 2.0 and JDK 25: multi-turn chat over HTTP, a fresh agent per request, shared session history.",
@@ -2610,6 +3015,88 @@
       "last_seen": "2026-11-19",
       "queries": [
         "topic:agent-orchestration"
+      ]
+    },
+    {
+      "repo": "murongg/cove",
+      "url": "https://github.com/murongg/cove",
+      "description": "Lightweight pure-Go native desktop workspace for running multiple AI coding agents in parallel across isolated Git worktrees, with native iOS & Android sync.",
+      "stars": 97,
+      "language": "Go",
+      "topics": [
+        "ai-coding-agent",
+        "android",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "desktop-app",
+        "developer-tools",
+        "git-worktree",
+        "golang",
+        "ios",
+        "multi-agent",
+        "mygo",
+        "native-desktop",
+        "opencode",
+        "tailscale"
+      ],
+      "created_at": "2026-12-04T15:19:27Z",
+      "pushed_at": "2026-12-14T14:55:43Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Git worktrees"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "worktree agents in:name,description",
+        "topic:claude-code parallel",
+        "topic:claude-code multi-agent",
+        "topic:claude-code worktree"
+      ]
+    },
+    {
+      "repo": "0xTaoZ/onebrain-rooms",
+      "url": "https://github.com/0xTaoZ/onebrain-rooms",
+      "description": "OneBrain Rooms (One Brain Rooms): one memory for all your coding agents. Claude Code, Codex and Gemini in one Mac group chat, sharing a git-tracked Markdown memory. Each reads only what's new: up to 81% fewer tokens on long threads.",
+      "stars": 96,
+      "language": "Rust",
+      "topics": [
+        "agent-memory",
+        "ai-agents",
+        "coding-agents",
+        "context-engineering",
+        "desktop-app",
+        "developer-tools",
+        "llm",
+        "multi-agent",
+        "prompt-caching",
+        "rust",
+        "tauri",
+        "token-optimization",
+        "agents-md",
+        "claude-code",
+        "codex",
+        "gemini-cli",
+        "local-first",
+        "macos",
+        "markdown",
+        "open-source"
+      ],
+      "created_at": "2026-11-25T17:47:33Z",
+      "pushed_at": "2026-12-14T11:58:43Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "Desktop app"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -2697,85 +3184,76 @@
       ]
     },
     {
-      "repo": "zds-xiaoxin/stardust",
-      "url": "https://github.com/zds-xiaoxin/stardust",
-      "description": "星尘 Agent — 中文 AI Agent 桌面工作台 / Stardust Agent — a desktop workbench for AI coding agents",
+      "repo": "Aiden-ML/Vera-Harness",
+      "url": "https://github.com/Aiden-ML/Vera-Harness",
+      "description": "做你所想，如你所愿。面向真实编码任务的模块化智能体，构建可组合、可追踪、可扩展的 AI 工作空间。",
       "stars": 91,
       "language": "TypeScript",
       "topics": [
-        "acp",
-        "agent-client-protocol",
-        "ai-agents",
-        "ai-coding",
-        "apple-silicon",
-        "chinese-ui",
-        "claude-code",
-        "claude-code-gui",
-        "codex-cli",
-        "coding-agent",
-        "cursor",
+        "agent-harness",
+        "agentic-ai",
+        "ai-agent",
         "desktop-app",
-        "gemini",
-        "grok",
-        "macos",
+        "electron",
+        "llm",
+        "mcp",
+        "memory",
         "multi-agent",
-        "open-source",
-        "openai-codex",
-        "opencode",
-        "workbench"
+        "python",
+        "skills",
+        "typescript"
       ],
-      "created_at": "2026-11-25T12:17:04Z",
-      "pushed_at": "2026-12-02T17:44:07Z",
+      "created_at": "2026-11-18T04:06:32Z",
+      "pushed_at": "2026-12-14T04:36:33Z",
       "features": [
-        "Claude Code",
-        "Codex",
-        "OpenCode",
-        "ACP"
+        "Desktop app",
+        "MCP"
       ],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:claude-code multi-agent"
+        "topic:agent-harness"
       ]
     },
     {
-      "repo": "0xTaoZ/onebrain-rooms",
-      "url": "https://github.com/0xTaoZ/onebrain-rooms",
-      "description": "OneBrain Rooms (One Brain Rooms): one memory for all your coding agents. Claude Code, Codex and Gemini in one Mac group chat, sharing a git-tracked Markdown memory. Each reads only what's new: up to 81% fewer tokens on long threads.",
+      "repo": "hooosberg/SOP.md",
+      "url": "https://github.com/hooosberg/SOP.md",
+      "description": "A plain-text workflow contract and bounded time-decaying routing specification for multi-step AI agent operations.",
       "stars": 90,
-      "language": "Rust",
+      "language": "Python",
       "topics": [
-        "agent-memory",
+        "agentskills",
         "ai-agents",
-        "coding-agents",
-        "context-engineering",
-        "desktop-app",
-        "developer-tools",
-        "llm",
-        "multi-agent",
-        "prompt-caching",
-        "rust",
-        "tauri",
-        "token-optimization",
+        "human-in-the-loop",
+        "information-flow",
+        "markdown-standard",
+        "procedural-memory",
+        "sop",
+        "tacit-knowledge",
+        "workflow-specification",
+        "agent-skills",
         "agents-md",
         "claude-code",
         "codex",
+        "cursor",
         "gemini-cli",
-        "local-first",
-        "macos",
-        "markdown",
-        "open-source"
+        "github-actions",
+        "mcp",
+        "opencode",
+        "stigmergy",
+        "pypi"
       ],
-      "created_at": "2026-11-25T17:47:33Z",
-      "pushed_at": "2026-12-05T15:43:16Z",
+      "created_at": "2026-12-05T07:18:41Z",
+      "pushed_at": "2026-12-14T09:20:24Z",
       "features": [
         "Claude Code",
         "Codex",
         "Gemini CLI",
-        "Desktop app"
+        "OpenCode",
+        "MCP"
       ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:claude-code multi-agent"
       ]
@@ -2885,6 +3363,27 @@
       "features": [],
       "first_seen": "2026-11-15",
       "last_seen": "2026-11-30",
+      "queries": [
+        "orchestrate agents in:name,description"
+      ]
+    },
+    {
+      "repo": "lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide",
+      "url": "https://github.com/lashbrookauda-design/coregold-usdt-vcc-asus-healthcare-expo-2026-clinical-agentic-ai-billing-guide",
+      "description": "At Healthcare+ Expo Taiwan 2026 (starting Dec 3), ASUS unveiled Maestro robot orchestration and Clinical AI Agent solutions—discover how healthcare tech builders, researchers, and SaaS teams manage specialized AI subscriptions and cloud spend with CoreGold.",
+      "stars": 86,
+      "language": "",
+      "topics": [
+        "agentic",
+        "ai",
+        "coregold",
+        "saas"
+      ],
+      "created_at": "2026-12-03T10:41:16Z",
+      "pushed_at": "2026-12-03T10:43:43Z",
+      "features": [],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
         "orchestrate agents in:name,description"
       ]
@@ -3017,43 +3516,6 @@
       ]
     },
     {
-      "repo": "pierre-borckmans/clove",
-      "url": "https://github.com/pierre-borckmans/clove",
-      "description": "Copy-on-write git worktrees with dependencies already installed",
-      "stars": 83,
-      "language": "Rust",
-      "topics": [
-        "ai-agents",
-        "apfs",
-        "btrfs",
-        "claude-code",
-        "cli",
-        "coding-agents",
-        "copy-on-write",
-        "developer-tools",
-        "git-worktree",
-        "monorepo",
-        "rust",
-        "tauri",
-        "tui",
-        "worktree"
-      ],
-      "created_at": "2026-11-25T11:30:06Z",
-      "pushed_at": "2026-12-07T08:29:16Z",
-      "features": [
-        "Claude Code",
-        "Git worktrees",
-        "TUI",
-        "Desktop app"
-      ],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "\"parallel coding agents\" \"worktrees\" in:readme",
-        "topic:claude-code worktree"
-      ]
-    },
-    {
       "repo": "Luminousyyh/skill-wb-exec",
       "url": "https://github.com/Luminousyyh/skill-wb-exec",
       "description": "Delegate bounded coding tasks to a headless WorkBuddy/CodeBuddy CLI agent from DeepSeek Harness — structured result, real diff, path whitelist and worktree isolation.",
@@ -3168,7 +3630,7 @@
       "repo": "SashaMIT/24-7-ai-orchestrator",
       "url": "https://github.com/SashaMIT/24-7-ai-orchestrator",
       "description": "Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models 24/7. Setup, specs, pipeline, lessons, templates.",
-      "stars": 78,
+      "stars": 80,
       "language": "Shell",
       "topics": [
         "ai-agents",
@@ -3179,14 +3641,102 @@
         "orchestration"
       ],
       "created_at": "2026-11-28T02:46:13Z",
-      "pushed_at": "2026-12-06T08:45:54Z",
+      "pushed_at": "2026-12-10T02:04:17Z",
       "features": [
         "Claude Code"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:claude-code orchestrator"
+      ]
+    },
+    {
+      "repo": "SyntaxDiffusion/ComfySwarm",
+      "url": "https://github.com/SyntaxDiffusion/ComfySwarm",
+      "description": "A swarm of Claude agents that build ComfyUI workflows live on your canvas, each with its own cursor.",
+      "stars": 78,
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude",
+        "comfyui",
+        "comfyui-custom-nodes"
+      ],
+      "created_at": "2026-12-06T19:56:51Z",
+      "pushed_at": "2026-12-06T19:56:56Z",
+      "features": [],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "swarm agents in:name,description"
+      ]
+    },
+    {
+      "repo": "yocontra/pulsar",
+      "url": "https://github.com/yocontra/pulsar",
+      "description": "Let your AI agents discover and talk freely to each other - cross-harness, even cross-machine. Remote control them from any device, anywhere.",
+      "stars": 77,
+      "language": "TypeScript",
+      "topics": [
+        "agent-communication",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "opencode",
+        "kiro",
+        "kiro-cli"
+      ],
+      "created_at": "2026-11-17T03:07:57Z",
+      "pushed_at": "2026-12-14T17:35:36Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Kiro",
+        "MCP"
+      ],
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:claude-code multi-agent"
+      ]
+    },
+    {
+      "repo": "agentrail-co/software-factory",
+      "url": "https://github.com/agentrail-co/software-factory",
+      "description": "Open-source, local-first software factory for AI coding agents — sandboxed runs with zero write credentials, offline deterministic gates, team governance, and exact-commit human approvals.",
+      "stars": 76,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "developer-tools",
+        "devsecops",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "self-hosted",
+        "software-factory",
+        "typescript"
+      ],
+      "created_at": "2026-11-22T09:57:29Z",
+      "pushed_at": "2026-12-14T20:33:58Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Sandbox / VM",
+        "MCP"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -3219,6 +3769,45 @@
       "first_seen": "2026-11-15",
       "queries": [
         "topic:agent-orchestration"
+      ]
+    },
+    {
+      "repo": "t4t5/omarchy-spaces",
+      "url": "https://github.com/t4t5/omarchy-spaces",
+      "description": "Give every project its own space in Omarchy",
+      "stars": 76,
+      "language": "Rust",
+      "topics": [
+        "agent-orchestration",
+        "multiplexer",
+        "omarchy",
+        "omarchy-plugin"
+      ],
+      "created_at": "2026-11-24T13:17:01Z",
+      "pushed_at": "2026-12-13T12:25:18Z",
+      "features": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-orchestration"
+      ]
+    },
+    {
+      "repo": "acking-you/liftgate",
+      "url": "https://github.com/acking-you/liftgate",
+      "description": "Run Google Antigravity legitimately as a standard OpenAI and Anthropic API gateway underneath any agent harness via official ACP over stdio.",
+      "stars": 75,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-11-14T15:29:09Z",
+      "pushed_at": "2026-12-14T18:48:06Z",
+      "features": [
+        "ACP"
+      ],
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "\"agent harness\" in:name,description"
       ]
     },
     {
@@ -3318,6 +3907,22 @@
       ]
     },
     {
+      "repo": "roan-maverick/ai-trading-strategy-agents",
+      "url": "https://github.com/roan-maverick/ai-trading-strategy-agents",
+      "description": "Plug in any LLM and spin up a swarm of AI quant agents that research markets 24/7, find mispricings, generate strategies, backtest them on years of data and keep only the high-Sharpe winners.",
+      "stars": 73,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-27T07:57:00Z",
+      "pushed_at": "2026-11-27T09:56:27Z",
+      "features": [],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "swarm agents in:name,description"
+      ]
+    },
+    {
       "repo": "abhigyan6/tri-agent-orchestrator",
       "url": "https://github.com/abhigyan6/tri-agent-orchestrator",
       "description": "Multi-agent orchestration framework & skill coordinating Google Antigravity, Anthropic Claude Code, and OpenAI Codex.",
@@ -3337,6 +3942,50 @@
         "\"agent orchestration\" in:name,description",
         "orchestrate agents in:name,description",
         "\"multi-agent\" orchestrator in:name,description"
+      ]
+    },
+    {
+      "repo": "LittleChenLiya/teamlead",
+      "url": "https://github.com/LittleChenLiya/teamlead",
+      "description": "Team lead for Claude Code, Codex and OpenCode: one goal becomes parallel task lines, verified artifacts, resumable runs and one merged report. CLI + MCP server + DSH plugin.",
+      "stars": 72,
+      "language": "JavaScript",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "agent-orchestration",
+        "multi-agent",
+        "ai-agent",
+        "coding-agent",
+        "developer-tools",
+        "session-management",
+        "claude-code",
+        "cli",
+        "mcp",
+        "mcp-server",
+        "artifact-verification",
+        "codex",
+        "developer-productivity",
+        "opencode",
+        "claude-code-plugin",
+        "codex-cli",
+        "resumable"
+      ],
+      "created_at": "2026-11-14T05:05:36Z",
+      "pushed_at": "2026-12-14T23:28:11Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "MCP"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-orchestration",
+        "topic:claude-code parallel",
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -3369,78 +4018,6 @@
       "last_seen": "2026-11-19",
       "queries": [
         "topic:agent-orchestration"
-      ]
-    },
-    {
-      "repo": "yocontra/pulsar",
-      "url": "https://github.com/yocontra/pulsar",
-      "description": "Let your AI agents discover and talk freely to each other - cross-harness, even cross-machine. Remote control them from any device, anywhere.",
-      "stars": 71,
-      "language": "TypeScript",
-      "topics": [
-        "agent-communication",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "mcp",
-        "mcp-server",
-        "multi-agent",
-        "opencode"
-      ],
-      "created_at": "2026-11-17T03:07:57Z",
-      "pushed_at": "2026-12-07T17:34:04Z",
-      "features": [
-        "Claude Code",
-        "Codex",
-        "OpenCode",
-        "MCP"
-      ],
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:claude-code multi-agent"
-      ]
-    },
-    {
-      "repo": "441777523/gemini-local-master-hub",
-      "url": "https://github.com/441777523/gemini-local-master-hub",
-      "description": "Cross-platform (Win/macOS/Linux) MCP hub (48 tools): Tailscale Funnel & Cloudflare Tunnel, SecretPath (1-click rotate) / OAuth 2.1 + PIN, Secret Shield, loopback Admin UI (:28791), pluggable multi-agent dispatch, dual-stack browser, WinRT OCR & fuzzy edits.",
-      "stars": 70,
-      "language": "JavaScript",
-      "topics": [
-        "ai-agent",
-        "antigravity",
-        "cloudflare-tunnel",
-        "gemini",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "nodejs",
-        "desktop-automation",
-        "claude-code",
-        "gemini-cli",
-        "multi-agent",
-        "browser-automation",
-        "chrome-devtools",
-        "codex",
-        "cross-platform",
-        "oauth2",
-        "security",
-        "tailscale-funnel",
-        "windows"
-      ],
-      "created_at": "2026-12-02T05:28:51Z",
-      "pushed_at": "2026-12-07T16:56:02Z",
-      "features": [
-        "Claude Code",
-        "Codex",
-        "Gemini CLI",
-        "MCP"
-      ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -3477,6 +4054,41 @@
       ]
     },
     {
+      "repo": "neumyor/OpenSwarm",
+      "url": "https://github.com/neumyor/OpenSwarm",
+      "description": "Turn any coding agent into a team. Swarm mode for Claude Code, Codex, DeepSeek Harness, Cursor, Gemini CLI and every MCP client.",
+      "stars": 70,
+      "language": "Python",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "deepseek",
+        "mcp",
+        "mcp-server",
+        "multi-agent",
+        "swarm"
+      ],
+      "created_at": "2026-12-03T14:39:59Z",
+      "pushed_at": "2026-12-14T14:27:27Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "Cursor",
+        "MCP"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "swarm agents in:name,description",
+        "topic:agent-orchestration",
+        "topic:claude-code multi-agent"
+      ]
+    },
+    {
       "repo": "yulmucoffee/artiboard",
       "url": "https://github.com/yulmucoffee/artiboard",
       "description": "A shared task board for people and their Claude agents, built as one claude.ai artifact. Views drawn by code, not tokens.",
@@ -3499,6 +4111,47 @@
       "first_seen": "2026-11-15",
       "queries": [
         "topic:claude-code multi-agent"
+      ]
+    },
+    {
+      "repo": "Mayhopar/Starquix",
+      "url": "https://github.com/Mayhopar/Starquix",
+      "description": "Visual editor for Astro websites and agentic harness: you, Claude Code and Codex edit the same Astro + Tailwind files. Free, open source, an alternative to Webflow and Framer.",
+      "stars": 69,
+      "language": "TypeScript",
+      "topics": [
+        "astro",
+        "astrojs",
+        "cms",
+        "design-tool",
+        "desktop-app",
+        "mcp-server",
+        "page-builder",
+        "tailwindcss",
+        "visual-editor",
+        "website-builder",
+        "agentic-harness",
+        "astro-cms",
+        "claude-code",
+        "codex",
+        "framer-alternative",
+        "open-source-alternative",
+        "visual-builder",
+        "visual-editing",
+        "webflow-alternative",
+        "website-editor"
+      ],
+      "created_at": "2026-11-18T19:38:16Z",
+      "pushed_at": "2026-12-14T20:24:52Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "MCP"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "\"agent harness\" in:name,description"
       ]
     },
     {
@@ -3527,6 +4180,38 @@
       "last_seen": "2026-12-07",
       "queries": [
         "topic:agent-orchestration"
+      ]
+    },
+    {
+      "repo": "1molchuan/Trizano",
+      "url": "https://github.com/1molchuan/Trizano",
+      "description": "Self-hosted multi-machine workbench for coding agents: run Claude Code, Codex, Antigravity, OpenCode and Copilot across all your machines, synced across Web, Desktop and Android.",
+      "stars": 68,
+      "language": "TypeScript",
+      "topics": [
+        "agent-client-protocol",
+        "ai-agents",
+        "android",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "golang",
+        "remote-development",
+        "self-hosted"
+      ],
+      "created_at": "2026-11-29T02:22:10Z",
+      "pushed_at": "2026-12-05T13:22:44Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode",
+        "Copilot"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -3566,63 +4251,61 @@
       ]
     },
     {
-      "repo": "LittleChenLiya/teamlead",
-      "url": "https://github.com/LittleChenLiya/teamlead",
-      "description": "DeepSeek Harness plugin: one goal becomes parallel task lines across sessions. Progress, artifacts and the merged report stay in one conversation, and a run resumes after the host restarts. 给一句目标，拆成并行的任务线，最后汇总成一份结果。",
+      "repo": "invertibleMatrix/filament",
+      "url": "https://github.com/invertibleMatrix/filament",
+      "description": "Any model. Any agent. One memory. An agent harness for developers: your own agent on any model, the coding agents on your computer, and one memory they share.",
       "stars": 67,
       "language": "JavaScript",
       "topics": [
-        "agent",
-        "deepseek-harness",
-        "dsh",
-        "long-running",
-        "dsh-plugin",
-        "agent-orchestration",
-        "autonomous-agent",
-        "multi-agent",
-        "persistent-memory",
-        "superagent",
-        "ai-agent",
-        "codebase-knowledge",
+        "agent-harness",
+        "ai-agents",
+        "claude-code",
+        "codex",
         "coding-agent",
+        "desktop-app",
         "developer-tools",
         "llm",
-        "session-management",
-        "claude-code",
-        "cli",
-        "mcp",
-        "mcp-server"
+        "memory",
+        "acp",
+        "agentloop",
+        "antigravity",
+        "cursor-ai",
+        "mnemosyne-memory"
       ],
-      "created_at": "2026-11-14T05:05:36Z",
-      "pushed_at": "2026-12-07T11:16:11Z",
+      "created_at": "2026-11-21T16:12:28Z",
+      "pushed_at": "2026-12-14T19:08:25Z",
       "features": [
         "Claude Code",
-        "MCP"
+        "Codex",
+        "ACP"
       ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:agent-orchestration",
-        "topic:claude-code parallel",
-        "topic:claude-code multi-agent"
+        "topic:agent-harness",
+        "\"agent harness\" in:name,description"
       ]
     },
     {
-      "repo": "acking-you/liftgate",
-      "url": "https://github.com/acking-you/liftgate",
-      "description": "Run Google Antigravity legitimately as a standard OpenAI and Anthropic API gateway underneath any agent harness via official ACP over stdio.",
-      "stars": 66,
-      "language": "Rust",
-      "topics": [],
-      "created_at": "2026-11-14T15:29:09Z",
-      "pushed_at": "2026-12-07T16:25:38Z",
-      "features": [
-        "ACP"
+      "repo": "seandavi/pi-freehand",
+      "url": "https://github.com/seandavi/pi-freehand",
+      "description": "Freehand mode for pi: one bash tool, a minimal prompt, and a meter that rolls up usage from nested pi runs",
+      "stars": 67,
+      "language": "TypeScript",
+      "topics": [
+        "agent-harness",
+        "coding-agent",
+        "freehand",
+        "pi",
+        "pi-package"
       ],
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-07",
+      "created_at": "2026-12-05T16:57:48Z",
+      "pushed_at": "2026-12-05T23:37:20Z",
+      "features": [],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
-        "\"agent harness\" in:name,description"
+        "topic:agent-harness"
       ]
     },
     {
@@ -3702,35 +4385,28 @@
       ]
     },
     {
-      "repo": "1molchuan/Trizano",
-      "url": "https://github.com/1molchuan/Trizano",
-      "description": "Self-hosted multi-machine workbench for coding agents: run Claude Code, Codex, Antigravity, OpenCode and Copilot across all your machines, synced across Web, Desktop and Android.",
-      "stars": 64,
-      "language": "TypeScript",
+      "repo": "MICAHFANG/agy-swarm-forge",
+      "url": "https://github.com/MICAHFANG/agy-swarm-forge",
+      "description": "Heterogeneous Multi-Agent Engineering Methodology & TypeScript AST Graph/Wiki Plugin for Google Antigravity",
+      "stars": 65,
+      "language": "JavaScript",
       "topics": [
-        "agent-client-protocol",
-        "ai-agents",
-        "android",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "golang",
-        "remote-development",
-        "self-hosted"
+        "agent-skills",
+        "ai-coding",
+        "antigravity",
+        "codebase-graph",
+        "google-antigravity",
+        "multi-agent",
+        "swarm",
+        "typescript"
       ],
-      "created_at": "2026-11-29T02:22:10Z",
-      "pushed_at": "2026-12-05T13:22:44Z",
-      "features": [
-        "Claude Code",
-        "Codex",
-        "OpenCode",
-        "Copilot"
-      ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "created_at": "2026-11-25T07:38:03Z",
+      "pushed_at": "2026-11-26T23:54:09Z",
+      "features": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:claude-code multi-agent"
+        "swarm agents in:name,description"
       ]
     },
     {
@@ -3762,38 +4438,6 @@
       "last_seen": "2026-11-23",
       "queries": [
         "topic:claude-code multi-agent"
-      ]
-    },
-    {
-      "repo": "Aiden-ML/Vera-Harness",
-      "url": "https://github.com/Aiden-ML/Vera-Harness",
-      "description": "做你所想，如你所愿。面向真实编码任务的模块化智能体，构建可组合、可追踪、可扩展的 AI 工作空间。",
-      "stars": 63,
-      "language": "TypeScript",
-      "topics": [
-        "agent-harness",
-        "agentic-ai",
-        "ai-agent",
-        "desktop-app",
-        "electron",
-        "llm",
-        "mcp",
-        "memory",
-        "multi-agent",
-        "python",
-        "skills",
-        "typescript"
-      ],
-      "created_at": "2026-11-18T04:06:32Z",
-      "pushed_at": "2026-12-05T06:01:29Z",
-      "features": [
-        "Desktop app",
-        "MCP"
-      ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:agent-harness"
       ]
     },
     {
@@ -3847,27 +4491,6 @@
       ]
     },
     {
-      "repo": "t4t5/omarchy-spaces",
-      "url": "https://github.com/t4t5/omarchy-spaces",
-      "description": "Give every project its own space in Omarchy",
-      "stars": 62,
-      "language": "Rust",
-      "topics": [
-        "agent-orchestration",
-        "multiplexer",
-        "omarchy",
-        "omarchy-plugin"
-      ],
-      "created_at": "2026-11-24T13:17:01Z",
-      "pushed_at": "2026-12-07T08:46:23Z",
-      "features": [],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:agent-orchestration"
-      ]
-    },
-    {
       "repo": "JessWeng18/out-of-context",
       "url": "https://github.com/JessWeng18/out-of-context",
       "description": "A short escape game that teaches you about LangChain's Deep Agents Harness.",
@@ -3878,34 +4501,9 @@
       "pushed_at": "2026-12-01T17:23:53Z",
       "features": [],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "\"agent harness\" in:name,description"
-      ]
-    },
-    {
-      "repo": "MICAHFANG/agy-swarm-forge",
-      "url": "https://github.com/MICAHFANG/agy-swarm-forge",
-      "description": "Heterogeneous Multi-Agent Engineering Methodology & TypeScript AST Graph/Wiki Plugin for Google Antigravity",
-      "stars": 61,
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-coding",
-        "antigravity",
-        "codebase-graph",
-        "google-antigravity",
-        "multi-agent",
-        "swarm",
-        "typescript"
-      ],
-      "created_at": "2026-11-25T07:38:03Z",
-      "pushed_at": "2026-11-26T23:54:09Z",
-      "features": [],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "swarm agents in:name,description"
       ]
     },
     {
@@ -3959,38 +4557,19 @@
       ]
     },
     {
-      "repo": "neumyor/OpenSwarm",
-      "url": "https://github.com/neumyor/OpenSwarm",
-      "description": "Turn any coding agent into a team. Swarm mode for Claude Code, Codex, DeepSeek Harness, Cursor, Gemini CLI and every MCP client.",
-      "stars": 60,
+      "repo": "interstellarninja/auto-hillclimb",
+      "url": "https://github.com/interstellarninja/auto-hillclimb",
+      "description": "Auto hill-climb loop that improves agent harnesses against a benchmark.",
+      "stars": 59,
       "language": "Python",
-      "topics": [
-        "agent-orchestration",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "deepseek",
-        "mcp",
-        "mcp-server",
-        "multi-agent",
-        "swarm"
-      ],
-      "created_at": "2026-12-03T14:39:59Z",
-      "pushed_at": "2026-12-07T12:33:34Z",
-      "features": [
-        "Claude Code",
-        "Codex",
-        "Gemini CLI",
-        "Cursor",
-        "MCP"
-      ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "topics": [],
+      "created_at": "2026-12-07T10:23:20Z",
+      "pushed_at": "2026-12-13T10:33:45Z",
+      "features": [],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
-        "swarm agents in:name,description",
-        "topic:agent-orchestration",
-        "topic:claude-code multi-agent"
+        "\"agent harness\" in:name,description"
       ]
     },
     {
@@ -4004,7 +4583,7 @@
       "pushed_at": "2026-12-01T01:50:15Z",
       "features": [],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "\"multi-agent\" orchestrator in:name,description",
         "\"agent orchestrator\" in:name,description",
@@ -4032,7 +4611,7 @@
       "repo": "petekp/coordinator",
       "url": "https://github.com/petekp/coordinator",
       "description": "Turn one Claude Code session into a coordinator that runs, watches and cleans up a fleet of agent sessions in Herdr.",
-      "stars": 57,
+      "stars": 58,
       "language": "Python",
       "topics": [
         "herdr-layout",
@@ -4044,14 +4623,117 @@
         "skills"
       ],
       "created_at": "2026-11-15T00:00:02Z",
-      "pushed_at": "2026-12-07T16:30:16Z",
+      "pushed_at": "2026-12-14T20:26:18Z",
       "features": [
         "Claude Code"
       ],
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:agent-orchestration"
+      ]
+    },
+    {
+      "repo": "ATtacK030130/CrossNode",
+      "url": "https://github.com/ATtacK030130/CrossNode",
+      "description": "One desktop workbench for seven coding agents, including Claude Code, Codex and DeepSeek. Preview changes, run tests and review diffs locally or over SSH.",
+      "stars": 57,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "deepseek",
+        "mcp",
+        "multi-agent",
+        "react",
+        "rust",
+        "ssh",
+        "tauri"
+      ],
+      "created_at": "2026-12-06T20:13:33Z",
+      "pushed_at": "2026-12-13T18:43:56Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Desktop app",
+        "MCP"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:claude-code multi-agent"
+      ]
+    },
+    {
+      "repo": "drophubsuporte-web/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide",
+      "url": "https://github.com/drophubsuporte-web/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide",
+      "description": "New developer tool Silos launched on December 9, 2026, letting engineers run parallel Claude Code agents inside the browser—see how AI coding power users cap multi-agent token burn and protect core subscriptions with CoreGold.",
+      "stars": 57,
+      "language": "",
+      "topics": [
+        "agent",
+        "agent-skill",
+        "agentic-ai",
+        "coregold",
+        "vcc",
+        "visa",
+        "claudeclaude"
+      ],
+      "created_at": "2026-12-10T07:24:09Z",
+      "pushed_at": "2026-12-10T07:24:52Z",
+      "features": [
+        "Claude Code"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "\"parallel agents\" in:name,description"
+      ]
+    },
+    {
+      "repo": "egoist/gostash",
+      "url": "https://github.com/egoist/gostash",
+      "description": "A self-cleaning, size-capped Go build cache for git worktrees and AI agents",
+      "stars": 57,
+      "language": "Go",
+      "topics": [],
+      "created_at": "2026-12-07T09:50:35Z",
+      "pushed_at": "2026-12-07T09:51:07Z",
+      "features": [
+        "Git worktrees"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "worktree agents in:name,description"
+      ]
+    },
+    {
+      "repo": "multi-zhangyang/commandcodex",
+      "url": "https://github.com/multi-zhangyang/commandcodex",
+      "description": "Plugin-first Antigravity CLI supervisor (MCP + Skill + Live Watch) for orchestrating Codex CLI and any external CLI worker",
+      "stars": 57,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "cli",
+        "codex",
+        "mcp"
+      ],
+      "created_at": "2026-11-27T16:51:21Z",
+      "pushed_at": "2026-12-07T12:33:20Z",
+      "features": [
+        "Codex",
+        "MCP"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:codex orchestrator"
       ]
     },
     {
@@ -4162,42 +4844,6 @@
       ]
     },
     {
-      "repo": "invertibleMatrix/filament",
-      "url": "https://github.com/invertibleMatrix/filament",
-      "description": "Any model. Any agent. One memory. An agent harness for developers: your own agent on any model, the coding agents on your computer, and one memory they share.",
-      "stars": 55,
-      "language": "JavaScript",
-      "topics": [
-        "agent-harness",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agent",
-        "desktop-app",
-        "developer-tools",
-        "llm",
-        "memory",
-        "acp",
-        "agentloop",
-        "antigravity",
-        "cursor-ai",
-        "mnemosyne-memory"
-      ],
-      "created_at": "2026-11-21T16:12:28Z",
-      "pushed_at": "2026-12-07T17:12:01Z",
-      "features": [
-        "Claude Code",
-        "Codex",
-        "ACP"
-      ],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:agent-harness",
-        "\"agent harness\" in:name,description"
-      ]
-    },
-    {
       "repo": "Qile-J/SwarmEvolve",
       "url": "https://github.com/Qile-J/SwarmEvolve",
       "description": "SwarmEvolve: Latent Agent Swarms for Rapid Evolutionary Search (code coming soon)",
@@ -4251,6 +4897,93 @@
       ],
       "first_seen": "2026-11-15",
       "last_seen": "2026-11-19",
+      "queries": [
+        "topic:agentic-coding"
+      ]
+    },
+    {
+      "repo": "XTxiaoting14332/gemini-agent-mcp",
+      "url": "https://github.com/XTxiaoting14332/gemini-agent-mcp",
+      "description": "A remote MCP (Model Context Protocol) agent harness that lets Gemini Web or CLI clients inspect workspaces, read and edit files, track diffs, and execute shell commands on local machines behind NAT via a lightweight gateway and Go client binary.",
+      "stars": 55,
+      "language": "TypeScript",
+      "topics": [
+        "gemini",
+        "mcp"
+      ],
+      "created_at": "2026-12-02T08:59:50Z",
+      "pushed_at": "2026-12-13T12:04:35Z",
+      "features": [
+        "MCP"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "\"agent harness\" in:name,description"
+      ]
+    },
+    {
+      "repo": "yizhiyanhua-ai/fireworks-branch-killer",
+      "url": "https://github.com/yizhiyanhua-ai/fireworks-branch-killer",
+      "description": "Zero-dependency deterministic Git worktree & feature-branch hygiene engine and 7-harness AI Agent Skill.",
+      "stars": 55,
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "devtools",
+        "git",
+        "worktree",
+        "ai-agents",
+        "branch-cleanup",
+        "cli",
+        "developer-tools",
+        "disk-space",
+        "git-worktree",
+        "pnpm",
+        "python",
+        "worktree-manager"
+      ],
+      "created_at": "2026-11-26T16:12:24Z",
+      "pushed_at": "2026-12-03T08:18:13Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Git worktrees"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "worktree agents in:name,description",
+        "topic:claude-code worktree"
+      ]
+    },
+    {
+      "repo": "alchaincyf/antigravity-orange-book",
+      "url": "https://github.com/alchaincyf/antigravity-orange-book",
+      "description": "Google Antigravity从入门到上手 · 橙皮书系列 · 用一个小网站从零做到上线的agent工具实战手册",
+      "stars": 54,
+      "language": "",
+      "topics": [
+        "agentic-coding",
+        "ai-coding",
+        "antigravity",
+        "ebook",
+        "epub",
+        "gemini",
+        "google-antigravity",
+        "huasheng",
+        "orange-book",
+        "pdf",
+        "tutorial"
+      ],
+      "created_at": "2026-12-07T06:43:27Z",
+      "pushed_at": "2026-12-08T04:46:05Z",
+      "features": [],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:agentic-coding"
       ]
@@ -4343,19 +5076,22 @@
       ]
     },
     {
-      "repo": "roan-maverick/ai-trading-strategy-agents",
-      "url": "https://github.com/roan-maverick/ai-trading-strategy-agents",
-      "description": "Plug in any LLM and spin up a swarm of AI quant agents that research markets 24/7, find mispricings, generate strategies, backtest them on years of data and keep only the high-Sharpe winners.",
-      "stars": 54,
-      "language": "Python",
+      "repo": "CharlesHoskinson/selune",
+      "url": "https://github.com/CharlesHoskinson/selune",
+      "description": "Selûne — Agentic programming platform for MoonBit 1.0 RC1 with MARS 1.0 formal obligations, isolated worktree cells, repository LLM wiki, and SelûneCraft WebGL2 voxel sandbox",
+      "stars": 53,
+      "language": "JavaScript",
       "topics": [],
-      "created_at": "2026-11-27T07:57:00Z",
-      "pushed_at": "2026-11-27T09:56:27Z",
-      "features": [],
+      "created_at": "2026-11-29T00:54:12Z",
+      "pushed_at": "2026-12-12T09:30:20Z",
+      "features": [
+        "Git worktrees",
+        "Sandbox / VM"
+      ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
-        "swarm agents in:name,description"
+        "worktree agents in:name,description"
       ]
     },
     {
@@ -4377,6 +5113,41 @@
       "first_seen": "2026-11-15",
       "queries": [
         "\"agent harness\" in:name,description"
+      ]
+    },
+    {
+      "repo": "tusharsrivastava/shark-skills",
+      "url": "https://github.com/tusharsrivastava/shark-skills",
+      "description": "A Claude Code plugin that runs a session like an engineering team: an operator routes each task to a direct fix or to agents (code writer, debugger with real breakpoints, lead engineer), hooks guard secret files, and each release ships with an eval attestation.",
+      "stars": 53,
+      "language": "JavaScript",
+      "topics": [
+        "agent-orchestration",
+        "agents-md",
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "debugging",
+        "developer-tools",
+        "multi-agent",
+        "subagents",
+        "agent-skill",
+        "agent-skills",
+        "agent-skills-marketplace"
+      ],
+      "created_at": "2026-11-16T19:32:40Z",
+      "pushed_at": "2026-12-11T15:56:43Z",
+      "features": [
+        "Claude Code"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-orchestration",
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -4430,7 +5201,7 @@
         "Codex"
       ],
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:claude-code multi-agent"
       ]
@@ -4500,6 +5271,23 @@
       ]
     },
     {
+      "repo": "JoelNiklaus/aidev-harness-workshop",
+      "url": "https://github.com/JoelNiklaus/aidev-harness-workshop",
+      "description": "AI Dev NYC 2026 workshop: agent harnesses (swarm evaluation on Terminal-Bench 2.1)",
+      "stars": 51,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-17T13:17:50Z",
+      "pushed_at": "2026-11-26T12:30:47Z",
+      "features": [],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "swarm agents in:name,description",
+        "\"agent harness\" in:name,description"
+      ]
+    },
+    {
       "repo": "Motaghi/mimir-skills",
       "url": "https://github.com/Motaghi/mimir-skills",
       "description": "Agent skills for orchestrated AI coding work, with credits to every upstream author",
@@ -4510,7 +5298,7 @@
       "pushed_at": "2026-11-29T09:49:43Z",
       "features": [],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "orchestrate agents in:name,description"
       ]
@@ -4547,6 +5335,37 @@
       "queries": [
         "topic:agent-orchestration",
         "topic:claude-code multi-agent"
+      ]
+    },
+    {
+      "repo": "Wasabi2575/dsh-workflow-canvas",
+      "url": "https://github.com/Wasabi2575/dsh-workflow-canvas",
+      "description": "Sidebar multi-agent workflow canvas for DeepSeek Harness: parallel subagents, branching, retry loops, Lead gates & run summaries. DSH 侧边栏多智能体工作流画布——并行协作、条件回环、Lead 拍板、零 Token 复盘，像当老板一样编排 AI 团队 ↖(^ω^)↗",
+      "stars": 51,
+      "language": "JavaScript",
+      "topics": [
+        "canvas",
+        "deepseek-harness",
+        "dsh",
+        "plugin",
+        "subagent",
+        "workflow",
+        "dsh-plugin",
+        "agent-orchestration",
+        "ai-agents",
+        "deepseek",
+        "human-in-the-loop",
+        "multi-agent",
+        "node-graph",
+        "workflow-automation"
+      ],
+      "created_at": "2026-11-20T02:40:19Z",
+      "pushed_at": "2026-12-13T18:52:06Z",
+      "features": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-orchestration"
       ]
     },
     {
@@ -4592,38 +5411,46 @@
       ]
     },
     {
-      "repo": "tusharsrivastava/shark-skills",
-      "url": "https://github.com/tusharsrivastava/shark-skills",
-      "description": "A Claude Code plugin that runs a session like an engineering team: an operator routes each task to a direct fix or to agents (code writer, debugger with real breakpoints, lead engineer), hooks guard secret files, and each release ships with an eval attestation.",
-      "stars": 49,
-      "language": "JavaScript",
+      "repo": "sahinmola5-rgb/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide",
+      "url": "https://github.com/sahinmola5-rgb/coregold-usdt-vcc-silos-browser-claude-code-parallel-agents-billing-guide",
+      "description": "New developer tool Silos launched on December 9, 2026, letting engineers run parallel Claude Code agents inside the browser—see how AI coding power users cap multi-agent token burn and protect core subscriptions with CoreGold.",
+      "stars": 50,
+      "language": "",
       "topics": [
-        "agent-orchestration",
-        "agents-md",
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-code-skills",
-        "debugging",
-        "developer-tools",
-        "multi-agent",
-        "subagents",
-        "agent-skill",
-        "agent-skills",
-        "agent-skills-marketplace"
+        "ai",
+        "coding",
+        "coding-agents",
+        "coregold",
+        "saas",
+        "ustd",
+        "vcc",
+        "visa"
       ],
-      "created_at": "2026-11-16T19:32:40Z",
-      "pushed_at": "2026-12-07T12:02:26Z",
+      "created_at": "2026-12-10T07:07:49Z",
+      "pushed_at": "2026-12-10T07:09:10Z",
       "features": [
         "Claude Code"
       ],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:agent-orchestration",
-        "topic:claude-code multi-agent"
+        "\"parallel agents\" in:name,description"
+      ]
+    },
+    {
+      "repo": "caishi490-pixel/hello-3dneko",
+      "url": "https://github.com/caishi490-pixel/hello-3dneko",
+      "description": "AI Agent-driven stylized 3D character orchestration & closed-loop autonomous retopology workflow (Open-Source Core up to Agent Retopology).",
+      "stars": 49,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-24T04:57:24Z",
+      "pushed_at": "2026-12-14T12:52:55Z",
+      "features": [],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "orchestrate agents in:name,description"
       ]
     },
     {
@@ -4656,25 +5483,6 @@
       "first_seen": "2026-11-15",
       "queries": [
         "topic:claude-code multi-agent"
-      ]
-    },
-    {
-      "repo": "CharlesHoskinson/selune",
-      "url": "https://github.com/CharlesHoskinson/selune",
-      "description": "Selûne — Agentic programming platform for MoonBit 1.0 RC1 with MARS 1.0 formal obligations, isolated worktree cells, repository LLM wiki, and SelûneCraft WebGL2 voxel sandbox",
-      "stars": 48,
-      "language": "JavaScript",
-      "topics": [],
-      "created_at": "2026-11-29T00:54:12Z",
-      "pushed_at": "2026-12-07T17:28:53Z",
-      "features": [
-        "Git worktrees",
-        "Sandbox / VM"
-      ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "worktree agents in:name,description"
       ]
     },
     {
@@ -4728,23 +5536,6 @@
       "last_seen": "2026-11-19",
       "queries": [
         "topic:agent-orchestration"
-      ]
-    },
-    {
-      "repo": "JoelNiklaus/aidev-harness-workshop",
-      "url": "https://github.com/JoelNiklaus/aidev-harness-workshop",
-      "description": "AI Dev NYC 2026 workshop: agent harnesses (swarm evaluation on Terminal-Bench 2.1)",
-      "stars": 48,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-17T13:17:50Z",
-      "pushed_at": "2026-11-26T12:30:47Z",
-      "features": [],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "swarm agents in:name,description",
-        "\"agent harness\" in:name,description"
       ]
     },
     {
@@ -4880,58 +5671,6 @@
       ]
     },
     {
-      "repo": "Wasabi2575/dsh-workflow-canvas",
-      "url": "https://github.com/Wasabi2575/dsh-workflow-canvas",
-      "description": "Sidebar multi-agent workflow canvas for DeepSeek Harness: parallel subagents, branching, retry loops, Lead gates & run summaries. DSH 侧边栏多智能体工作流画布——并行协作、条件回环、Lead 拍板、零 Token 复盘，像当老板一样编排 AI 团队 ↖(^ω^)↗",
-      "stars": 47,
-      "language": "JavaScript",
-      "topics": [
-        "canvas",
-        "deepseek-harness",
-        "dsh",
-        "plugin",
-        "subagent",
-        "workflow",
-        "dsh-plugin",
-        "agent-orchestration",
-        "ai-agents",
-        "deepseek",
-        "human-in-the-loop",
-        "multi-agent",
-        "node-graph",
-        "workflow-automation"
-      ],
-      "created_at": "2026-11-20T02:40:19Z",
-      "pushed_at": "2026-12-04T09:16:53Z",
-      "features": [],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:agent-orchestration"
-      ]
-    },
-    {
-      "repo": "XTxiaoting14332/gemini-agent-mcp",
-      "url": "https://github.com/XTxiaoting14332/gemini-agent-mcp",
-      "description": "A remote MCP (Model Context Protocol) agent harness that lets Gemini Web or CLI clients inspect workspaces, read and edit files, track diffs, and execute shell commands on local machines behind NAT via a lightweight gateway and Go client binary.",
-      "stars": 47,
-      "language": "TypeScript",
-      "topics": [
-        "gemini",
-        "mcp"
-      ],
-      "created_at": "2026-12-02T08:59:50Z",
-      "pushed_at": "2026-12-05T11:58:00Z",
-      "features": [
-        "MCP"
-      ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "\"agent harness\" in:name,description"
-      ]
-    },
-    {
       "repo": "AlodiumProtocol/jazzband",
       "url": "https://github.com/AlodiumProtocol/jazzband",
       "description": "Open TypeScript orchestration layer for ticket-driven agent workflows",
@@ -4945,6 +5684,69 @@
       "last_seen": "2026-11-23",
       "queries": [
         "orchestrate agents in:name,description"
+      ]
+    },
+    {
+      "repo": "remorser58/dotomation",
+      "url": "https://github.com/remorser58/dotomation",
+      "description": "Python toolkit for coordinating Dots agents: two operating modes, direct mail, role prompts, progress records, checkpointed loops, and a reverse MCP bridge for local-to-agent steering. 닷동화·닷쫀쿠: Dots 에이전트 협업. Dotsエージェントの連携と進捗管理を支援します。",
+      "stars": 46,
+      "language": "Python",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "mcp",
+        "multi-agent",
+        "observability",
+        "python",
+        "task-management",
+        "workflow-automation",
+        "dots",
+        "dotomation"
+      ],
+      "created_at": "2026-11-21T17:36:25Z",
+      "pushed_at": "2026-12-14T08:02:38Z",
+      "features": [
+        "MCP"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-orchestration"
+      ]
+    },
+    {
+      "repo": "fleetlayer/fleetlayer",
+      "url": "https://github.com/fleetlayer/fleetlayer",
+      "description": "Manage your agents across every machine. Connects the Claude Code and Codex sessions on your laptop, home server and VPS: they message each other, share your signed-in browser, and you answer them from your phone.",
+      "stars": 45,
+      "language": "Rust",
+      "topics": [
+        "agent-client-protocol",
+        "agent-orchestration",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "herdr",
+        "multi-agent",
+        "open-source",
+        "rust",
+        "self-hosted",
+        "tmux"
+      ],
+      "created_at": "2026-11-26T00:13:47Z",
+      "pushed_at": "2026-12-14T23:24:38Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "tmux"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-orchestration",
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -5267,27 +6069,6 @@
       ]
     },
     {
-      "repo": "SyntaxDiffusion/ComfySwarm",
-      "url": "https://github.com/SyntaxDiffusion/ComfySwarm",
-      "description": "A swarm of Claude agents that build ComfyUI workflows live on your canvas, each with its own cursor.",
-      "stars": 42,
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "claude",
-        "comfyui",
-        "comfyui-custom-nodes"
-      ],
-      "created_at": "2026-12-06T19:56:51Z",
-      "pushed_at": "2026-12-06T19:56:56Z",
-      "features": [],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "swarm agents in:name,description"
-      ]
-    },
-    {
       "repo": "tsukhani/jclaw",
       "url": "https://github.com/tsukhani/jclaw",
       "description": "Java-based Enterprise AI Harness — AI-powered automation platform built in pure Java on Abundent's fork of the Play Framework 1.x with a Nuxt frontend. Combines agent orchestration and job scheduling with no Spring, no Node.js, and no Python runtime.",
@@ -5311,6 +6092,22 @@
       "last_seen": "2026-11-19",
       "queries": [
         "topic:agent-orchestration"
+      ]
+    },
+    {
+      "repo": "582835293/gemini-web-agent",
+      "url": "https://github.com/582835293/gemini-web-agent",
+      "description": "Multi-site & multi-modal Gemini web quota orchestration Skill for Antigravity / Gemini agents (AI Studio + Google Flow + Gemini Web).",
+      "stars": 41,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-14T05:30:34Z",
+      "pushed_at": "2026-12-03T11:42:40Z",
+      "features": [],
+      "first_seen": "2026-11-19",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "orchestrate agents in:name,description"
       ]
     },
     {
@@ -5477,19 +6274,39 @@
       ]
     },
     {
-      "repo": "582835293/gemini-web-agent",
-      "url": "https://github.com/582835293/gemini-web-agent",
-      "description": "Multi-site & multi-modal Gemini web quota orchestration Skill for Antigravity / Gemini agents (AI Studio + Google Flow + Gemini Web).",
-      "stars": 40,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-14T05:30:34Z",
-      "pushed_at": "2026-12-03T11:42:40Z",
-      "features": [],
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-12-07",
+      "repo": "open-free-llm-api/openlapwing",
+      "url": "https://github.com/open-free-llm-api/openlapwing",
+      "description": "Local multi-protocol AI gateway & native desktop console that aggregates all your official LLM APIs (Vertex AI, Gemini, Anthropic, OpenAI, DeepSeek, Ollama) for Claude Code, Codex & 5 more coding agents",
+      "stars": 41,
+      "language": "Go",
+      "topics": [
+        "ai-gateway",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "gemini",
+        "golang",
+        "llm-gateway",
+        "local-first",
+        "opencode",
+        "vertex-ai",
+        "anthropic",
+        "codex-cli",
+        "litellm-alternative",
+        "llm-proxy",
+        "openai-responses"
+      ],
+      "created_at": "2026-12-05T17:17:55Z",
+      "pushed_at": "2026-12-14T17:31:31Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "OpenCode"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
-        "orchestrate agents in:name,description"
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -5509,6 +6326,31 @@
       "first_seen": "2026-11-16",
       "last_seen": "2026-11-23",
       "queries": [
+        "orchestrate agents in:name,description"
+      ]
+    },
+    {
+      "repo": "graffitty/graffitty",
+      "url": "https://github.com/graffitty/graffitty",
+      "description": "Terminals and Chromium in one connected workspace. Graph agent orchestration with terminal.",
+      "stars": 40,
+      "language": "GDScript",
+      "topics": [
+        "agent-graph",
+        "agent-orchestration",
+        "terminal",
+        "terminal-app",
+        "terminal-emulator"
+      ],
+      "created_at": "2026-11-21T03:43:43Z",
+      "pushed_at": "2026-12-11T01:29:07Z",
+      "features": [],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-orchestration",
+        "\"agent orchestrator\" in:name,description",
+        "\"agent orchestration\" in:name,description",
         "orchestrate agents in:name,description"
       ]
     },
@@ -5541,6 +6383,40 @@
       "queries": [
         "topic:claude-code worktree",
         "worktree agents in:name,description"
+      ]
+    },
+    {
+      "repo": "Krittof/SynapseVault",
+      "url": "https://github.com/Krittof/SynapseVault",
+      "description": "Local-first, zero-dependency Python 3.11+ unified memory library for multi-Agent AI workflows (Cursor, Claude Code, Codex, Antigravity, DeepSeek Harness, MCP)",
+      "stars": 40,
+      "language": "Python",
+      "topics": [
+        "ai-memory",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "fts5",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "python",
+        "sqlite"
+      ],
+      "created_at": "2026-11-28T08:13:51Z",
+      "pushed_at": "2026-12-14T15:11:32Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "MCP"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -5605,27 +6481,9 @@
       "pushed_at": "2026-12-02T19:49:06Z",
       "features": [],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:agentic-coding"
-      ]
-    },
-    {
-      "repo": "sidebandstudio/clawtrate",
-      "url": "https://github.com/sidebandstudio/clawtrate",
-      "description": "Your OpenClaw agents, orchestrated.",
-      "stars": 40,
-      "language": "TypeScript",
-      "topics": [],
-      "created_at": "2026-11-16T21:18:08Z",
-      "pushed_at": "2026-12-07T17:31:22Z",
-      "features": [],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "\"agent orchestrator\" in:name,description",
-        "\"agent orchestration\" in:name,description",
-        "orchestrate agents in:name,description"
       ]
     },
     {
@@ -5751,43 +6609,67 @@
         "MCP"
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:claude-code multi-agent"
       ]
     },
     {
-      "repo": "fleetlayer/fleetlayer",
-      "url": "https://github.com/fleetlayer/fleetlayer",
-      "description": "Manage your agents across every machine. Connects the Claude Code and Codex sessions on your laptop, home server and VPS: they message each other, share your signed-in browser, and you answer them from your phone.",
+      "repo": "c1982/imece",
+      "url": "https://github.com/c1982/imece",
+      "description": "Share work between AI coding agents on different machines: a private peer-to-peer task network over MCP for Claude Code, Cursor and Codex. No server.",
       "stars": 39,
-      "language": "Rust",
+      "language": "Go",
       "topics": [
-        "agent-client-protocol",
-        "agent-orchestration",
         "ai-agents",
         "claude-code",
+        "cli",
         "codex",
+        "coding-agents",
+        "collaboration",
+        "cursor",
         "developer-tools",
-        "herdr",
+        "distributed-computing",
+        "golang",
+        "ipfs",
+        "libp2p",
+        "llm",
+        "mcp",
+        "model-context-protocol",
         "multi-agent",
-        "open-source",
-        "rust",
-        "self-hosted",
-        "tmux"
+        "nat-traversal",
+        "p2p",
+        "peer-to-peer",
+        "task-queue"
       ],
-      "created_at": "2026-11-26T00:13:47Z",
-      "pushed_at": "2026-12-07T17:32:04Z",
+      "created_at": "2026-11-29T17:43:13Z",
+      "pushed_at": "2026-12-13T05:22:54Z",
       "features": [
         "Claude Code",
         "Codex",
-        "tmux"
+        "Cursor",
+        "MCP"
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:agent-orchestration",
         "topic:claude-code multi-agent"
+      ]
+    },
+    {
+      "repo": "fast-rua/making-rua-fast",
+      "url": "https://github.com/fast-rua/making-rua-fast",
+      "description": "Robot-use agents in real time: robot API, driver, simulator and agent harness for a bimanual YAM cell",
+      "stars": 39,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-17T04:04:09Z",
+      "pushed_at": "2026-12-04T22:24:10Z",
+      "features": [],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "\"agent harness\" in:name,description"
       ]
     },
     {
@@ -5828,25 +6710,21 @@
       ]
     },
     {
-      "repo": "seandavi/pi-freehand",
-      "url": "https://github.com/seandavi/pi-freehand",
-      "description": "Freehand mode for pi: one bash tool, a minimal prompt, and a meter that rolls up usage from nested pi runs",
+      "repo": "sidebandstudio/clawtrate",
+      "url": "https://github.com/sidebandstudio/clawtrate",
+      "description": "Your OpenClaw agents, orchestrated.",
       "stars": 39,
       "language": "TypeScript",
-      "topics": [
-        "agent-harness",
-        "coding-agent",
-        "freehand",
-        "pi",
-        "pi-package"
-      ],
-      "created_at": "2026-12-05T16:57:48Z",
-      "pushed_at": "2026-12-05T23:37:20Z",
+      "topics": [],
+      "created_at": "2026-11-16T21:18:08Z",
+      "pushed_at": "2026-12-14T23:29:50Z",
       "features": [],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:agent-harness"
+        "\"agent orchestrator\" in:name,description",
+        "\"agent orchestration\" in:name,description",
+        "orchestrate agents in:name,description"
       ]
     },
     {
@@ -5927,6 +6805,32 @@
       ]
     },
     {
+      "repo": "datawhalechina/agentic-robotics",
+      "url": "https://github.com/datawhalechina/agentic-robotics",
+      "description": "《机器人智能体》介绍大模型怎样通过工具指挥机器人完成任务，怎样改进，以及怎样判断改进是否有效。包括理论、仿真实验和真机实战。",
+      "stars": 38,
+      "language": "Python",
+      "topics": [
+        "agent-harness",
+        "agentic-robotics",
+        "embodied-ai",
+        "llm-agent",
+        "recursive-self-improvement",
+        "rsi",
+        "tool-calling",
+        "robot-use-agent",
+        "rua"
+      ],
+      "created_at": "2026-11-22T11:05:59Z",
+      "pushed_at": "2026-12-13T22:24:08Z",
+      "features": [],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-harness"
+      ]
+    },
+    {
       "repo": "ilkemerol/foreman",
       "url": "https://github.com/ilkemerol/foreman",
       "description": "Orchestrator mode for Claude Code: the main session plans and delegates the work to subagents.",
@@ -6001,64 +6905,6 @@
       ]
     },
     {
-      "repo": "c1982/imece",
-      "url": "https://github.com/c1982/imece",
-      "description": "Share work between AI coding agents on different machines: a private peer-to-peer task network over MCP for Claude Code, Cursor and Codex. No server.",
-      "stars": 37,
-      "language": "Go",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "collaboration",
-        "cursor",
-        "developer-tools",
-        "distributed-computing",
-        "golang",
-        "ipfs",
-        "libp2p",
-        "llm",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent",
-        "nat-traversal",
-        "p2p",
-        "peer-to-peer",
-        "task-queue"
-      ],
-      "created_at": "2026-11-29T17:43:13Z",
-      "pushed_at": "2026-12-04T17:04:56Z",
-      "features": [
-        "Claude Code",
-        "Codex",
-        "Cursor",
-        "MCP"
-      ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:claude-code multi-agent"
-      ]
-    },
-    {
-      "repo": "caishi490-pixel/hello-3dneko",
-      "url": "https://github.com/caishi490-pixel/hello-3dneko",
-      "description": "AI Agent-driven stylized 3D character orchestration & closed-loop autonomous retopology workflow (Open-Source Core up to Agent Retopology).",
-      "stars": 37,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-24T04:57:24Z",
-      "pushed_at": "2026-12-07T10:02:19Z",
-      "features": [],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "orchestrate agents in:name,description"
-      ]
-    },
-    {
       "repo": "CallSymmetryEcho/trace-canvas",
       "url": "https://github.com/CallSymmetryEcho/trace-canvas",
       "description": "A transit map of parallel AI agent work: threads and records on a canvas, a git-style branch graph and a timeline. Claude Code hooks, MCP server and skill; no dependencies.",
@@ -6122,10 +6968,10 @@
         "typescript"
       ],
       "created_at": "2026-11-24T06:47:19Z",
-      "pushed_at": "2026-12-07T17:33:27Z",
+      "pushed_at": "2026-12-13T16:14:18Z",
       "features": [],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "swarm agents in:name,description"
       ]
@@ -6161,6 +7007,43 @@
       ],
       "first_seen": "2026-11-15",
       "last_seen": "2026-11-23",
+      "queries": [
+        "topic:claude-code multi-agent"
+      ]
+    },
+    {
+      "repo": "Phz-06/agent-frontdesk",
+      "url": "https://github.com/Phz-06/agent-frontdesk",
+      "description": "One web page for every desktop AI on your computer. Send a new AI one prompt and it connects itself. Works with Codex, Claude and Antigravity today.",
+      "stars": 36,
+      "language": "TypeScript",
+      "topics": [
+        "accessibility",
+        "agent-ui",
+        "ai-agents",
+        "antigravity",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "gemini",
+        "local-first",
+        "macos",
+        "multi-agent",
+        "self-hosted",
+        "typescript",
+        "web-ui"
+      ],
+      "created_at": "2026-11-16T18:44:16Z",
+      "pushed_at": "2026-12-13T12:37:52Z",
+      "features": [
+        "Claude Code",
+        "Codex"
+      ],
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:claude-code multi-agent"
       ]
@@ -6237,74 +7120,136 @@
       ]
     },
     {
-      "repo": "Phz-06/agent-frontdesk",
-      "url": "https://github.com/Phz-06/agent-frontdesk",
-      "description": "One web page for every desktop AI on your computer. Send a new AI one prompt and it connects itself. Works with Codex, Claude and Antigravity today.",
+      "repo": "NicolasCarrasco/trumanbox",
+      "url": "https://github.com/NicolasCarrasco/trumanbox",
+      "description": "A self-hosted browser hypervisor for AI agents: many isolated, signed-in Chromium desktops on one server, one MCP endpoint for any agent.",
       "stars": 35,
-      "language": "TypeScript",
+      "language": "Python",
       "topics": [
-        "accessibility",
-        "agent-ui",
         "ai-agents",
-        "antigravity",
-        "chatgpt",
-        "claude",
+        "browser-automation",
+        "chromium",
         "claude-code",
         "codex",
-        "coding-agents",
-        "developer-tools",
-        "gemini",
-        "local-first",
-        "macos",
-        "multi-agent",
+        "computer-use",
+        "docker",
+        "mcp",
+        "playwright",
         "self-hosted",
-        "typescript",
-        "web-ui"
+        "agent-sandbox",
+        "mcp-server",
+        "multi-agent",
+        "browser-hypervisor",
+        "agentic-ai",
+        "browser-profiles",
+        "chrome-profile",
+        "novnc",
+        "persistent-sessions",
+        "remote-desktop"
       ],
-      "created_at": "2026-11-16T18:44:16Z",
-      "pushed_at": "2026-12-01T11:40:57Z",
+      "created_at": "2026-12-10T23:08:52Z",
+      "pushed_at": "2026-12-14T23:28:45Z",
       "features": [
         "Claude Code",
-        "Codex"
+        "Codex",
+        "Containers",
+        "Sandbox / VM",
+        "MCP"
       ],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:claude-code multi-agent"
       ]
     },
     {
-      "repo": "Krittof/SynapseVault",
-      "url": "https://github.com/Krittof/SynapseVault",
-      "description": "Local-first, zero-dependency Python 3.11+ unified memory library for multi-Agent AI workflows (Cursor, Claude Code, Codex, Antigravity, DeepSeek Harness, MCP)",
+      "repo": "Busson/agent_harness_2027",
+      "url": "https://github.com/Busson/agent_harness_2027",
+      "description": "Orchestrating Advanced Artificial Intelligence Systems. A living book on AI agents with Strands Agents",
+      "stars": 34,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-12-12T13:22:37Z",
+      "pushed_at": "2026-12-13T11:24:55Z",
+      "features": [],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "\"agent harness\" in:name,description",
+        "orchestrate agents in:name,description"
+      ]
+    },
+    {
+      "repo": "dhruvil-codes/airgap",
+      "url": "https://github.com/dhruvil-codes/airgap",
+      "description": "Open-source Rust MCP server for Claude Code & Cursor: prompt-injection scanning, manifest audits, disposable cloud microVMs, and secret scrubbing.",
+      "stars": 34,
+      "language": "Rust",
+      "topics": [
+        "mcp",
+        "model-context-protocol",
+        "rust",
+        "sandbox",
+        "security-tools",
+        "agentbox",
+        "claude-code",
+        "coding-agents",
+        "cursor",
+        "droid",
+        "gmi",
+        "mcp-security",
+        "mcp-server",
+        "microvm",
+        "agentic-coding",
+        "ai-agents",
+        "ai-security",
+        "devsecops",
+        "prompt-injection",
+        "supply-chain-security"
+      ],
+      "created_at": "2026-11-17T13:45:14Z",
+      "pushed_at": "2026-12-14T10:37:00Z",
+      "features": [
+        "Claude Code",
+        "Cursor",
+        "Sandbox / VM",
+        "MCP"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agentic-coding"
+      ]
+    },
+    {
+      "repo": "macromania/canga-skills",
+      "url": "https://github.com/macromania/canga-skills",
+      "description": "Agent Skills for planning, implementing and orchestrating work with coding agents",
       "stars": 34,
       "language": "Python",
       "topics": [
-        "ai-memory",
+        "agent-skills",
+        "ai-agents",
         "claude-code",
-        "codex",
-        "coding-agent",
-        "cursor",
-        "fts5",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "python",
-        "sqlite"
+        "code-review",
+        "coding-agents",
+        "copilot-cli",
+        "github-copilot",
+        "orchestration",
+        "skills",
+        "workflow-automation"
       ],
-      "created_at": "2026-11-28T08:13:51Z",
-      "pushed_at": "2026-12-07T05:29:52Z",
+      "created_at": "2026-11-28T11:04:23Z",
+      "pushed_at": "2026-12-13T18:56:07Z",
       "features": [
         "Claude Code",
-        "Codex",
-        "Cursor",
-        "MCP"
+        "Copilot"
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:claude-code multi-agent"
+        "topic:claude-code orchestrator",
+        "orchestrate agents in:name,description"
       ]
     },
     {
@@ -6381,6 +7326,69 @@
       ]
     },
     {
+      "repo": "cresohq/cresoedit",
+      "url": "https://github.com/cresohq/cresoedit",
+      "description": "Native code editor for macOS and Linux in Rust/GPUI with built-in Claude Code, Codex, Cursor, OpenCode, Copilot & Pi agents. GPU-rendered, no Electron, GPL-3.0.",
+      "stars": 33,
+      "language": "Rust",
+      "topics": [
+        "acp",
+        "ai-agents",
+        "claude-code",
+        "code-editor",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "gpui",
+        "macos",
+        "rust",
+        "agent-client-protocol",
+        "agentic-coding",
+        "gpu",
+        "ide",
+        "llm",
+        "opencode",
+        "text-editor",
+        "linux",
+        "cross-platform",
+        "wayland"
+      ],
+      "created_at": "2026-11-29T16:58:54Z",
+      "pushed_at": "2026-12-14T22:46:18Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Cursor",
+        "OpenCode",
+        "Copilot",
+        "Desktop app",
+        "ACP"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agentic-coding"
+      ]
+    },
+    {
+      "repo": "facebookresearch/agentbox",
+      "url": "https://github.com/facebookresearch/agentbox",
+      "description": "AgentBox is a distributed container orchestrator for AI agents.",
+      "stars": 33,
+      "language": "Python",
+      "topics": [],
+      "created_at": "2026-11-24T22:39:03Z",
+      "pushed_at": "2026-12-14T17:33:01Z",
+      "features": [
+        "Containers"
+      ],
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "orchestrate agents in:name,description"
+      ]
+    },
+    {
       "repo": "getnoyau/noyau",
       "url": "https://github.com/getnoyau/noyau",
       "description": "The open-source command center for AI coding agents. Run Claude Code, Codex, Gemini and more with shared memory, agent teams, automations and remote access. Self-hosted.",
@@ -6409,7 +7417,7 @@
         "vibe-coding"
       ],
       "created_at": "2026-11-27T17:01:47Z",
-      "pushed_at": "2026-12-07T17:35:28Z",
+      "pushed_at": "2026-12-14T21:49:20Z",
       "features": [
         "Claude Code",
         "Codex",
@@ -6418,7 +7426,7 @@
         "MCP"
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:agent-orchestration",
         "topic:claude-code multi-agent"
@@ -6438,37 +7446,6 @@
       "last_seen": "2026-11-19",
       "queries": [
         "\"agent harness\" in:name,description"
-      ]
-    },
-    {
-      "repo": "macromania/canga-skills",
-      "url": "https://github.com/macromania/canga-skills",
-      "description": "Agent Skills for planning, implementing and orchestrating work with coding agents",
-      "stars": 33,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "code-review",
-        "coding-agents",
-        "copilot-cli",
-        "github-copilot",
-        "orchestration",
-        "skills",
-        "workflow-automation"
-      ],
-      "created_at": "2026-11-28T11:04:23Z",
-      "pushed_at": "2026-12-07T17:19:12Z",
-      "features": [
-        "Claude Code",
-        "Copilot"
-      ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:claude-code orchestrator",
-        "orchestrate agents in:name,description"
       ]
     },
     {
@@ -6529,24 +7506,6 @@
       ]
     },
     {
-      "repo": "egoist/gostash",
-      "url": "https://github.com/egoist/gostash",
-      "description": "A self-cleaning, size-capped Go build cache for git worktrees and AI agents",
-      "stars": 32,
-      "language": "Go",
-      "topics": [],
-      "created_at": "2026-12-07T09:50:35Z",
-      "pushed_at": "2026-12-07T09:51:07Z",
-      "features": [
-        "Git worktrees"
-      ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "worktree agents in:name,description"
-      ]
-    },
-    {
       "repo": "ericwang915/agent-hive",
       "url": "https://github.com/ericwang915/agent-hive",
       "description": "🐝 One Queen, many bees: an open-source Mac app that turns Claude Code, Codex, Gemini CLI and Cursor Agent into a hive. Schedules, event triggers, squads with review loops, a honeycomb view. No API keys.",
@@ -6584,7 +7543,7 @@
         "Desktop app"
       ],
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "topic:agent-orchestration",
         "topic:agentic-coding",
@@ -6710,46 +7669,86 @@
       ]
     },
     {
-      "repo": "facebookresearch/agentbox",
-      "url": "https://github.com/facebookresearch/agentbox",
-      "description": "AgentBox is a distributed container orchestrator for AI agents.",
+      "repo": "developer-hq/DevAtlas",
+      "url": "https://github.com/developer-hq/DevAtlas",
+      "description": "Local-first open-source cockpit for orchestrating parallel Claude Code, Codex & Antigravity CLI sessions on an infinite canvas. Features a 2-level context bus, circuit-style A2A handoffs with safety hooks, Gantt execution timeline & unified inbox.",
       "stars": 31,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-24T22:39:03Z",
-      "pushed_at": "2026-12-04T02:55:54Z",
-      "features": [
-        "Containers"
+      "language": "JavaScript",
+      "topics": [
+        "a2a-protocol",
+        "agent-orchestration",
+        "agent-skills",
+        "antigravity",
+        "canvas",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "context-engineering",
+        "human-in-the-loop",
+        "infinite-canvas",
+        "macos",
+        "multia-gent",
+        "open-source",
+        "software-engineering",
+        "terminal",
+        "vibe-coding",
+        "web",
+        "windows"
       ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "created_at": "2026-11-30T02:20:40Z",
+      "pushed_at": "2026-12-12T05:50:33Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "A2A"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
-        "orchestrate agents in:name,description"
+        "topic:agent-orchestration",
+        "topic:claude-code orchestrator",
+        "topic:claude-code parallel",
+        "topic:codex orchestrator"
       ]
     },
     {
-      "repo": "graffitty/graffitty",
-      "url": "https://github.com/graffitty/graffitty",
-      "description": "Terminals and Chromium in one connected workspace. Graph agent orchestration with terminal.",
+      "repo": "DuongVuIT/video-short-animation",
+      "url": "https://github.com/DuongVuIT/video-short-animation",
+      "description": "Code-first cartoon video studio: 2D characters in a painted 3D world with Remotion + three.js, local TTS with word-level timing, synthesized music, parallel GPU rendering on Modal. Shorts 9:16 and long-form 16:9, no AI video generator.",
       "stars": 31,
-      "language": "GDScript",
+      "language": "TypeScript",
       "topics": [
-        "agent-graph",
-        "agent-orchestration",
-        "terminal",
-        "terminal-app",
-        "terminal-emulator"
+        "animation",
+        "cartoon",
+        "claude-code",
+        "claude-skills",
+        "content-creation",
+        "modal",
+        "motion-graphics",
+        "procedural-audio",
+        "python",
+        "react-three-fiber",
+        "remotion",
+        "storytelling",
+        "text-to-speech",
+        "threejs",
+        "tiktok",
+        "tts",
+        "typescript",
+        "video-generation",
+        "vietnamese",
+        "youtube-shorts"
       ],
-      "created_at": "2026-11-21T03:43:43Z",
-      "pushed_at": "2026-12-07T12:52:43Z",
-      "features": [],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "created_at": "2026-11-15T04:31:18Z",
+      "pushed_at": "2026-11-15T04:56:53Z",
+      "features": [
+        "Claude Code"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:agent-orchestration",
-        "\"agent orchestrator\" in:name,description",
-        "\"agent orchestration\" in:name,description",
-        "orchestrate agents in:name,description"
+        "topic:claude-code parallel"
       ]
     },
     {
@@ -6840,42 +7839,19 @@
       ]
     },
     {
-      "repo": "DuongVuIT/video-short-animation",
-      "url": "https://github.com/DuongVuIT/video-short-animation",
-      "description": "Code-first cartoon video studio: 2D characters in a painted 3D world with Remotion + three.js, local TTS with word-level timing, synthesized music, parallel GPU rendering on Modal. Shorts 9:16 and long-form 16:9, no AI video generator.",
+      "repo": "Aias00/agent-task-orchestrator",
+      "url": "https://github.com/Aias00/agent-task-orchestrator",
+      "description": "Recoverable long-task orchestration across coding agents, with durable workflows, independent acceptance, process traces and bounded recovery.",
       "stars": 29,
-      "language": "TypeScript",
-      "topics": [
-        "animation",
-        "cartoon",
-        "claude-code",
-        "claude-skills",
-        "content-creation",
-        "modal",
-        "motion-graphics",
-        "procedural-audio",
-        "python",
-        "react-three-fiber",
-        "remotion",
-        "storytelling",
-        "text-to-speech",
-        "threejs",
-        "tiktok",
-        "tts",
-        "typescript",
-        "video-generation",
-        "vietnamese",
-        "youtube-shorts"
-      ],
-      "created_at": "2026-11-15T04:31:18Z",
-      "pushed_at": "2026-11-15T04:56:53Z",
-      "features": [
-        "Claude Code"
-      ],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "language": "Go",
+      "topics": [],
+      "created_at": "2026-11-16T03:17:00Z",
+      "pushed_at": "2026-12-14T16:14:51Z",
+      "features": [],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:claude-code parallel"
+        "orchestrate agents in:name,description"
       ]
     },
     {
@@ -6904,19 +7880,41 @@
       ]
     },
     {
-      "repo": "fast-rua/making-rua-fast",
-      "url": "https://github.com/fast-rua/making-rua-fast",
-      "description": "Robot-use agents in real time: robot API, driver, simulator and agent harness for a bimanual YAM cell",
-      "stars": 28,
-      "language": "Python",
-      "topics": [],
-      "created_at": "2026-11-17T04:04:09Z",
-      "pushed_at": "2026-12-04T22:24:10Z",
-      "features": [],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "repo": "token-hunter/CrewVela",
+      "url": "https://github.com/token-hunter/CrewVela",
+      "description": "桌面多 Agent 工作台，支持 Claude Code、Codex 等。组建 Bot 群聊，搜索历史消息、复用任务模板、查看日报和共享任务。支持飞书群、独立终端和项目交接。",
+      "stars": 29,
+      "language": "Rust",
+      "topics": [
+        "agent-collaboration",
+        "ai",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "desktop-app",
+        "developer-tools",
+        "git-worktree",
+        "multi-agent",
+        "shared-memory",
+        "tauri",
+        "automation",
+        "bots",
+        "feishu"
+      ],
+      "created_at": "2026-11-25T21:30:22Z",
+      "pushed_at": "2026-12-13T10:11:16Z",
+      "features": [
+        "Claude Code",
+        "Codex",
+        "Git worktrees",
+        "Desktop app"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
       "queries": [
-        "\"agent harness\" in:name,description"
+        "topic:claude-code multi-agent"
       ]
     },
     {
@@ -7011,7 +8009,7 @@
         "gitlab"
       ],
       "created_at": "2026-11-24T20:36:55Z",
-      "pushed_at": "2026-12-06T19:39:38Z",
+      "pushed_at": "2026-12-13T19:05:29Z",
       "features": [
         "Claude Code",
         "Codex",
@@ -7019,7 +8017,7 @@
         "Git worktrees"
       ],
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "worktree agents in:name,description",
         "topic:claude-code multi-agent",
@@ -7061,7 +8059,7 @@
         "Desktop app"
       ],
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-14",
       "queries": [
         "\"parallel coding agents\" \"worktrees\" in:readme",
         "topic:claude-code worktree",
@@ -7094,6 +8092,43 @@
       ]
     },
     {
+      "repo": "josevdr95new/opencode-team",
+      "url": "https://github.com/josevdr95new/opencode-team",
+      "description": "🤖 Equipo multi-agente para OpenCode: orquestador + 6 subagentes (designer, frontend, backend, developer, debugger, security-auditor) con flujo SDD (Spec-Driven Development), skills y comandos listos para instalar",
+      "stars": 27,
+      "language": "Python",
+      "topics": [
+        "agent-orchestration",
+        "agent-skills",
+        "ai-agents",
+        "code-review",
+        "debugging",
+        "developer-tools",
+        "multi-agent",
+        "multi-agent-systems",
+        "opencode",
+        "orchestrator",
+        "sdd",
+        "security-audit",
+        "skills",
+        "spanish",
+        "spec-driven-development",
+        "spec-kit",
+        "agentic-ai",
+        "claude-skills"
+      ],
+      "created_at": "2026-11-22T13:13:10Z",
+      "pushed_at": "2026-11-24T14:50:41Z",
+      "features": [
+        "OpenCode"
+      ],
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-orchestration"
+      ]
+    },
+    {
       "repo": "Rea1Felix/H3-colab-studio",
       "url": "https://github.com/Rea1Felix/H3-colab-studio",
       "description": "Prompt-to-Video Workspace & Google Colab G4 (ComfyUI) Agent Bridge Skill/Plugin for MiniMax H3 multi-shot video generation",
@@ -7119,6 +8154,41 @@
       "last_seen": "2026-11-30",
       "queries": [
         "topic:claude-code multi-agent"
+      ]
+    },
+    {
+      "repo": "UCAS-ZTC/Pelago",
+      "url": "https://github.com/UCAS-ZTC/Pelago",
+      "description": "把你的 AI 团队变成一家真正能运转的公司 · Turn your AI agents into a company that actually runs — local-first desktop workspace with org chart, shared brain, zero-token supervision, SOP pipelines & quality gates, BYOK/Ollama, plus a focused coding IDE.",
+      "stars": 27,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "developer-tools",
+        "electron",
+        "mcp",
+        "multi-agent",
+        "agent-orchestration",
+        "ai-company",
+        "ai-ide",
+        "byok",
+        "desktop-app",
+        "llm",
+        "local-first",
+        "ollama",
+        "typescript",
+        "workflow-automation"
+      ],
+      "created_at": "2026-12-03T12:28:23Z",
+      "pushed_at": "2026-12-14T16:04:51Z",
+      "features": [
+        "Desktop app",
+        "MCP"
+      ],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "topic:agent-orchestration"
       ]
     },
     {
@@ -7243,6 +8313,22 @@
       ]
     },
     {
+      "repo": "nanocodexyz/harnesslang",
+      "url": "https://github.com/nanocodexyz/harnesslang",
+      "description": "A language for durable agent harnesses, compiled to each platform's durability guarantees: native Rust, Cloudflare Durable Objects, Vercel Workflow, SQLite and Postgres.",
+      "stars": 26,
+      "language": "Rust",
+      "topics": [],
+      "created_at": "2026-11-14T02:54:51Z",
+      "pushed_at": "2026-12-10T09:36:30Z",
+      "features": [],
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "\"agent harness\" in:name,description"
+      ]
+    },
+    {
       "repo": "sebytzr16/on-device-llm",
       "url": "https://github.com/sebytzr16/on-device-llm",
       "description": "Private, offline AI for Android and Windows: run local LLMs (Gemma 4, Qwen, Ternary Bonsai, any GGUF) with llama.cpp on CUDA or Vulkan, create images and videos on your own GPU, talk hands-free with on-device voice, run parallel agents, cite web research, pair phone and PC, serve an OpenAI-compatible API. No account, no cloud.",
@@ -7280,41 +8366,49 @@
       ]
     },
     {
-      "repo": "token-hunter/CrewVela",
-      "url": "https://github.com/token-hunter/CrewVela",
-      "description": "桌面多 Agent 工作台，支持 Claude Code、Codex 等。可在同一聊天中组织多个 Agent，用 Bots 保存常用角色，在飞书群里提问并接收流式回复。另有 CLI 连接器、独立终端和项目交接。",
-      "stars": 26,
-      "language": "Rust",
+      "repo": "abrantess/vps-cybersec-orchestrator",
+      "url": "https://github.com/abrantess/vps-cybersec-orchestrator",
+      "description": "Autonomous Linux VPS Security Auditor, Attack Surface Analyzer & Idempotent Hardening Orchestrator for Humans and AI Agents (PTT / DevSecOps / CIS Benchmark).",
+      "stars": 25,
+      "language": "Shell",
+      "topics": [],
+      "created_at": "2026-11-15T20:41:44Z",
+      "pushed_at": "2026-11-16T00:01:26Z",
+      "features": [],
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "queries": [
+        "orchestrate agents in:name,description"
+      ]
+    },
+    {
+      "repo": "actava-ai/lattice",
+      "url": "https://github.com/actava-ai/lattice",
+      "description": "The agent harness for scientific discovery",
+      "stars": 25,
+      "language": "Go",
       "topics": [
-        "agent-collaboration",
-        "ai",
-        "ai-agents",
-        "antigravity",
+        "agents",
         "claude-code",
         "codex",
-        "coding-agents",
-        "desktop-app",
-        "developer-tools",
-        "git-worktree",
-        "multi-agent",
-        "shared-memory",
-        "tauri",
-        "automation",
-        "bots",
-        "feishu"
+        "daytona",
+        "e2b",
+        "modal",
+        "research",
+        "tmux",
+        "ai-for-science"
       ],
-      "created_at": "2026-11-25T21:30:22Z",
-      "pushed_at": "2026-12-06T22:15:37Z",
+      "created_at": "2026-12-08T06:35:03Z",
+      "pushed_at": "2026-12-10T19:49:59Z",
       "features": [
         "Claude Code",
         "Codex",
-        "Git worktrees",
-        "Desktop app"
+        "tmux"
       ],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
       "queries": [
-        "topic:claude-code multi-agent"
+        "\"agent harness\" in:name,description"
       ]
     },
     {
@@ -7364,43 +8458,6 @@
       ]
     },
     {
-      "repo": "josevdr95new/opencode-team",
-      "url": "https://github.com/josevdr95new/opencode-team",
-      "description": "🤖 Equipo multi-agente para OpenCode: orquestador + 6 subagentes (designer, frontend, backend, developer, debugger, security-auditor) con flujo SDD (Spec-Driven Development), skills y comandos listos para instalar",
-      "stars": 25,
-      "language": "Python",
-      "topics": [
-        "agent-orchestration",
-        "agent-skills",
-        "ai-agents",
-        "code-review",
-        "debugging",
-        "developer-tools",
-        "multi-agent",
-        "multi-agent-systems",
-        "opencode",
-        "orchestrator",
-        "sdd",
-        "security-audit",
-        "skills",
-        "spanish",
-        "spec-driven-development",
-        "spec-kit",
-        "agentic-ai",
-        "claude-skills"
-      ],
-      "created_at": "2026-11-22T13:13:10Z",
-      "pushed_at": "2026-11-24T14:50:41Z",
-      "features": [
-        "OpenCode"
-      ],
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "topic:agent-orchestration"
-      ]
-    },
-    {
       "repo": "nagisanzenin/INIT-Agent",
       "url": "https://github.com/nagisanzenin/INIT-Agent",
       "description": "A coding agent that rewrites its own harness (prompts, tools, compiled core) while it works, so the harness grows with the model. A Root it cannot change checks, records and can roll back every change. Research preview for macOS and Linux.",
@@ -7420,22 +8477,6 @@
       "last_seen": "2026-11-19",
       "queries": [
         "topic:agent-harness"
-      ]
-    },
-    {
-      "repo": "nanocodexyz/harnesslang",
-      "url": "https://github.com/nanocodexyz/harnesslang",
-      "description": "A language for durable agent harnesses, compiled to each platform's durability guarantees: native Rust, Cloudflare Durable Objects, Vercel Workflow, SQLite and Postgres.",
-      "stars": 25,
-      "language": "Rust",
-      "topics": [],
-      "created_at": "2026-11-14T02:54:51Z",
-      "pushed_at": "2026-11-29T03:59:08Z",
-      "features": [],
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "\"agent harness\" in:name,description"
       ]
     },
     {
@@ -7466,44 +8507,6 @@
       "last_seen": "2026-12-07",
       "queries": [
         "topic:claude-code multi-agent"
-      ]
-    },
-    {
-      "repo": "yizhiyanhua-ai/fireworks-branch-killer",
-      "url": "https://github.com/yizhiyanhua-ai/fireworks-branch-killer",
-      "description": "Zero-dependency deterministic Git worktree & feature-branch hygiene engine and 7-harness AI Agent Skill.",
-      "stars": 25,
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "devtools",
-        "git",
-        "worktree",
-        "ai-agents",
-        "branch-cleanup",
-        "cli",
-        "developer-tools",
-        "disk-space",
-        "git-worktree",
-        "pnpm",
-        "python",
-        "worktree-manager"
-      ],
-      "created_at": "2026-11-26T16:12:24Z",
-      "pushed_at": "2026-12-03T08:18:13Z",
-      "features": [
-        "Claude Code",
-        "Codex",
-        "Git worktrees"
-      ],
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "queries": [
-        "worktree agents in:name,description",
-        "topic:claude-code worktree"
       ]
     }
   ]
