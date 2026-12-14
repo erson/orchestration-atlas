@@ -133,7 +133,7 @@ We check the first five comments for replies by a human owner, member or collabo
 
 MAINTAIN = """## Keeping it current
 
-To add a project, append its `repo`, `name`, `category`, `origin` and `description` to [projects.json](data/projects.json). Validate and rebuild offline with Python 3.
+To add a tool, read [CONTRIBUTING.md](CONTRIBUTING.md). In short, append its `repo`, `name`, `category`, `origin` and `description` to [projects.json](data/projects.json), or add commercial tools to [COMMERCIAL.md](COMMERCIAL.md). Validate and rebuild offline with Python 3.
 
 1. Check the data with `python3 scripts/update.py --check`.
 2. Regenerate the README, activity chart, CSV and explorer with `python3 scripts/update.py --render-only`.
