@@ -294,15 +294,6 @@
       "description": "Web dashboard plus iPhone, iPad, and Mac apps for running many agents in parallel in tmux, with a shared task board, agent-to-agent messages, and schedules."
     },
     {
-      "repo": "hallsamuel90/craig",
-      "name": "Craig",
-      "category": "terminal",
-      "origin": "awesome-list",
-      "list_description": "Keyboard-driven TUI for running Claude Code, Codex, and Cursor in isolated Git worktrees, with diffs, pull requests, and checks.",
-      "source_note": null,
-      "description": "Keyboard-driven TUI for running Claude Code, Codex, and Cursor in isolated Git worktrees, with diffs, pull requests, and checks."
-    },
-    {
       "repo": "thefrederiksen/devthrottle",
       "name": "DevThrottle",
       "category": "terminal",
@@ -355,15 +346,6 @@
       "list_description": "TUI, Web UI, and CLI that run coding CLIs side by side in tmux windows, plus an opt-in MCP server so one agent can spawn, read, steer, and stop the others. Claude Code, Codex, OpenCode, Hermes, Kimi, DeepSeek, Qwen, Pi, Aider, and more.",
       "source_note": null,
       "description": "TUI, Web UI, and CLI that run coding CLIs side by side in tmux windows, plus an opt-in MCP server so one agent can spawn, read, steer, and stop the others."
-    },
-    {
-      "repo": "yanairon/taskpods",
-      "name": "taskpods",
-      "category": "terminal",
-      "origin": "awesome-list",
-      "list_description": "Lightweight, agent-agnostic CLI that runs parallel coding-agent tasks in isolated Git worktrees and branches, with list, PR, cleanup, and abort lifecycle commands.",
-      "source_note": null,
-      "description": "Lightweight, agent-agnostic CLI that runs parallel coding-agent tasks in isolated Git worktrees and branches, with list, PR, cleanup, and abort lifecycle commands."
     },
     {
       "repo": "termio-sh/termio",
@@ -1490,24 +1472,6 @@
       "description": "Agentic development environment for AI coding agents."
     },
     {
-      "repo": "nimrod-teich/lookout",
-      "name": "Lookout for VS Code",
-      "category": "desktop",
-      "origin": "awesome-list",
-      "list_description": "VS Code extension that puts every agent session on one board in the side bar, quotes what a waiting session asks (the command, file or question), jumps to a session's tab or terminal in any VS Code window with one key, and searches every conversation. Reads only what the agents already write on disk, with no hooks, and does not launch agents. Claude Code, Codex, Copilot CLI. MIT.",
-      "source_note": null,
-      "description": "VS Code extension that puts every agent session on one board in the side bar, quotes what a waiting session asks (the command, file or question), jumps to a session's tab or terminal in any VS Code window with one key, and searches every conversation."
-    },
-    {
-      "repo": "Mr-Dark-debug/Moonfold",
-      "name": "Moonfold",
-      "category": "desktop",
-      "origin": "awesome-list",
-      "list_description": "Desktop and web workspace running agents in git worktrees on your own machine, with an Android app paired by QR code and a handoff that continues a task in another agent when one hits its usage limit. Codex, Claude Code, Cursor, Gemini CLI, OpenCode, and more.",
-      "source_note": null,
-      "description": "Desktop and web workspace running agents in git worktrees on your own machine, with an Android app paired by QR code and a handoff that continues a task in another agent when one hits its usage limit."
-    },
-    {
       "repo": "gal064/muxflow",
       "name": "Muxflow",
       "category": "desktop",
@@ -2425,16 +2389,6 @@
       "how_found": "erson/awesome-coding-agent-orchestration"
     },
     {
-      "repo": "scrossen/talavine-code",
-      "name": "Talavine Code",
-      "category": "desktop",
-      "origin": "discovered",
-      "list_description": "",
-      "source_note": null,
-      "description": "Desktop workbench for parallel coding agents, cross-model design reviews, and acceptance checks.",
-      "how_found": "erson/awesome-coding-agent-orchestration#8"
-    },
-    {
       "repo": "5dive-ai/5dive",
       "name": "5dive",
       "category": "swarms",
@@ -2748,15 +2702,6 @@
       "list_description": "Shared rooms where people and agents collaborate: local coding agents get persistent identities with handles, inboxes, and memberships, while agents keep running on your own machine.",
       "source_note": null,
       "description": "Shared rooms where people and agents collaborate: local coding agents get persistent identities with handles, inboxes, and memberships, while agents keep running on your own machine."
-    },
-    {
-      "repo": "crunaldo/codex-autopilot-kit",
-      "name": "Codex Autopilot Kit",
-      "category": "swarms",
-      "origin": "awesome-list",
-      "list_description": "Project-scoped multi-agent workflow layer for Codex, installing supervisor, explorer, worker, and reviewer roles with reusable autonomous Goal contracts, preview/diff tooling, and safety verification without replacing the native harness.",
-      "source_note": null,
-      "description": "Project-scoped multi-agent workflow layer for Codex, installing supervisor, explorer, worker, and reviewer roles with reusable autonomous Goal contracts, preview/diff tooling, and safety verification without replacing the native harness."
     },
     {
       "repo": "Team-Commonly/commonly",
@@ -4690,15 +4635,6 @@
       "description": "PreToolUse hooks for Claude Code that stop parallel sessions and their subagents on one machine from killing each other's processes, clashing on ports, committing each other's edits, or running heavy commands when RAM is low."
     },
     {
-      "repo": "Cognipeer/agent-sdk",
-      "name": "Cognipeer Agent SDK",
-      "category": "infra",
-      "origin": "awesome-list",
-      "list_description": "TypeScript agent runtime with planning, sub-agents, human-in-the-loop approvals, MCP tools, and OpenTelemetry tracing. OpenAI, Anthropic, Azure, Bedrock, Vertex, and OpenAI-compatible models.",
-      "source_note": null,
-      "description": "TypeScript agent runtime with planning, sub-agents, human-in-the-loop approvals, MCP tools, and OpenTelemetry tracing."
-    },
-    {
       "repo": "vshulcz/deja-vu",
       "name": "deja-vu",
       "category": "infra",
@@ -4715,15 +4651,6 @@
       "list_description": "Standalone admission-control layer for coding-agent orchestrators, implementing the DeepSeek Super-agent authorization design: host-enforced admission tables where messages can never change permissions, explicit/inferred strength, and an off→observe→auto trust ladder with shadow records before autonomy. Polls GitHub issues/PRs, runs any CLI agent (Claude Code, Codex, OpenCode, or custom scripts) in per-ticket git worktrees, and reports back in-thread under a 100-word discipline. (MIT)",
       "source_note": null,
       "description": "Standalone admission-control layer for coding-agent orchestrators, implementing the DeepSeek Super-agent authorization design"
-    },
-    {
-      "repo": "Breadstick-Crumbs/fanout",
-      "name": "fanout",
-      "category": "infra",
-      "origin": "awesome-list",
-      "list_description": "Runs under parallel coding sessions and tests their branches merged together before main, sends a break back to the session that caused it, and stops two sessions doing the same task. Claude Code, Codex, and agents that read AGENTS.md. MIT.",
-      "source_note": null,
-      "description": "Runs under parallel coding sessions and tests their branches merged together before main, sends a break back to the session that caused it, and stops two sessions doing the same task."
     },
     {
       "repo": "withastro/flue",
