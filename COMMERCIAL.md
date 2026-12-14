@@ -2,6 +2,8 @@
 
 **33 candidates reviewed on 14 December 2026**
 
+[Search and compare commercial tools in the Atlas](https://erson.github.io/orchestration-atlas/#commercial)
+
 - [Manage parallel sessions](#session-managers-and-workspaces) · 12 workspaces
 - [Coordinate agents while coding](#coding-agents-and-development-tools) · 12 development tools
 - [Delegate work in the cloud](#cloud-agents-and-team-platforms) · 9 cloud and team platforms

@@ -475,6 +475,7 @@ void render(Commons &scene, string name, int w, int h, float elevation) {
 int main(int argc, char **argv) {
   if (argc == 2 && string(argv[1]) == "lettering") {
     lettering::draw(false);
+    lettering::draw(false, true);
     lettering::draw(true);
     return 0;
   }

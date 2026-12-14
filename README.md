@@ -1,32 +1,47 @@
-<h1 align="center"><a href="https://erson.github.io/orchestration-atlas/"><img src="assets/atlas.svg" alt="Orchestration Atlas" width="100%"></a></h1>
+<h1 align="center"><a href="https://erson.github.io/orchestration-atlas/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/catalog/wordmark-dark.svg">
+  <img src="assets/catalog/wordmark.svg" alt="Orchestration Atlas" width="540">
+</picture></a></h1>
 
-👋 **Welcome to Orchestration Atlas.** Before you spend a weekend building a way to run AI agents together, take a look around. Someone may have built just what you need.
+<p align="center">A field guide to <strong>645 open-source and source-available tools</strong> for running AI agents.</p>
 
-**[Explore 645 projects](https://erson.github.io/orchestration-atlas/)** · [Choose a task](#choose-a-task) · [Commercial tools](COMMERCIAL.md) · [Offline copy](https://github.com/erson/orchestration-atlas/raw/refs/heads/main/catalog.html) · [CSV](data/projects.csv)
+<p align="center"><strong><a href="https://erson.github.io/orchestration-atlas/">Open the Atlas</a></strong> · <a href="#choose-a-task">Browse on GitHub</a></p>
 
-Browse the [project map](https://erson.github.io/orchestration-atlas/#projectMap) or filter open-source and source-available tools by task, language or activity. Compare up to four side by side and share your shortlist.
+<table align="center"><tr>
+<td align="center" valign="top" width="33%"><a href="https://erson.github.io/orchestration-atlas/#projectMap"><img src="assets/catalog/readme/projectMap.webp" alt="" width="240"><br><strong>Map</strong></a></td>
+<td align="center" valign="top" width="33%"><a href="https://erson.github.io/orchestration-atlas/#insights"><img src="assets/catalog/readme/insights.webp" alt="" width="240"><br><strong>Insights</strong></a></td>
+<td align="center" valign="top" width="33%"><a href="https://erson.github.io/orchestration-atlas/#commercial"><img src="assets/catalog/readme/commercial.webp" alt="" width="240"><br><strong>Plans</strong></a></td>
+</tr></table>
+
+Running several agents on one codebase? [Search the directory](https://erson.github.io/orchestration-atlas/#directory) to compare up to four projects and share your shortlist.
+
+- Find busy projects with few stars on the [project map](https://erson.github.io/orchestration-atlas/#projectMap).
+- Check six months of commit history in [Insights](https://erson.github.io/orchestration-atlas/#insights).
+- Compare workflows and plans for [**33 commercial tools**](https://erson.github.io/orchestration-atlas/#commercial) in a [separate guide](COMMERCIAL.md).
+
+[Offline copy](https://github.com/erson/orchestration-atlas/raw/refs/heads/main/catalog.html) · [Downloadable CSV](data/projects.csv) · [Methodology](#methodology)
 
 ## Choose a task
 
-Pick a task to see all matching projects in the explorer, or select a count to browse here. **90d** counts unarchived projects with a default-branch commit in the past 90 days.
+Pick a task to open the explorer or a count to browse here. Counts show unarchived projects with a commit in the last 90 days out of all projects in that category.
 
-| I want to… | 90d/All |
-|---|---:|
-| [Run parallel coding sessions in a terminal](https://erson.github.io/orchestration-atlas/?category=terminal#directory) | [49/61](#parallel-coding-agents--terminal-tuicli) |
-| [Manage coding agents in a desktop or web UI](https://erson.github.io/orchestration-atlas/?category=desktop#directory) | [165/192](#parallel-coding-agents--desktop--web) |
-| [Coordinate a team of agents](https://erson.github.io/orchestration-atlas/?category=swarms#directory) | [84/116](#multi-agent-swarms) |
-| [Repeat an agent loop until a condition is met](https://erson.github.io/orchestration-atlas/?category=loops#directory) | [21/31](#autonomous-loop-runners) |
-| [Delegate a task to an autonomous runner](https://erson.github.io/orchestration-atlas/?category=tasks#directory) | [47/58](#autonomous-task-runners) |
-| [Build on orchestration infrastructure](https://erson.github.io/orchestration-atlas/?category=infra#directory) | [72/84](#agent-infrastructure--primitives) |
-| [Set up a personal assistant](https://erson.github.io/orchestration-atlas/?category=assistants#directory) | [46/58](#personal-assistants) |
-| [Explore the resting collection](https://erson.github.io/orchestration-atlas/?category=resting#directory) | [1/17](#resting) |
-| [Build with a general-purpose agent SDK](https://erson.github.io/orchestration-atlas/?category=adjacent#directory) | [23/28](#adjacent-frameworks-general-purpose-agent-sdks) |
+| Category | I want to… |
+|:---:|---|
+| <a href="https://erson.github.io/orchestration-atlas/?category=terminal#directory"><img alt="Terminal" src="assets/catalog/readme/terminal.webp" width="112"></a> | **[Run parallel coding sessions in a terminal](https://erson.github.io/orchestration-atlas/?category=terminal#directory)**<br>[49/61](#parallel-coding-agents--terminal-tuicli) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=desktop#directory"><img alt="Desktop &amp; web" src="assets/catalog/readme/desktop.webp" width="112"></a> | **[Manage coding agents in a desktop or web UI](https://erson.github.io/orchestration-atlas/?category=desktop#directory)**<br>[165/192](#parallel-coding-agents--desktop--web) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=swarms#directory"><img alt="Swarms" src="assets/catalog/readme/swarms.webp" width="112"></a> | **[Coordinate a team of agents](https://erson.github.io/orchestration-atlas/?category=swarms#directory)**<br>[84/116](#multi-agent-swarms) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=loops#directory"><img alt="Loop runners" src="assets/catalog/readme/loops.webp" width="112"></a> | **[Repeat an agent loop until a condition is met](https://erson.github.io/orchestration-atlas/?category=loops#directory)**<br>[21/31](#autonomous-loop-runners) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=tasks#directory"><img alt="Task runners" src="assets/catalog/readme/tasks.webp" width="112"></a> | **[Delegate a task to an autonomous runner](https://erson.github.io/orchestration-atlas/?category=tasks#directory)**<br>[47/58](#autonomous-task-runners) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=infra#directory"><img alt="Infrastructure" src="assets/catalog/readme/infra.webp" width="112"></a> | **[Build on orchestration infrastructure](https://erson.github.io/orchestration-atlas/?category=infra#directory)**<br>[72/84](#agent-infrastructure--primitives) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=assistants#directory"><img alt="Assistants" src="assets/catalog/readme/assistants.webp" width="112"></a> | **[Set up a personal assistant](https://erson.github.io/orchestration-atlas/?category=assistants#directory)**<br>[46/58](#personal-assistants) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=resting#directory"><img alt="Resting" src="assets/catalog/readme/resting.webp" width="112"></a> | **[Explore the resting collection](https://erson.github.io/orchestration-atlas/?category=resting#directory)**<br>[1/17](#resting) with recent commits |
+| <a href="https://erson.github.io/orchestration-atlas/?category=adjacent#directory"><img alt="Adjacent frameworks" src="assets/catalog/readme/adjacent.webp" width="112"></a> | **[Build with a general-purpose agent SDK](https://erson.github.io/orchestration-atlas/?category=adjacent#directory)**<br>[23/28](#adjacent-frameworks-general-purpose-agent-sdks) with recent commits |
 
 ## Read the signals
 
 Available **638** · Active within 30 days **440** · Combined stars **3.9M**
 
-![Activity across 645 projects. 440 active, 68 recent, 119 slow, 3 stale, 8 archived, 7 unavailable](assets/activity.svg)
+[![Activity across 645 projects. 440 active, 68 recent, 119 slow, 3 stale, 8 archived, 7 unavailable](assets/activity.svg)](https://erson.github.io/orchestration-atlas/#insights)
 
 *Collected 2026-12-08 to 2026-12-14 (UTC) across 9 categories. [Methodology](#methodology)*
 
@@ -976,7 +991,7 @@ After successful Monday discovery, the README editor uses ZenMux to select and a
 
 The starting list, its categories, and its one-line descriptions come from [andyrewlee/awesome-agent-orchestrators](https://github.com/andyrewlee/awesome-agent-orchestrators), released under CC0-1.0. The descriptions here are shortened rewrites; the originals are kept in `data/projects.json` as `list_description`.
 
-The banner uses [ascii.rest](https://ascii.rest/docs/readme/) lettering by [bas3line](https://github.com/bas3line/ascii) in a custom pixel landscape.
+The compass lettering and halftone illustrations are generated in C++. See the [artwork source and rendering instructions](art/README.md) for the editable scenes and renderer credits.
 
 ## License
 
