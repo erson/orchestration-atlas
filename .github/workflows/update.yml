@@ -41,7 +41,7 @@ jobs:
     if: vars.INDEX_UPDATES_DISABLED != 'true'
     runs-on: ubuntu-latest
     # Backstop only: the script's own budget (--max-minutes) ends the work well before this.
-    timeout-minutes: 40
+    timeout-minutes: 46
     permissions:
       contents: write   # commit the refreshed data
       issues: write     # rewrite the candidates issue
@@ -70,15 +70,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/issue_sample.py
 
-      # Reuse the last six completed months until a month rolls over or projects join.
-      - name: Fill missing monthly commit counts
-        if: steps.plan.outputs.metrics == 'true'
-        timeout-minutes: 5
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ secrets.INDEX_TOKEN || github.token }}
-        run: python3 scripts/monthly_commits.py
-
       # Optional: a fine-grained personal access token with no permissions (public read only) in the
       # INDEX_TOKEN secret raises the API limits from 1,000 to 5,000 per hour. Without it the workflow's
       # own token is used.
@@ -87,6 +78,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.INDEX_TOKEN || github.token }}
         run: python3 scripts/update.py --spread --max-minutes 23 --maintenance "$RUNNER_TEMP/maintenance.md"
+
+      - name: Fill monthly history using the refreshed repository statuses
+        if: steps.plan.outputs.metrics == 'true'
+        timeout-minutes: 5
+        env:
+          GH_TOKEN: ${{ secrets.INDEX_TOKEN || github.token }}
+        run: python3 scripts/monthly_commits.py
 
       # Renamed, removed, or failing projects: shown in the job summary and kept in one open issue, which is
       # closed again once data/projects.json is fixed.
@@ -120,6 +118,13 @@ jobs:
           GH_TOKEN: ${{ secrets.INDEX_TOKEN || github.token }}
         run: python3 scripts/update.py --discover --max-minutes 8 --report "$RUNNER_TEMP/candidates.md"
 
+      - name: Monitor vendor plans and collect commercial leads
+        if: steps.plan.outputs.discover == 'true'
+        timeout-minutes: 5
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/commercial_watch.py
+
       - name: Update the review issue
         if: ${{ !cancelled() && steps.plan.outputs.discover == 'true' }}
         env:
@@ -142,15 +147,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          # A discovery-only run can follow an edit to the index before the next metrics run.
-          # Render that edit from the existing cache using the same offline code path.
-          if [ "${{ steps.plan.outputs.metrics }}" != true ]; then
-            python3 scripts/update.py --render-only
-          fi
+          # Include monthly history and commercial scans from this run.
+          python3 scripts/update.py --render-only
           python3 scripts/update.py --check-generated
           git add README.md assets/activity.svg catalog.html data/metrics.json data/candidates.json data/projects.csv data/weekly-history.json
           if [ -f data/issue-samples.json ]; then git add data/issue-samples.json; fi
           if [ -f data/monthly-commits.json ]; then git add data/monthly-commits.json; fi
+          if [ -f data/commercial-watch.json ]; then git add data/commercial-watch.json; fi
           if [ -f data/discovery-state.json ]; then git add data/discovery-state.json; fi
           if [ -f data/discovery-stats.json ]; then git add data/discovery-stats.json; fi
           if git diff --cached --quiet; then
@@ -170,7 +173,9 @@ jobs:
 
   readme-editor:
     needs: update
-    if: github.event_name == 'schedule' && github.event.schedule == '47 5 * * 1' && github.run_attempt == '1'
+    if: >-
+      success() && (github.event_name == 'schedule' && github.event.schedule == '47 5 * * 1' ||
+      github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.task != 'metrics')
     environment: Orchestrate
     runs-on: ubuntu-latest
     timeout-minutes: 4

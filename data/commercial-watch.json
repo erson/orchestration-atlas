@@ -1,0 +1,338 @@
+{
+  "candidates": [
+    "encoredev/encore"
+  ],
+  "date": "2026-12-14",
+  "products": {
+    "AQ (AgentQueue)": {
+      "baseline": "cb2a253bc640fad9748fb3c820fa1bb2f140119f8c8dad98d0b884456df3c00d",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://www.agentqueue.dev/",
+        "Free local and paid cloud plans"
+      ]
+    },
+    "Amp": {
+      "baseline": "4761d5526a9eeaee72d5654b38d4672047119abb003181843a036b9f584c216e",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://ampcode.com/pricing",
+        "Subscription and usage credits"
+      ]
+    },
+    "Armadai": {
+      "baseline": "a24f94d1cef423dcfcb217e635a205432b35f6f015f9e93fed6305dd03527f9c",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://armadai.sh/",
+        "Monthly or annual subscription"
+      ]
+    },
+    "Augment Code": {
+      "baseline": "1924f9d74919e8ab4f23eb0f5299354c9b9478d37d4776438aa0bd2b3b4ab25c",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://www.augmentcode.com/pricing",
+        "Team plans with included usage"
+      ]
+    },
+    "BLACKBOX AI": {
+      "baseline": "1ae400ce95c71bebeb0ce0561fe20df5ab832a97c727be0c7f378f26aa8df228",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://www.blackbox.ai/pricing",
+        "Enterprise contracts"
+      ]
+    },
+    "Claude Code": {
+      "baseline": "28adab0c17043a1d2a17f5baa51fb2a3f183c9499be845905fc0f1a733be0b6a",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://claude.com/pricing",
+        "Paid Claude plans"
+      ]
+    },
+    "ClawIDE": {
+      "baseline": "369face34ec401be6d430204a38547471a929282e251fbad3c8b9f4b23e70d21",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://www.clawide.app/",
+        "Free and Pro"
+      ]
+    },
+    "Coder Agents": {
+      "baseline": "dc3c046d1c13656c2c1fd575f1aa6e6a3ae4f36ae40b841de08282d38e8788e1",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://coder.com/pricing",
+        "Premium and AI Premium"
+      ]
+    },
+    "Conductor": {
+      "baseline": "b28faf24c958f71b6c090835c50839044c1664b57b9c5e4e5af1bdb56090e572",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://www.conductor.build/docs/cloud/faq",
+        "Pro, Teams and Enterprise cloud access"
+      ]
+    },
+    "Cursor": {
+      "baseline": null,
+      "changed": false,
+      "last_ok": null,
+      "readable": false,
+      "source": [
+        "https://cursor.com/pricing",
+        "Individual and team plans"
+      ]
+    },
+    "Devin": {
+      "baseline": "eeea3245a24232f4a61292a9b26d3465a11e33d40e3984d4c2fb7ef97a5dc0bc",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://devin.ai/pricing",
+        "Pro, Max and Enterprise"
+      ]
+    },
+    "Factory": {
+      "baseline": null,
+      "changed": false,
+      "last_ok": null,
+      "readable": false,
+      "source": [
+        "https://factory.ai/pricing",
+        "Free and paid tiers"
+      ]
+    },
+    "GitHub Copilot": {
+      "baseline": "391d23fb7fac7f005a4d493cc469b5f034ce69faf4691bd46763b70f8d217916",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://github.com/features/copilot/plans",
+        "Individual and organization plans"
+      ]
+    },
+    "GitKraken Desktop": {
+      "baseline": "5e2b2a4252828bced558879f608eff132aa36184afe158b79aacf7c1aeac2224",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://www.gitkraken.com/pricing",
+        "Paid desktop plans"
+      ]
+    },
+    "GitLab Duo Agent Platform": {
+      "baseline": "551aa4b0218fd28b3b3a93453b5b9e984d7f8d38b242302caf077c96e703a193",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://docs.gitlab.com/subscriptions/gitlab_credits/",
+        "GitLab Credits"
+      ]
+    },
+    "Google Antigravity": {
+      "baseline": "d6e26582a44bd33055eaef3558e69aaa9e0e222b11b53dac6b521b7b4f22995e",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://antigravity.google/pricing",
+        "Google AI Pro and Ultra"
+      ]
+    },
+    "JetBrains Air": {
+      "baseline": null,
+      "changed": false,
+      "last_ok": null,
+      "readable": false,
+      "source": [
+        "https://www.jetbrains.com/store/ai/?billing=monthly",
+        "Optional JetBrains AI plans"
+      ]
+    },
+    "Kilo Code": {
+      "baseline": "29f7289c67ead89eb12c6dbbdd94dbd93855c030fee6c2db386b9f691cc935aa",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://kilo.ai/pricing",
+        "Teams and Enterprise"
+      ]
+    },
+    "Kiro": {
+      "baseline": "ae51424151c4b1d854a09a89a4f0057344836bd8c8cbd290f6ea5926ac885a9b",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://kiro.dev/pricing/",
+        "Pro tiers and add-on credits"
+      ]
+    },
+    "Morphy": {
+      "baseline": "37abd9437d1b79bf28f64bdebdec0c5b64bd778cafecbb0424a2ee8ffb14140e",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://www.appmorphy.com/pricing",
+        "Free and Pro"
+      ]
+    },
+    "Muster": {
+      "baseline": "fb725558852f8f22b694b59440cf2da43c189c34418efc6c03ad4f3266564182",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://musterup.dev/",
+        "Free and Pro"
+      ]
+    },
+    "Offrun": {
+      "baseline": "6019842b9515ee4c2bb45bda6f9dc209eba0dd06f6290c6685fdd15dd151300b",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://offrun.dev/",
+        "Starter and Pro"
+      ]
+    },
+    "Ona": {
+      "baseline": "6bd1b22127c4581d151c439d5f03aa1f93ef8d2123528d048daa6eb724a443c5",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://ona.com/enterprise",
+        "Enterprise sales"
+      ]
+    },
+    "OpenAI Codex": {
+      "baseline": "c63b687211ef3ef944cfedf966f025f59c06e0a805ac36acdad538e08309538e",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+        "Paid ChatGPT plans"
+      ]
+    },
+    "PapAgent": {
+      "baseline": "33ed4a7648146233e7522c5a41fbd9fc9e3d7abf54272c284f024144b999d070",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://papagent.com/",
+        "One-time license per Mac"
+      ]
+    },
+    "Replit Agent": {
+      "baseline": null,
+      "changed": false,
+      "last_ok": null,
+      "readable": false,
+      "source": [
+        "https://replit.com/pricing",
+        "Subscription and usage billing"
+      ]
+    },
+    "Shuriken": {
+      "baseline": "e90161265dfbf3bcaeb7a98900ae3a9f18d0fbf471e3981d7a5f949e877d5543",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://shuriken.sh/",
+        "Free and Pro"
+      ]
+    },
+    "Sledbot": {
+      "baseline": "240a22af5eae2b4cac4e12f8689c75c6412c6ac4f16f1808aba9c4c7d77b4f15",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://www.macsuite.app/apps/sledbot",
+        "One-time MacSuite license"
+      ]
+    },
+    "Tembo": {
+      "baseline": "244dd678839a94403b4f61ef3d62b5f3521044e66127a47f0b6d1487cc08f36f",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://www.tembo.io/pricing",
+        "Pro and Max"
+      ]
+    },
+    "Verdent": {
+      "baseline": "365751f1cfafc9f39803ce4aef851107771787b3f900fd4e9a2107fbaac529d4",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://www.verdent.ai/pricing",
+        "Tiered subscriptions"
+      ]
+    },
+    "VibeiDE": {
+      "baseline": "ad668a6af7517a5c0d31218cbaa171d472a7b1ab216475c1a9220bb7219d1bc1",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://vibeide.dev/",
+        "Monthly or annual subscription"
+      ]
+    },
+    "Warp": {
+      "baseline": "5e6e4ca45f9bc0a62daa1a658dbc670cc3fb2328721e0c6913a0608f18729891",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://www.warp.dev/pricing?product=warp",
+        "Paid plans and metered usage"
+      ]
+    },
+    "Zed": {
+      "baseline": "9e1704b748b491b203d374ad85256bc322cd75abc6d3a67e0a8268a18a69ce33",
+      "changed": false,
+      "last_ok": "2026-12-14",
+      "readable": true,
+      "source": [
+        "https://zed.dev/pricing",
+        "Paid plans and usage billing"
+      ]
+    }
+  }
+}

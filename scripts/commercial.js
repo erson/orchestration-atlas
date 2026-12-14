@@ -39,6 +39,11 @@ const commercial = (() => {
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     link.append(' ', icon('out'));
+    if (plan && tool.notice) {
+      const note = node('small', tool.notice);
+      note.className = 'plan-note';
+      link.append(note);
+    }
     return link;
   }
 
@@ -95,7 +100,8 @@ const commercial = (() => {
     }
   }
 
-  el('guideDate').textContent = products.length + ' products · Reviewed ' + reviewed;
+  el('guideDate').textContent = products.length + ' products · Reviewed ' + reviewed +
+    (catalog.commercial.checked ? ' · Plan scan ' + catalog.commercial.checked : '');
   const filters = categories.map((label) => {
     const b = node('button');
     b.append(node('span', labels[label] || label || 'All tools'), node('b'));

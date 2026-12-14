@@ -413,3 +413,10 @@
     font-size: 14px;
   }
 }
+.plan-note {
+  display: block;
+  color: #884817;
+  font-size: .83em;
+  font-weight: 550;
+  margin-top: .25em;
+}

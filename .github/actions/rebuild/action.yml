@@ -1,0 +1,14 @@
+name: Rebuild Atlas
+description: Render changed C++ artwork and rebuild all offline outputs
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        if ! command -v magick >/dev/null && ! command -v convert >/dev/null; then
+          sudo apt-get update -qq
+          sudo apt-get install -y imagemagick
+        fi
+        python3 art/render.py --if-needed
+        python3 scripts/update.py --render-only
+        python3 scripts/update.py --check-generated

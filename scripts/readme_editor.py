@@ -1,7 +1,8 @@
-"""Build a weekly README brief from verified index changes using one ZenMux request."""
+"""Build a verified weekly brief with optional ZenMux selection."""
 
 import json
 import os
+from http.client import HTTPException
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 import re
@@ -21,7 +22,7 @@ def load(name):
 
 
 def git(*args):
-    return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
+    return subprocess.check_output(["git", *args], cwd=ROOT, encoding="utf-8").strip()
 
 
 def snapshot_figure(metrics, component="spec"):
@@ -54,7 +55,8 @@ def render(state):
     else:
         sentences = [f"{r} {e}." for r, e in rows]
         body = " ".join(sentences) if state["layout"] == "paragraph" else "\n".join("- " + s for s in sentences)
-    return f"## What changed\n\n*Weekly editor’s picks · {day} (UTC)*\n\n{body}"
+    return (f"## What changed\n\n*Week of {day} (UTC)* · "
+            f"[Explore weekly changes](https://erson.github.io/orchestration-atlas/#changes)\n\n{body}")
 
 
 def facts(today, baseline):
@@ -76,6 +78,38 @@ def facts(today, baseline):
     return [f for group in (added, pending, releases) for f in group[:8] if REPO.fullmatch(f["repo"])]
 
 
+def parse_selection(content, items):
+    if isinstance(content, list):
+        content = "".join(p["text"] for p in content if isinstance(p, dict) and p.get("type") == "text")
+    if isinstance(content, str):
+        content = content.strip().lstrip("\ufeff")
+        fence = re.fullmatch(r"`{3}(?:json)?\s*(.*?)\s*`{3}", content, re.S | re.I)
+        draft = json.loads(fence[1] if fence else content)
+    else:
+        draft = content
+    if not isinstance(draft, dict):
+        raise ValueError("invalid editorial response")
+    indices = draft["indices"]
+    if (draft["layout"] not in LAYOUTS or not isinstance(indices, list) or not 1 <= len(indices) <= 5
+            or not all(type(i) is int and 0 <= i < len(items) for i in indices) or len(set(indices)) != len(indices)):
+        raise ValueError("invalid editorial selections")
+    if draft.get("snapshot", "spec") not in {"spec", "stat"}:
+        raise ValueError("invalid snapshot design")
+    return {"layout": draft["layout"], "snapshot": draft.get("snapshot", "spec"), "items": [items[i] for i in indices]}
+
+
+def fallback(items):
+    # Alternate event types and show a repository only once.
+    picks, seen = [], set()
+    groups = [[item for item in items if item["kind"] == kind] for kind in KINDS]
+    for i in range(max(map(len, groups))):
+        for group in groups:
+            if i < len(group) and group[i]["repo"].lower() not in seen:
+                seen.add(group[i]["repo"].lower())
+                picks.append(group[i])
+    return {"layout": "bullets", "snapshot": "spec", "items": picks[:5]}
+
+
 def choose(items, key):
     prompt = ("Edit the English weekly brief for an index of agent orchestrators. Select one to five "
               "distinct fact indices (zero-based), order by reader interest, and choose paragraph, bullets, "
@@ -88,17 +122,11 @@ def choose(items, key):
                                        "provider": {"fallback": os.environ.get("MODEL_HY4") or "tencent/hy4-flash"},
                                        "messages": [{"role": "system", "content": prompt},
                                                     {"role": "user", "content": json.dumps(items)}],
-                                       "max_tokens": 512}).encode())
+                                       "response_format": {"type": "json_object"},
+                                       "max_tokens": 1536}).encode())
     with urlopen(request, timeout=45) as response:
         content = json.loads(response.read(131072))["choices"][0]["message"]["content"]
-    draft = json.loads(content)
-    indices = draft["indices"]
-    if (draft["layout"] not in LAYOUTS or not isinstance(indices, list) or not 1 <= len(indices) <= 5
-            or not all(type(i) is int and 0 <= i < len(items) for i in indices) or len(set(indices)) != len(indices)):
-        raise ValueError("invalid editorial selections")
-    if draft.get("snapshot", "spec") not in {"spec", "stat"}:
-        raise ValueError("invalid snapshot design")
-    return {"layout": draft["layout"], "snapshot": draft.get("snapshot", "spec"), "items": [items[i] for i in indices]}
+    return parse_selection(content, items)
 
 
 def main():
@@ -107,8 +135,6 @@ def main():
     if previous and date.fromisoformat(previous["date"]).isocalendar()[:2] == today.isocalendar()[:2]:
         return "This week’s brief is already published."
     key = os.environ.get("ZENMUX_API_KEY")
-    if not key:
-        return "Skipped because the environment secret is unavailable."
     baseline = previous.get("revision") or git("rev-list", "--first-parent", "-1", "--before=7 days ago", "HEAD")
     if baseline and not re.fullmatch(r"[0-9a-f]{40}", baseline):
         raise ValueError("invalid baseline revision")
@@ -117,18 +143,27 @@ def main():
     new_items = [item for item in items if item not in observed]
     if not new_items:
         return "No new findings to publish."
-    draft = {**choose(new_items, key), "date": today.isoformat(),
+    try:
+        selection = choose(new_items, key) if key else fallback(new_items)
+        method = "ZenMux" if key else "local selection (no key)"
+    except (OSError, ValueError, KeyError, TypeError, IndexError, HTTPException) as exc:
+        # Never log credentials, raw provider output or generated prose.
+        method = f"local selection after {type(exc).__name__}"
+        selection = fallback(new_items)
+    if not method.startswith("ZenMux"):
+        print(f"::warning::Weekly brief used {method}.")
+    draft = {**selection, "date": today.isoformat(),
              "revision": git("rev-parse", "HEAD"), "observed": items}
     render(draft)
     temporary = STATE.with_suffix(".tmp")
     temporary.write_text(json.dumps(draft, indent=2) + "\n", encoding="utf-8")
     temporary.replace(STATE)
-    return "Selected and validated this week’s README findings."
+    return f"Validated {len(selection['items'])} findings via {method}."
 
 
 if __name__ == "__main__":
-    try:
-        print(main())
-    except (OSError, ValueError, KeyError, TypeError, IndexError, subprocess.SubprocessError) as exc:
-        # Avoid exposing credentials or raw provider responses in Actions logs.
-        print(f"::warning::README editor skipped ({type(exc).__name__}). Previous brief retained.")
+    result = main()
+    print(result)
+    if os.environ.get("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as log:
+            print("## Weekly README\n\n" + result, file=log)

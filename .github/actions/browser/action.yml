@@ -1,0 +1,18 @@
+name: Atlas browser checks
+description: Test catalog interactions, responsive layouts and artwork in Chrome
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        ATLAS_SCREENSHOTS: ${{ runner.temp }}/atlas-screenshots
+      run: |
+        npm ci --prefix scripts/browser --ignore-scripts --no-fund --no-audit
+        npm --prefix scripts/browser test
+    - if: failure()
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+      with:
+        name: atlas-screenshots-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/atlas-screenshots
+        retention-days: 7
+        if-no-files-found: ignore

@@ -1,11 +1,8 @@
 name: Publish catalog
 on:
-  push:
-    branches: [main]
-    paths: [catalog.html, .github/workflows/pages.yml]
-  # Index refreshes push with the workflow token and skip push-triggered CI.
+  # Wait for validation and any generated-file sync. Bot commits skip push CI.
   workflow_run:
-    workflows: ["Update index"]
+    workflows: ["Update index", "Validate"]
     branches: [main]
     types: [completed]
   workflow_dispatch:
@@ -20,9 +17,13 @@ jobs:
   # deploy-pages can look the artifact up before it is visible and fail with
   # "No artifacts named github-pages" (actions/deploy-pages#451).
   build:
-    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event != 'pull_request' &&
+       github.event.workflow_run.head_repository.full_name == github.repository)
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     permissions:
       contents: read
     steps:
@@ -30,9 +31,12 @@ jobs:
         with:
           ref: main
           persist-credentials: false
+      - name: Verify the exact files being published
+        run: python3 scripts/update.py --check-generated
+      - uses: ./.github/actions/browser
       - name: Prepare the static catalog
         run: install -D -m 644 catalog.html public/index.html
-      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: public
           retention-days: 1
@@ -49,4 +53,4 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - id: deploy
-        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
