@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="300" viewBox="0 0 512 300">
+<title>Project activity across the index. 438 active, 68 recent, 120 slow, 3 stale, 8 archived, 8 unavailable</title>
+<rect width="100%" height="100%" rx="12" fill="#101931"/>
+<g font-family="system-ui, sans-serif" font-size="21" fill="#edf5ff">
+<text x="18" y="37" font-weight="bold">All 645 projects</text>
+<text x="418" y="37" text-anchor="end" fill="#bfcee8">Count</text>
+<text x="494" y="37" text-anchor="end" fill="#bfcee8">Share</text>
+<text x="18" y="82">Active</text>
+<rect x="158" y="68" width="200" height="14" rx="3" fill="#263453"/>
+<rect x="158" y="68" width="135.81" height="14" rx="3" fill="#75edd0"/>
+<text x="418" y="82" text-anchor="end" font-weight="bold">438</text>
+<text x="494" y="82" text-anchor="end" fill="#bfcee8">68%</text>
+<text x="18" y="120">Recent</text>
+<rect x="158" y="106" width="200" height="14" rx="3" fill="#263453"/>
+<rect x="158" y="106" width="21.09" height="14" rx="3" fill="#ffdc88"/>
+<text x="418" y="120" text-anchor="end" font-weight="bold">68</text>
+<text x="494" y="120" text-anchor="end" fill="#bfcee8">11%</text>
+<text x="18" y="158">Slow</text>
+<rect x="158" y="144" width="200" height="14" rx="3" fill="#263453"/>
+<rect x="158" y="144" width="37.21" height="14" rx="3" fill="#ffab75"/>
+<text x="418" y="158" text-anchor="end" font-weight="bold">120</text>
+<text x="494" y="158" text-anchor="end" fill="#bfcee8">19%</text>
+<text x="18" y="196">Stale</text>
+<rect x="158" y="182" width="200" height="14" rx="3" fill="#263453"/>
+<rect x="158" y="182" width="0.93" height="14" rx="3" fill="#ff909e"/>
+<text x="418" y="196" text-anchor="end" font-weight="bold">3</text>
+<text x="494" y="196" text-anchor="end" fill="#bfcee8">&lt;1%</text>
+<text x="18" y="234">Archived</text>
+<rect x="158" y="220" width="200" height="14" rx="3" fill="#263453"/>
+<rect x="158" y="220" width="2.48" height="14" rx="3" fill="#bdafff"/>
+<text x="418" y="234" text-anchor="end" font-weight="bold">8</text>
+<text x="494" y="234" text-anchor="end" fill="#bfcee8">1%</text>
+<text x="18" y="272">Unavailable</text>
+<rect x="158" y="258" width="200" height="14" rx="3" fill="#263453"/>
+<rect x="158" y="258" width="2.48" height="14" rx="3" fill="#97a8c7"/>
+<text x="418" y="272" text-anchor="end" font-weight="bold">8</text>
+<text x="494" y="272" text-anchor="end" fill="#bfcee8">1%</text>
+</g>
+</svg>

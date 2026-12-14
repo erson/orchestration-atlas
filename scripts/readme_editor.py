@@ -25,21 +25,12 @@ def git(*args):
 
 
 def snapshot_figure(metrics, component="spec"):
-    """GitHub Markdown editions of MDXCN Spec and Stat."""
+    """Inline metrics wrap between words on narrow GitHub views."""
     if component == "stat":
-        lines = [str(value) + "  " + label for label, value in metrics]
-    elif component == "spec":
-        width = max(len(label) for label, _ in metrics)
-        lines = [f"{label:<{width}}   {value}" for label, value in metrics]
-    else:
-        raise ValueError("unsupported MDXCN snapshot component")
-    title = " [ INDEX SNAPSHOT ] "
-    width = max(len(title) + 8, max(map(len, lines)) + 4)
-    border = "+" + "-" * width + "+"
-    padding = "|" + " " * width + "|"
-    frame = ["+" + title.center(width, "-") + "+", padding,
-             *(f"|  {line:<{width - 4}}  |" for line in lines), padding, border]
-    return "\n".join(["```text", *frame, "```"])
+        return " · ".join(f"**{value}** {label.lower()}" for label, value in metrics)
+    if component == "spec":
+        return " · ".join(f"{label} **{value}**" for label, value in metrics)
+    raise ValueError("unsupported MDXCN snapshot component")
 
 
 def render(state):
