@@ -14,6 +14,7 @@ GraphQL API in batches; contributors come from the REST API, because GraphQL doe
 """
 
 import argparse
+import base64
 import concurrent.futures as cf
 import csv
 import html
@@ -60,7 +61,7 @@ README_BATCH = 10
 README_CHARS = 60_000
 README_PATHS = ["README.md", "readme.md", "Readme.md", "README.MD", "README.markdown", "README.rst",
                 "README.txt", "README", "docs/README.md"]
-RELEASE_PAGES = 20                         # at most 2,000 releases read per repository
+RELEASE_PAGES = 40                         # at most 4,000 releases read per repository
 REST_WORKERS = 2                           # GitHub asks clients to avoid concurrent requests; keep this small
 RESERVE = 100                              # pause when fewer calls or points than this are left
 TRANSIENT = {500, 502, 503, 504}           # retried; a failure keeps the previous snapshot
@@ -99,7 +100,9 @@ METHOD = """## Methodology
 
 **What costs money?** Some projects offer paid cloud or team plans alongside their public code. The atlas tracks source licenses. Check each project's pricing page for hosting, model usage and seats.
 
-**When we measure.** The daily run refreshes roughly a seventh of the index, oldest first. We calculate activity from the default branch on each project's collection date (UTC). We keep the last snapshot after temporary failures. Contributor lists refresh every 30 days, other metrics every 7.
+**When we measure.** The daily run refreshes roughly a seventh of the index, oldest first. We calculate activity from the default branch on each project's collection date (UTC). We keep the last snapshot after temporary failures. Contributor lists refresh every 30 days, repository metrics every 7.
+
+**What the charts count.** The [project map](https://erson.github.io/orchestration-atlas/#projectMap) splits measured projects at the median on each axis. Zeros count. Missing values stay outside the plot. The [six-month view](https://erson.github.io/orchestration-atlas/#insights) uses [monthly GitHub commit totals](data/monthly-commits.json) on the default branch for complete UTC months. A month before the repository was created is unknown. Consistency comparisons use only projects with six measurements. Commits count changes to the repository and cannot tell us how valuable the work was.
 
 <details><summary>How to read the fields and their limits</summary>
 
@@ -135,6 +138,8 @@ To add a project, append its `repo`, `name`, `category`, `origin` and `descripti
 2. Regenerate the README, activity chart, CSV and explorer with `python3 scripts/update.py --render-only`.
 
 <details><summary>Refreshing metrics and reviewing candidates</summary>
+
+Run `python3 scripts/monthly_commits.py` to fill missing histories or roll forward to the latest six complete months. Then rebuild the explorer with `python3 scripts/update.py --render-only`.
 
 Run `python3 scripts/update.py` to refresh old records. Add a flag to change what it does.
 
@@ -816,8 +821,6 @@ def check_data(doc):
         for key in ("name", "description"):
             if not isinstance(p.get(key), str) or not p[key].strip():
                 problems.append(f"{where}: `{key}` is missing or empty")
-        if "guide_task" in p and (not isinstance(p["guide_task"], str) or not p["guide_task"].strip()):
-            problems.append(f"{where}: `guide_task` must be a non-empty string")
         if p.get("category") not in ids:
             problems.append(f"{where}: unknown category `{p.get('category')}` (known: {', '.join(ids)})")
         if p.get("origin") not in ORIGINS:
@@ -1394,15 +1397,27 @@ HISTORY_FILE = ROOT / "data" / "weekly-history.json"
 
 
 def render_explorer(doc, rows, weeks=None):
-    keys = ("repo", "name", "category", "status", "language", "stars", "features", "description",
+    keys = ("repo", "name", "category", "status", "language", "stars", "forks", "features", "description",
             "contributors", "commits_90d", "latest_release_at", "last_commit_at", "license",
-            "top_author_share", "releases_12m", "fetched_at", "commits_all_time", "open_issues", "closed_issues")
+             "top_author_share", "releases_12m", "fetched_at", "commits_all_time", "open_issues",
+             "closed_issues", "open_prs", "created_at", "releases_12m_capped")
     entries = [{k: r.get(k) for k in keys} for r in rows]
+    monthly_file = ROOT / "data/monthly-commits.json"
+    monthly = json.loads(monthly_file.read_text(encoding="utf-8")) if monthly_file.exists() else {}
+    months = monthly.get("months", [])
+    if monthly and (len(months) != 6 or months != sorted(set(months)) or
+                    not all(re.fullmatch(r"\d{4}-(0[1-9]|1[0-2])", m) for m in months)):
+        raise ValueError("Monthly history must have six ordered YYYY-MM periods")
     sample_file = ROOT / "data/issue-samples.json"
     samples = json.loads(sample_file.read_text()) if sample_file.exists() else {}
     for entry in entries:
+        counts = monthly.get("repos", {}).get(entry["repo"].lower())
+        if counts is not None:
+            if len(counts) != len(months) or any(n is not None and (type(n) is not int or n < 0) for n in counts):
+                raise ValueError(f"Invalid monthly history for {entry['repo']}")
+            entry["monthly"] = counts
         sample = samples.get(entry["repo"].lower())
-        if sample:
+        if sample and entry["status"] not in ("Unavailable", "Not fetched"):
             entry["issues"] = {k: v for k, v in sample.items() if k != "cache"}
         for key in ("latest_release_at", "last_commit_at", "fetched_at"):
             entry[key] = (entry[key] or "")[:10]
@@ -1410,13 +1425,32 @@ def render_explorer(doc, rows, weeks=None):
     snapshot = "unknown" if not dates else " to ".join(dict.fromkeys((dates[0], dates[-1])))
     if weeks is None:
         weeks = history.load(HISTORY_FILE)["weeks"]
-    payload = {"snapshot": snapshot, "projects": entries, "history": weeks,
+    payload = {"snapshot": snapshot, "projects": entries, "history": weeks, "months": months,
                "categories": {c["id"]: TASKS.get(c["id"], c["title"]) for c in doc["categories"]}}
     # JSON script contents must never contain an HTML closing tag from a project description.
     encoded = json.dumps(payload, separators=(",", ":")).replace("<", r"\u003c")
-    template = (ROOT / "scripts/catalog.html").read_text(encoding="utf-8")
-    modules = ("project-map.js", "inspect.js", "history.js", "share-view.js")
-    scripts = "\n".join((ROOT / "scripts" / name).read_text(encoding="utf-8") for name in modules)
+    # Pages and the downloadable edition share one offline document.
+    source = ROOT / "scripts"
+    assets = ROOT / "assets/catalog"
+    template = (source / "catalog.html").read_text(encoding="utf-8")
+    css = (source / "catalog.css").read_text(encoding="utf-8")
+    css += "\n" + (source / "stories.css").read_text(encoding="utf-8")
+    modules = ("directory.js", "project-map.js", "inspect.js", "history.js", "share-view.js",
+               "insights.js", "stories.js", "catalog.js")
+    scripts = "\n".join((source / name).read_text(encoding="utf-8") for name in modules)
+    licenses = "\n".join((assets / name).read_text(encoding="utf-8")
+                         for name in ("Inter-OFL.txt", "Fraunces-OFL.txt"))
+    template = template.replace("/*__CATALOG_CSS__*/", css).replace("__FONT_LICENSES__", html.escape(licenses))
+    files = {"wordmark.svg": "image/svg+xml", "compass.svg": "image/svg+xml",
+             "plaza.webp": "image/webp", "mobile.webp": "image/webp",
+             "inter.woff2": "font/woff2", "fraunces.woff2": "font/woff2"}
+    for cover in (assets / "covers").glob("*.webp"):
+        files[f"covers/{cover.name}"] = "image/webp"
+    for name, mime in files.items():
+        content = base64.b64encode((assets / name).read_bytes()).decode("ascii")
+        template = template.replace(f"asset:{name}", f"data:{mime};base64,{content}")
+    if "asset:" in template:
+        raise ValueError("Missing embedded catalog asset")
     return template.replace("/*__EXPLORER_MODULES__*/", scripts).replace("__CATALOG_JSON__", encoded)
 
 
@@ -1429,7 +1463,6 @@ def render_readme(doc, rows, features):
     editorial = json.loads(readme_editor.STATE.read_text()) if readme_editor.STATE.exists() else {}
     metrics = [("Available", f"{len(live):,}"), ("Active within 30 days", f"{active:,}"),
                ("Combined stars", short_num(sum(r.get("stars") or 0 for r in live)))]
-    examples = [r for r in rows if r.get("guide_task") and r["status"] not in ("Archived", "Unavailable")]
     parts = [
         f'<h1 align="center"><a href="{EXPLORER_URL}"><img src="assets/atlas.svg" alt="{TITLE}" width="100%"></a></h1>', "",
         f"👋 **Welcome to {TITLE}.** Before you spend a weekend building a way to run AI agents "
@@ -1441,23 +1474,18 @@ def render_readme(doc, rows, features):
         f"Browse the [project map]({EXPLORER_URL}#projectMap) or filter open-source and source-available "
         "tools by task, language or activity. Compare up to four side by side and share your shortlist.", "",
         "## Choose a task", "",
+        "Pick a task to see all matching projects in the explorer, or select a count to browse here. "
+        "**90d** counts unarchived projects with a default-branch commit in the past 90 days.", "",
+        "| I want to… | 90d/All |", "|---|---:|",
     ]
-    if examples:
-        parts.extend(f"- {name_link(r)} — {untrusted(r['guide_task'])}" for r in examples)
-        parts.append("")
-        if len(examples) >= 2:
-            comparison = "&".join(f"compare={r['repo']}" for r in examples[:4])
-            parts += [f"[Compare these tools →]({EXPLORER_URL}?{comparison}#shortlist)", ""]
     collections = [(c, [r for r in rows if r["category"] == c["id"]]) for c in cats]
-    parts += ["Choose a task to jump to its list. **90d** counts unarchived projects with a "
-              "default-branch commit in the past 90 days.", "",
-              "| I want to… | 90d/All |", "|---|---:|"]
     for cat, members in collections:
         if not members:
             continue
         lively = sum(r["status"] in ("Active", "Recent") for r in members)
         title = TASKS.get(cat["id"], cat["title"])
-        parts.append(f"| [{title}](#{anchor(cat['title'])}) | **{lively}**/{len(members)} |")
+        parts.append(f"| [{title}]({EXPLORER_URL}?category={cat['id']}#directory) "
+                     f"| [{lively}/{len(members)}](#{anchor(cat['title'])}) |")
     parts += ["", "## Read the signals", "",
               readme_editor.snapshot_figure(metrics, editorial.get("snapshot", "spec")), "",
               f"![Activity across {len(rows):,} projects. {activity_summary(activity_counts(rows))}](assets/activity.svg)", "",

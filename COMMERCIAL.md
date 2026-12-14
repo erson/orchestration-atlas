@@ -1,8 +1,10 @@
 # Commercial tools for coordinating coding agents
 
-**33 candidates reviewed on 14 December 2026** · [12 workspaces](#session-managers-and-workspaces) · [12 development tools](#coding-agents-and-development-tools) · [9 cloud and team platforms](#cloud-agents-and-team-platforms)
+**33 candidates reviewed on 14 December 2026**
 
-Start with [Warp](#session-managers-and-workspaces) for terminal sessions, [JetBrains Air](#coding-agents-and-development-tools) for work inside an IDE or [Devin](#cloud-agents-and-team-platforms) for delegated cloud work.
+- [Manage parallel sessions](#session-managers-and-workspaces) · 12 workspaces
+- [Coordinate agents while coding](#coding-agents-and-development-tools) · 12 development tools
+- [Delegate work in the cloud](#cloud-agents-and-team-platforms) · 9 cloud and team platforms
 
 Each product documents a way to supervise multiple agent sessions, assign work to subagents or coordinate coding tasks. The product name links to the workflow. The second link shows the commercial offering. Some vendors charge only for cloud capacity, model usage or team features. An agent provider may bill separately.
 

@@ -8,7 +8,7 @@ name: Update index
 # - The script exits after 3 batches in a row fail completely (bad token, GitHub outage).
 # - Set the repository variable INDEX_UPDATES_DISABLED to "true" to switch the workflow off.
 # At most 36 scheduled runs in a month (31 daily + 5 weekly). The script budgets are 25 min for metrics
-# and 8 min for discovery. Standard GitHub-hosted runners are free while the repository is public.
+# plus up to 5 min for monthly history and 8 min for discovery.
 #
 # Security:
 # - Actions are pinned to a commit SHA, so a moved tag cannot change what runs here.
@@ -70,9 +70,18 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/issue_sample.py
 
+      # Reuse the last six completed months until a month rolls over or projects join.
+      - name: Fill missing monthly commit counts
+        if: steps.plan.outputs.metrics == 'true'
+        timeout-minutes: 5
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.INDEX_TOKEN || github.token }}
+        run: python3 scripts/monthly_commits.py
+
       # Optional: a fine-grained personal access token with no permissions (public read only) in the
       # INDEX_TOKEN secret raises the API limits from 1,000 to 5,000 per hour. Without it the workflow's
-      # own token is used. Only the two fetch steps see it.
+      # own token is used.
       - name: Refresh metrics and README
         if: steps.plan.outputs.metrics == 'true'
         env:
@@ -141,6 +150,7 @@ jobs:
           python3 scripts/update.py --check-generated
           git add README.md assets/activity.svg catalog.html data/metrics.json data/candidates.json data/projects.csv data/weekly-history.json
           if [ -f data/issue-samples.json ]; then git add data/issue-samples.json; fi
+          if [ -f data/monthly-commits.json ]; then git add data/monthly-commits.json; fi
           if [ -f data/discovery-state.json ]; then git add data/discovery-state.json; fi
           if [ -f data/discovery-stats.json ]; then git add data/discovery-stats.json; fi
           if git diff --cached --quiet; then

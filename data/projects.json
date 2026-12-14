@@ -641,8 +641,7 @@
       "origin": "awesome-list",
       "list_description": "Desktop workspace that runs and supervises teams of coding agents from planning to merge: project-aware orchestration splits work into workers with isolated workspaces, tracked on a live Kanban with PRs, CI, and review, plus iPhone and Android apps. Claude Code, Codex, and 30+ harnesses.",
       "source_note": null,
-      "description": "IDE that plans work, spawns agents, and fixes CI failures and merge conflicts unprompted.",
-      "guide_task": "Route failed CI checks and review comments to the agent that owns the branch."
+      "description": "IDE that plans work, spawns agents, and fixes CI failures and merge conflicts unprompted."
     },
     {
       "repo": "izll/agent-session-manager-desktop",
@@ -849,8 +848,7 @@
       "origin": "awesome-list",
       "list_description": "Agentic development environment running parallel agents against any model provider.",
       "source_note": null,
-      "description": "Agentic development environment running parallel agents with any model provider.",
-      "guide_task": "Run agents in separate Git worktrees and compare their diffs."
+      "description": "Agentic development environment running parallel agents with any model provider."
     },
     {
       "repo": "evoelsewhere/evo-harness",
@@ -4866,8 +4864,7 @@
       "list_description": "",
       "source_note": null,
       "description": "Self-hosted control plane dispatching tasks to agent runtimes and tracking runs, schedules, and spend.",
-      "how_found": "jqueryscript awesome-claude-code",
-      "guide_task": "Track spending alongside agent runs in a self-hosted dashboard."
+      "how_found": "jqueryscript awesome-claude-code"
     },
     {
       "repo": "clawfleet/ClawFleet",

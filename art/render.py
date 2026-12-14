@@ -1,0 +1,54 @@
+"""Rebuild the Atlas dioramas using a C++20 compiler and ImageMagick 7."""
+import argparse
+import os
+from pathlib import Path
+from subprocess import run
+from tempfile import TemporaryDirectory
+
+ROOT = Path(__file__).resolve().parent
+SCENES = {"plaza": (1920, 1080), "mobile": (1080, 1920), "mark": (1024, 1024),
+          "terminal": (1024, 850)}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, default=ROOT.parent / "assets/catalog")
+    parser.add_argument("--preview", action="store_true")
+    parser.add_argument("--only", choices=[*SCENES, "lettering", "covers"])
+    options, settings = parser.parse_known_args()
+    out = options.out.resolve()
+    out.mkdir(exist_ok=True, parents=True)
+    with TemporaryDirectory() as temp:
+        work = Path(temp)
+        exe = work / ("atlas.exe" if os.name == "nt" else "atlas")
+        run([os.environ.get("CXX", "clang++"), "-std=c++20", "-O3",
+             ROOT / "atlas.cpp", "-o", exe], check=True, cwd=work)
+        if options.only in (None, "lettering"):
+            run([exe, "lettering"], check=True, cwd=work)
+            for logo in ("wordmark.svg", "compass.svg"):
+                (out / logo).write_bytes((work / logo).read_bytes())
+        if options.preview:
+            settings.extend(["--samples=4", "--ss=1"])
+        if options.only in (None, "covers"):
+            w, h = (480, 270) if options.preview else (960, 540)
+            run([exe, "covers", str(w), str(h)], check=True, cwd=work)
+            (out / "covers").mkdir(exist_ok=True)
+            for raw in sorted(work.glob("*.rgba")):
+                dest = out / "covers" / (raw.stem + ".webp")
+                run(["magick", "-size", f"{w}x{h}", "-depth", "8", "rgba:" + raw.name,
+                     "-quality", "90", "-define", "webp:alpha-quality=100", dest], cwd=work, check=True)
+                print(dest)
+        for name, (w,h) in SCENES.items():
+            if options.only and name != options.only:
+                continue
+            if options.preview:
+                w, h = w // 2, h // 2
+            run([exe, name, str(w), str(h), *settings], check=True, cwd=work)
+            dest = out / (name + ".webp")
+            run(["magick", "-size", f"{w}x{h}", "-depth", "8", f"rgba:{name}.rgba",
+                 "-quality", "94", "-define", "webp:alpha-quality=100", dest], cwd=work, check=True)
+            print(dest)
+
+
+if __name__ == "__main__":
+    main()

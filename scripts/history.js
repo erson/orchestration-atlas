@@ -2,9 +2,9 @@
   const host = document.getElementById("weeklyChanges");
   const weeks = JSON.parse(document.getElementById("catalog").textContent).history;
   const series = [
-    ["added", "Added to the index", "#2d7258"],
-    ["resumed", "Active again", "#946124"],
-    ["released", "Projects with new releases", "#4a6796"]
+    ["added", "Added to the index", "#087754"],
+    ["resumed", "Active again", "#b45d2d"],
+    ["released", "Projects with new releases", "#52689e"]
   ];
   const day = stamp => stamp.slice(0, 10);
   const element = (tag, text, className) => {
