@@ -1,167 +1,184 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Catalog explorer · Orchestration Atlas</title>
-<style>
-:root{color-scheme:light;--ink:#17201f;--muted:#52605c;--bg:#f2f4f1;--line:#d7ddd6;--dark:#172724;--lime:#d2fa79;--green:#287458;font:16px/1.45 "DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg)}*{box-sizing:border-box}body{margin:0}main{max-width:90rem;margin:auto;padding:0 clamp(1rem,4vw,4rem) 3rem}nav,.toolbar,.chart-head{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap}nav{min-height:4rem;border-bottom:1px solid var(--line);font-size:.92rem}nav strong{letter-spacing:-.04em;font-size:1.12rem}nav a,a{color:#215f49;text-underline-offset:.22em}nav div{display:flex;gap:1.2rem}.hero{background:var(--dark);color:white;border-radius:1.2rem;padding:clamp(1.3rem,3vw,3rem);margin:1.2rem 0;display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(1rem,4vw,4rem);align-items:center}.hero h1{font:600 clamp(3.2rem,6.2vw,6.5rem)/.94 "Bricolage Grotesque",system-ui,sans-serif;letter-spacing:-.085em;margin:0 0 1.3rem}.hero h1 span{color:var(--lime)}.hero p{color:#cfdbd5;max-width:36rem}.hero small{color:#acbfb6}.hero .activity{border-left:1px solid #486158;padding-left:clamp(1rem,3vw,3rem)}h2,h3{letter-spacing:-.045em;margin:0;font-weight:650}h2{font-size:clamp(1.45rem,2.6vw,2.2rem)}h3{font-size:1.22rem}p{margin:.45rem 0}.band{display:flex;height:2rem;gap:0;border-radius:.45rem;overflow:hidden;background:#344a44;margin:1.1rem 0}.band span{display:block}.legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.22rem .7rem}.legend button{padding:.25rem .2rem;min-height:2rem;background:transparent;color:white;border:1px solid transparent;display:flex;align-items:center;gap:.45rem;font-size:.85rem}.legend button b{margin-left:auto;font-variant-numeric:tabular-nums}.dot{display:inline-block;width:.7rem;height:.7rem;border-radius:3px;flex:none}.legend button:hover,.legend button[aria-pressed=true]{border-color:#a9c2b7;background:#30463e}.panels{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem;margin-bottom:1.2rem}.panel,#shortlist,.directory{background:white;border:1px solid var(--line);border-radius:1rem;padding:clamp(1rem,2vw,1.7rem)}.note,td small{font-size:.88rem;color:var(--muted)}.bars{display:grid;gap:.18rem;margin-top:.8rem}.bar-row{display:grid;grid-template-columns:minmax(6rem,1fr) 1.5fr 3rem;align-items:center;text-align:left;gap:.55rem;padding:.18rem .32rem;border:1px solid transparent;background:transparent;min-height:1.9rem;font-size:.86rem}.bar-row b{text-align:right;font-variant-numeric:tabular-nums}.bar-row:hover,.bar-row[aria-pressed=true]{background:#e8f4de;color:var(--ink);border-color:#9db886}.track{background:#ebefea;height:.72rem;border-radius:2px;overflow:hidden}.track i{display:block;background:var(--green);height:100%}.panel select{width:auto}.hist{display:flex;gap:.4rem;margin:1rem 0 0}.bucket{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:transparent;border:1px solid transparent;padding:.3rem .1rem;font-size:.8rem}.bucket:hover,.bucket[aria-pressed=true]{background:#f3ebff;border-color:#b299ca;color:var(--ink)}.column{height:8rem;width:75%;display:flex;align-items:flex-end;margin:.3rem 0}.column i{width:100%;background:#8761a5;border-radius:4px 4px 0 0}.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.6rem;margin:.9rem 0}label{font-weight:650;font-size:.83rem}input,select,button{font:inherit;color:inherit;border:1px solid #aebbb2;border-radius:.4rem;background:white;padding:.52rem}input,select{display:block;width:100%;margin-top:.22rem}button{cursor:pointer}button:disabled{opacity:.48;cursor:default}button[aria-pressed=true]{background:var(--green);color:white}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d5812b;outline-offset:2px}.toolbar{margin:.7rem 0}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{padding:.75rem;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:.8rem}td small{display:block;max-width:42rem;margin-top:.25rem}.results a{font-weight:650}.results tr:hover{background:#f7faf5}#shortlist{background:#edf5e5;margin:.8rem 0}#shortlist td,#shortlist th{min-width:8rem}button,input,select{min-height:2.5rem}
-@media(max-width:760px){.hero,.panels{grid-template-columns:1fr}.hero .activity{border:0;border-top:1px solid #486158;padding:1rem 0 0}.hero h1 br{display:none}.hero h1{font-size:clamp(2.7rem,10vw,4rem)}.column{height:5rem}.results thead{display:none}.results tr{display:grid;grid-template-columns:1fr 1fr;padding:.65rem 0;border-bottom:1px solid var(--line)}.results td{border:0;padding:.2rem}.results td:first-child,.results td:last-child{grid-column:1/-1}.results td[data-label]::before{content:attr(data-label) " ";font-size:.8rem;color:var(--muted)}}
-.atlas-section{margin-bottom:1rem}.atlas-section>summary{font-weight:650;font-size:1.2rem;cursor:pointer}dialog{border:1px solid var(--line);border-radius:1rem;color:var(--ink);max-width:min(44rem,94vw);max-height:90vh;overflow:auto}dialog::backdrop{background:#152a2388}#shareFallback[hidden]{display:none}.row-actions{display:flex;gap:.35rem;flex-wrap:wrap}
-.percentile-scale{display:block;position:relative;height:.35rem;min-width:4rem;background:var(--line);border-radius:.2rem;margin:.45rem .25rem}.percentile-scale::before{content:'';position:absolute;left:50%;top:-.2rem;height:.75rem;width:1px;background:var(--muted)}.percentile-scale i{position:absolute;top:50%;width:.65rem;height:.65rem;border-radius:50%;background:var(--green);transform:translate(-50%,-50%)}
-nav div{flex-wrap:wrap;row-gap:.5rem}
-</style>
-<main><nav aria-label="Main navigation"><strong>Orchestration Atlas</strong><div><a href="#projectMap">Map</a><a href="#changes">Changes</a><a href="#directory">Directory</a><a href="https://github.com/erson/orchestration-atlas/blob/main/COMMERCIAL.md">Commercial tools ↗</a><a href="https://github.com/erson/orchestration-atlas">GitHub ↗</a></div></nav>
-<header class="hero"><div><h1>Orchestration <br><span>Atlas</span></h1><p>Explore agent orchestrators by purpose, activity, and maintenance.</p><small id="snapshot"></small></div>
-<section class="activity"><h2>Activity mix</h2><p id="mixTotal"></p><div class="band" id="band" aria-hidden="true"></div><div class="legend" id="legend"></div></section></header>
-<section class="panels" aria-label="Explore catalog distributions"><article class="panel"><div class="chart-head"><h3>Project distribution</h3><select id="dimension" aria-label="Distribution dimension"><option value="category">By task</option><option value="language">By language</option></select></div><p class="note" id="rankNote"></p><div class="bars" id="ranking"></div></article>
-<article class="panel"><h3>Commit volume</h3><p class="note">Default-branch commits in the 90 days before each snapshot. Select a range to filter.</p><div class="hist" id="hist"></div><p class="note" id="volumeNote"></p><p id="medianVolume"></p></article></section>
-<section class="panel atlas-section" id="projectMap" aria-label="Project map"></section>
-<details class="panel atlas-section"><summary>Maintenance concentration</summary><div id="maintenanceContent"></div></details>
-<section id="changes" class="panel atlas-section" aria-labelledby="changes-title"><h2 id="changes-title">What changed</h2><div id="weeklyChanges"></div></section>
-<section class="directory" id="directory"><div class="toolbar"><h2>Project directory</h2><button id="shareView">Copy comparison link</button></div><span role="status" id="shareStatus"></span><input id="shareFallback" aria-label="Shareable explorer link" readonly hidden>
-<dialog id="inspectDialog" aria-labelledby="inspectTitle"><div id="inspectContent"></div></dialog>
-<section aria-label="Filter projects" class="filters">
-<label>Search<input type="search" id="search" placeholder="Name, tool, or use case"></label>
-<label>Task<select id="category"></select></label><label>Activity<select id="status"></select></label>
-<label>Detected feature<select id="feature"></select></label><label>Language<select id="language"></select></label>
-<label>Order by<select id="sort"><option value="name">Project name</option><option value="last_commit_at">Latest commit</option><option value="contributors">Most contributors</option><option value="stars">Most stars</option></select></label></section>
-<section id="shortlist" hidden><div class="toolbar"><h2>Compare projects</h2><button id="clearSelection">Clear comparison</button></div><div class="scroll" id="comparison"></div></section>
-<div class="toolbar"><h2 id="count" aria-live="polite"></h2><button id="reset">Reset filters</button></div>
-<p>Compare up to four projects. Activity uses the latest default-branch commit at collection time. A dash means the measurement is unavailable.</p>
-<div class="scroll"><table class="results"><thead><tr><th>Project</th><th>Activity</th><th>Language</th><th>Stars</th><th>Shortlist</th></tr></thead><tbody id="rows"></tbody></table></div>
-<footer class="toolbar"><button id="back">Previous</button><span id="page"></span><button id="next">Next</button></footer></section></main>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orchestration Atlas · A field guide to AI agent tools</title>
+<meta name="description" content="Explore tools for coordinating AI agents by task, compare projects and see how actively each is maintained.">
+<link rel="icon" href="asset:compass.svg">
+<style>/*__CATALOG_CSS__*/</style>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+ <symbol id="share" viewBox="0 0 24 24"><path d="m5 12 14-8M5 12l14 8"/><g fill="currentColor"><circle cx="5" cy="12" r="2.6"/><circle cx="19" cy="4" r="2.6"/><circle cx="19" cy="20" r="2.6"/></g></symbol>
+</svg>
+<header>
+ <div class="frame mast">
+  <a href="#explore" class="brand"><img src="asset:wordmark.svg" alt="Orchestration Atlas"></a>
+  <nav aria-label="Main navigation">
+   <a href="#explore">Explore</a>
+   <a href="#directory">Directory</a>
+   <a href="#projectMap">Project map</a>
+   <a href="#insights">Insights</a>
+   <a href="#changes">Changes</a>
+  </nav>
+  <a class="repo" href="https://github.com/erson/orchestration-atlas" aria-label="Orchestration Atlas on GitHub" title="GitHub repository">
+   <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:currentColor;stroke:none"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.55v-2.13c-3.2.69-3.87-1.35-3.87-1.35-.52-1.32-1.28-1.67-1.28-1.67-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.12-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.64 1.59.24 2.76.12 3.05a4.4 4.4 0 0 1 1.19 3.09c0 4.41-2.69 5.38-5.26 5.67.42.36.78 1.06.78 2.14v3.11c0 .31.21.66.79.55A11.5 11.5 0 0 0 12 .7Z"/></svg>
+   <svg aria-hidden="true"><use href="#out"/></svg>
+  </a>
+ </div>
+</header>
+<main>
+ <noscript>Enable JavaScript to search the directory, or <a href="https://github.com/erson/orchestration-atlas#choose-a-task">browse the project lists on GitHub</a>.</noscript>
+ <section class="sky" aria-label="Project search" id="sky">
+  <div class="frame sky-content">
+   <div class="intro">
+    <h1>Explore by task</h1>
+    <p>A field guide to <strong id="total"></strong> tools for running AI agents.</p>
+   </div>
+   <div class="title-row">
+    <img id="taskArt" width="960" height="540" alt="" hidden>
+    <h2 id="viewTitle" tabindex="-1"></h2>
+    <span id="count" aria-live="polite"></span>
+   </div>
+   <form role="search" id="find">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="m16 16 6 6"/></svg>
+    <input type="search" id="search" aria-label="Search projects or features" placeholder="Search projects or features" autocomplete="off" aria-keyshortcuts="/">
+    <kbd>/</kbd>
+   </form>
+   <div class="entry-links">
+    <a href="#directory">Browse all projects <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a href="https://github.com/erson/orchestration-atlas/blob/main/COMMERCIAL.md">Commercial tools <svg aria-hidden="true"><use href="#out"/></svg></a>
+   </div>
+  </div>
+ </section>
+ <section id="explore" class="frame" aria-label="Explore by task">
+  <div id="covers"></div>
+  <div class="question">
+   <h2 id="activityTitle">Which tools are still active?</h2>
+   <div class="period" role="group" aria-label="Commit window">
+    <button data-days="30" aria-pressed="true">30 days</button><button data-days="90" aria-pressed="false">90 days</button>
+   </div>
+  </div>
+  <p id="answer" aria-live="polite"></p>
+   <div class="key"><span>Active</span><span>Other projects</span><span>1 dot = 1 project</span></div>
+  <div id="taskRows"></div>
+  <p class="note">Active projects are unarchived and have a default-branch commit in the selected period. Each row opens the full task directory.</p>
+   <figure class="plaza">
+    <picture>
+     <source media="(max-width: 700px)" srcset="asset:mobile.webp" width="1080" height="1920">
+     <img width="1920" height="1080" src="asset:plaza.webp" alt="A miniature plaza with four green towers, a footbridge and a ring-shaped fountain.">
+    </picture>
+    <figcaption>
+     <h2>The data plaza</h2>
+      <div class="plaza-key">
+       <p><strong>13 Dec 2026</strong></p>
+       <p>Projects per tower, left to right</p>
+       <a href="?category=terminal#directory" data-task="terminal">Terminal <b>61</b></a>
+       <a href="?category=infra#directory" data-task="infra">Infrastructure <b>84</b></a>
+       <a href="?category=swarms#directory" data-task="swarms">Agent swarms <b>116</b></a>
+       <a href="?category=desktop#directory" data-task="desktop">Desktop &amp; web <b>192</b></a>
+       <p>The fountain’s green arc shows the share active in 30 days <strong>(438 of 645)</strong>.</p>
+      </div>
+    </figcaption>
+   </figure>
+ </section>
+ <div id="workspace" class="frame" hidden>
+  <div class="controls" id="controls" aria-label="Filter projects" role="group">
+   <select aria-label="Task" id="category"></select>
+   <select aria-label="Activity" id="status"></select>
+   <select aria-label="Language" id="language"></select>
+   <select aria-label="Detected feature" id="feature"></select>
+   <select aria-label="Sort by" id="sort"><option value="name">Sort: Name</option><option value="last_commit_at">Latest commit</option><option value="contributors">Most contributors</option><option value="stars">Most stars</option></select>
+   <div class="actions"><button id="compare" class="solid">Compare (0)</button>
+    <button id="shareView" aria-label="Copy shareable link" title="Copy shareable link"><svg aria-hidden="true"><use href="#share"/></svg></button></div>
+  </div>
+  <div class="toolbar" id="applied" hidden>
+   <div id="extraFilters"></div><button id="reset">Reset filters</button>
+  </div>
+  <div id="shareStatus" role="status"></div><input id="shareFallback" aria-label="Shareable explorer link" readonly hidden>
+  <section id="directory" aria-label="Project directory">
+   <table class="results">
+    <thead><tr><th aria-label="Compare"></th><th>Project</th><th>Description</th><th>Activity</th><th>Language</th><th>Stars</th><th>Inspect</th></tr></thead>
+    <tbody id="rows"></tbody>
+   </table>
+   <p id="empty" hidden>No projects match. Try a shorter search or reset the filters.</p>
+   <div class="toolbar pager"><div><button id="back">Prev</button><span id="pages"></span><button id="next">Next</button></div>
+    <div><span id="page" class="mono"></span>
+     <select id="perPage" aria-label="Projects per page"><option value="6">6 per page</option><option value="20">20 per page</option><option value="40">40 per page</option></select>
+    </div>
+   </div>
+  </section>
+  <section id="shortlist" aria-label="Compare projects" hidden>
+   <div class="toolbar"><a href="#directory">Back to directory</a><button id="clearSelection">Clear comparison</button></div>
+   <p id="compareHint">Select up to four projects using the checkboxes in the directory.</p>
+   <div class="scroll" id="comparison" tabindex="0" role="region" aria-label="Project comparison"></div>
+  </section>
+  <section id="projectMap" aria-label="Project map" hidden></section>
+  <section id="insights" aria-label="Insights" hidden>
+   <article id="rhythm" hidden>
+    <div class="story-head">
+     <div><h2 id="rhythmTitle">Which projects kept going?</h2><p id="rhythmLead" aria-live="polite"></p></div>
+     <div class="period" role="group" aria-label="Monthly chart measure">
+      <button data-measure="projects" aria-pressed="true">Projects</button>
+      <button data-measure="commits" aria-pressed="false">Commits</button>
+     </div>
+    </div>
+    <div class="rhythm-grid">
+     <div>
+      <div id="monthsPlot" aria-label="Monthly comparison"></div>
+      <p id="monthReading" class="note" aria-live="polite"></p>
+     </div>
+     <aside class="streaks">
+      <h3>Months with commits</h3>
+      <p id="streakNote" class="note"></p>
+      <div id="streakList"></div>
+     </aside>
+    </div>
+    <div class="story-end"><span id="monthSource"></span><a href="#directory" class="matchesLink"></a></div>
+   </article>
+   <div class="story-title" id="activityStory">
+    <h2>How active are these projects?</h2>
+    <a href="#insights">Explore insights <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+   </div>
+    <h2 id="pulseTitle">How active are they now?</h2>
+    <p id="mixTotal"></p>
+   <div id="band" aria-label="Project activity. Use arrow keys to move between projects."></div>
+   <div id="legend"></div><p id="squareNote" class="note"></p>
+   <div class="panels">
+    <article><div class="chart-head"><h3>Project distribution</h3><select id="dimension" aria-label="Distribution dimension"><option value="category">By task</option><option value="language">By language</option></select></div>
+    <p class="note" id="rankNote"></p><div id="ranking"></div></article>
+    <article><h3>Commit volume</h3><p class="note">Default-branch commits in 90 days. Select a range to filter.</p><div id="hist"></div><p class="note" id="volumeNote"></p><p id="medianVolume"></p></article>
+   </div>
+   <div id="storyBreakdown" hidden></div>
+   <details><summary>Maintenance concentration</summary><div id="maintenanceContent"></div></details>
+  </section>
+  <div id="exploreResults" hidden><a class="solid" href="#directory">See matching projects</a></div>
+ </div>
+ <section id="changes" class="frame" hidden><h2>What changed?</h2><div id="weeklyChanges"></div></section>
+ <dialog id="inspectDialog" aria-labelledby="inspectTitle"><div id="inspectContent"></div></dialog>
+</main>
+<footer class="frame"><span id="snapshot"></span><a href="https://github.com/erson/orchestration-atlas#methodology">Methodology</a>
+ <a href="https://github.com/erson/orchestration-atlas/raw/refs/heads/main/catalog.html" download>Offline copy</a>
+ <details><summary>Font licenses</summary><pre>__FONT_LICENSES__</pre></details></footer>
+<template id="plates">
+ <img data-plate="projectMap" width="960" height="540" alt="" src="asset:covers/projectMap.webp">
+ <img data-plate="insights" width="960" height="540" alt="" src="asset:covers/insights.webp">
+ <img data-plate="terminal" width="960" height="540" alt="" src="asset:covers/terminal.webp">
+ <img data-plate="desktop" width="960" height="540" alt="" src="asset:covers/desktop.webp">
+ <img data-plate="swarms" width="960" height="540" alt="" src="asset:covers/swarms.webp">
+ <img data-plate="loops" width="960" height="540" alt="" src="asset:covers/loops.webp">
+ <img data-plate="tasks" width="960" height="540" alt="" src="asset:covers/tasks.webp">
+ <img data-plate="infra" width="960" height="540" alt="" src="asset:covers/infra.webp">
+ <img data-plate="assistants" width="960" height="540" alt="" src="asset:covers/assistants.webp">
+ <img data-plate="resting" width="960" height="540" alt="" src="asset:covers/resting.webp">
+ <img data-plate="adjacent" width="960" height="540" alt="" src="asset:covers/adjacent.webp">
+</template>
 <script type="application/json" id="catalog">__CATALOG_JSON__</script>
 <script>
-'use strict';
-const catalog=JSON.parse(document.getElementById('catalog').textContent);
-const projects=catalog.projects, selected=new Set(), pageSize=20;
-let page=0, volume='';
-const el=id=>document.getElementById(id);
-function node(tag,text){const n=document.createElement(tag);if(text!=null)n.textContent=text;return n}
-function link(p){const a=node('a',p.name);a.href='https://github.com/'+p.repo;return a}
-function fill(id,options){el(id).add(new Option('All',''));for(const [v,label] of options)el(id).add(new Option(label,v))}
-fill('category',Object.entries(catalog.categories));
-for(const key of ['status','language','feature']){
- const values=key==='feature'?projects.flatMap(p=>p.features||[]):projects.map(p=>p[key]);
- fill(key,[...new Set(values.filter(Boolean))].sort().map(v=>[v,v]));
-}
-el('snapshot').textContent=projects.length+' indexed projects · Metrics collected '+catalog.snapshot+' (UTC)';
-function showComparison(){
- const picks=projects.filter(p=>selected.has(p.repo)),table=node('table'),head=node('tr');
- el('shortlist').hidden=!picks.length;
- head.append(node('th','Measure'));
- for(const p of picks){const th=node('th');th.append(link(p));head.append(th)}table.append(head);
- for(const [key,label] of Object.entries({category:'Task',status:'Activity',last_commit_at:'Last commit',contributors:'Contributors',top_author_share:'Top author share',commits_90d:'Commits in 90 days',latest_release_at:'Latest release',releases_12m:'Releases in 12 months',fetched_at:'Snapshot date',license:'License',features:'Detected features'})){
-  const row=node('tr');row.append(node('th',label));
-  for(const p of picks){let v=p[key];if(key==='category')v=catalog.categories[v];if(key==='top_author_share'&&v!=null)v=Math.round(v*100)+'%';if(Array.isArray(v))v=v.join(', ');row.append(node('td',v==null||v===''?'—':v))}table.append(row);
- }
- if(picks.length){
-  const columns=picks.map(issueMeasures);
-  for(const key of Object.keys(columns[0])){
-   const row=node('tr');row.append(node('th',key));
-   for(const column of columns)row.append(node('td',column[key]));
-   table.append(row);
-  }
- }
- el('comparison').replaceChildren(table);
-}
-const colors={Active:'#cef57e',Recent:'#61c7ad',Slow:'#85a7ee',Stale:'#cc9ae1',Archived:'#f3b274',Unavailable:'#a5aaa7','Not fetched':'#e4e8e6'};
-const taskNames={terminal:'Terminal',desktop:'Desktop & web',swarms:'Agent swarms',loops:'Loop runners',tasks:'Task runners',infra:'Infrastructure',assistants:'Assistants',resting:'Resting',adjacent:'Agent SDKs'};
-const ranges=['0','1–9','10–99','100–999','1k+','Unknown'];
-function bucket(n){
- if(n==null)return 'Unknown';
- if(n===0)return '0';
- if(n<10)return '1–9';
- if(n<100)return '10–99';
- return n<1000?'100–999':'1k+';
-}
-function currentFilters(){
- return {category:el('category').value,status:el('status').value,language:el('language').value,
-         feature:el('feature').value,volume,search:el('search').value.trim().toLowerCase()};
-}
-function matches(p,f,omit){
- if(omit!=='map'&&!projectMap.matches(p))return false;
- for(const key of ['category','status','language']){
-  if(key!==omit&&f[key]&&p[key]!==f[key])return false;
- }
- if(f.feature&&!(p.features||[]).includes(f.feature))return false;
- if(omit!=='volume'&&f.volume&&bucket(p.commits_90d)!==f.volume)return false;
- return !f.search||[p.repo,p.name,p.description,...(p.features||[])].join(' ').toLowerCase().includes(f.search);
-}
-function frequencies(rows,key){
- const counts=new Map();
- for(const p of rows){const value=key==='volume'?bucket(p.commits_90d):p[key];counts.set(value,(counts.get(value)||0)+1)}
- return counts;
-}
-function chartButton(key,value,label,css,f){
- const button=node('button');button.className=css;button.dataset.key=key;button.dataset.value=value;
- button.setAttribute('aria-label',label);button.setAttribute('aria-pressed',f[key]===value);
- button.onclick=()=>{const next=f[key]===value?'':value;if(key==='volume')volume=next;else el(key).value=next;
-  page=0;draw();[...document.querySelectorAll('button[data-key]')].find(b=>b.dataset.key===key&&b.dataset.value===value)?.focus()};
- return button;
-}
-function charts(f){
- // Each chart keeps its own alternatives visible while honoring all other filters.
- const cohort=key=>projects.filter(p=>matches(p,f,key));
- const activity=cohort('status'),byStatus=frequencies(activity,'status');
- el('mixTotal').textContent=activity.length+' projects across activity states';
- el('band').replaceChildren();el('legend').replaceChildren();
- for(const [value,color] of Object.entries(colors)){
-  const n=byStatus.get(value)||0;if(!n&&f.status!==value)continue;
-  const share=Math.round(100*n/(activity.length||1));
-  const segment=node('span');segment.style.width=(100*n/(activity.length||1))+'%';segment.style.background=color;el('band').append(segment);
-  const b=chartButton('status',value,value+': '+n+' projects, '+share+' percent','',f);
-  const dot=node('i');dot.className='dot';dot.style.background=color;
-  b.append(dot,node('span',value),node('b',n+' · '+share+'%'));el('legend').append(b);
- }
- const dim=el('dimension').value,group=cohort(dim),counts=frequencies(group,dim);
- const ranked=[...counts].filter(([value])=>value).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
- const displayed=ranked.slice(0,dim==='category'?9:7);
- if(f[dim]&&!displayed.some(([k])=>k===f[dim]))displayed.push([f[dim],counts.get(f[dim])||0]);
- el('rankNote').textContent=dim==='category'?'Project count by task. Select a bar to filter.':'Top seven known languages by project count. Select a bar to filter.';
- el('ranking').replaceChildren();
- for(const [value,n] of displayed){
-  const label=dim==='category'?(taskNames[value]||value):value;
-  const b=chartButton(dim,value,label+': '+n+' projects','bar-row',f),track=node('span'),bar=node('i');
-  track.className='track';bar.style.width=(100*n/(ranked[0]?.[1]||1))+'%';track.append(bar);b.append(node('span',label),track,node('b',n));el('ranking').append(b);
- }
- if(!displayed.length)el('ranking').append(node('p','No matching projects.'));
- const volumes=cohort('volume');
- const measured=volumes.map(p=>p.commits_90d).filter(Number.isFinite).sort((a,b)=>a-b);
- const mid=Math.floor(measured.length/2);
- const median=measured.length%2?measured[mid]:(measured[mid-1]+measured[mid])/2;
- el('medianVolume').textContent=measured.length?'Median: '+median.toLocaleString('en-US')+' commits across '+measured.length+' measured projects.':'No measured projects in this selection.';
- const byVolume=frequencies(volumes,'volume'),peak=Math.max(1,...byVolume.values());
- el('hist').replaceChildren();
- for(const value of ranges){
-  const n=byVolume.get(value)||0,b=chartButton('volume',value,value+' commits: '+n+' projects','bucket',f);
-  const column=node('span'),bar=node('i');column.className='column';bar.style.height=(100*n/peak)+'%';column.append(bar);
-  b.append(node('b',n),column,node('span',value));el('hist').append(b);
- }
- el('volumeNote').textContent=volume?'Selected range: '+volume+'. Select again to clear.':'Bar height shows project count. Unknown means no commit measurement.';
-}
-function draw(){
- el('shareStatus').textContent='';el('shareFallback').hidden=true;
- const f=currentFilters(),order=el('sort').value;
- const hits=projects.filter(p=>matches(p,f));charts(f);
- projectMap.render(projects.filter(p=>matches(p,f,'map')));drawMaintenance(hits);
- hits.sort((a,b)=>{if(order==='last_commit_at'){const diff=(b[order]||'').localeCompare(a[order]||'');if(diff)return diff}
- else if(order!=='name'){const diff=(b[order]??-1)-(a[order]??-1);if(diff)return diff}return a.name.localeCompare(b.name)||a.repo.localeCompare(b.repo)});
- const pages=Math.ceil(hits.length/pageSize);page=Math.min(page,Math.max(0,pages-1));
- el('count').textContent=hits.length+' matching project'+(hits.length===1?'':'s');el('rows').replaceChildren();
- for(const p of hits.slice(page*pageSize,(page+1)*pageSize)){
-  const tr=node('tr'),name=node('td');name.append(link(p),node('small',p.description));tr.append(name);
-  for(const [label,val] of [['Activity',p.status],['Language',p.language],['Stars',p.stars?.toLocaleString('en-US')]]){const td=node('td',val||'—');td.dataset.label=label;tr.append(td)}
-  const td=node('td'),on=selected.has(p.repo),btn=node('button',on?'Remove':'Compare');btn.setAttribute('aria-label',(on?'Remove ':'Compare ')+p.name);btn.setAttribute('aria-pressed',on);btn.disabled=!on&&selected.size>=4;
-  btn.onclick=()=>{if(on)selected.delete(p.repo);else selected.add(p.repo);draw();[...el('rows').querySelectorAll('button')].find(b=>b.dataset.repo===p.repo)?.focus()};btn.dataset.repo=p.repo;const inspect=node('button','Inspect');inspect.onclick=()=>inspectProject(p);
-  const actions=node('div');actions.className='row-actions';actions.append(btn,inspect);td.append(actions);tr.append(td);el('rows').append(tr);
- }
- el('page').textContent=pages?'Page '+(page+1)+' of '+pages:'No matches. Try removing a filter.';
- el('back').disabled=page===0;el('next').disabled=page+1>=pages;showComparison();
-}
-for(const id of ['search','category','status','language','feature','sort'])el(id).addEventListener(id==='search'?'input':'change',()=>{page=0;draw()});
 /*__EXPLORER_MODULES__*/
-projectMap.onChange=()=>{page=0;draw()};
-el('shareView').onclick=copyView;
-el('dimension').onchange=draw;
-el('reset').onclick=()=>{projectMap.clear();volume='';for(const id of ['search','category','status','feature','language'])el(id).value='';el('sort').value='name';page=0;draw()};
-el('clearSelection').onclick=()=>{selected.clear();draw()};el('back').onclick=()=>{page--;draw()};el('next').onclick=()=>{page++;draw()};restoreView();draw();
-</script></html>
+</script>
+</body>
+</html>

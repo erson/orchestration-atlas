@@ -1,0 +1,5116 @@
+{
+  "months": [
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "repos": {
+    "0-ai-ug/cate": [
+      317,
+      339,
+      86,
+      257,
+      48,
+      63
+    ],
+    "0xmmo/crew": [
+      4,
+      26,
+      9,
+      4,
+      0,
+      0
+    ],
+    "0xsero/orchestra": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "1broseidon/hotline": [
+      null,
+      null,
+      0,
+      637,
+      1465,
+      936
+    ],
+    "1mancompany/onemancompany": [
+      0,
+      20,
+      5,
+      0,
+      0,
+      0
+    ],
+    "21st-dev/1code": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "23blocks-os/ai-maestro": [
+      14,
+      27,
+      53,
+      82,
+      340,
+      374
+    ],
+    "2fastlabs/agent-squad": [
+      30,
+      60,
+      0,
+      13,
+      2,
+      0
+    ],
+    "5dive-ai/5dive": [
+      179,
+      715,
+      777,
+      405,
+      316,
+      314
+    ],
+    "777genius/agent-teams-ai": [
+      201,
+      1600,
+      346,
+      886,
+      1495,
+      697
+    ],
+    "a2aproject/a2a": [
+      10,
+      18,
+      25,
+      9,
+      26,
+      16
+    ],
+    "a5c-ai/babysitter": [
+      691,
+      251,
+      71,
+      0,
+      0,
+      0
+    ],
+    "aai-labs/agent-barn": [
+      264,
+      466,
+      268,
+      566,
+      871,
+      516
+    ],
+    "aannoo/hcom": [
+      66,
+      69,
+      8,
+      78,
+      177,
+      1
+    ],
+    "abilityai/trinity": [
+      302,
+      185,
+      23,
+      8,
+      15,
+      9
+    ],
+    "accomplish-ai/coworker": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "adelphidata/borg": [
+      102,
+      132,
+      244,
+      59,
+      265,
+      138
+    ],
+    "aden-hive/hive": [
+      0,
+      0,
+      19,
+      3,
+      102,
+      21
+    ],
+    "aeonfun/aeon": [
+      273,
+      250,
+      184,
+      94,
+      172,
+      91
+    ],
+    "afk-surf/comma": [
+      null,
+      null,
+      null,
+      4,
+      4,
+      10
+    ],
+    "ag2ai/ag2": [
+      70,
+      65,
+      63,
+      85,
+      137,
+      132
+    ],
+    "agent-field/agentfield": [
+      127,
+      179,
+      264,
+      70,
+      91,
+      112
+    ],
+    "agent-field/codeaf": [
+      null,
+      null,
+      2389,
+      609,
+      179,
+      107
+    ],
+    "agent-field/swe-af": [
+      4,
+      19,
+      24,
+      23,
+      51,
+      32
+    ],
+    "agent-network-protocol/agentnetworkprotocol": [
+      18,
+      7,
+      19,
+      19,
+      20,
+      0
+    ],
+    "agent-of-empires/agent-of-empires": [
+      519,
+      352,
+      278,
+      340,
+      429,
+      556
+    ],
+    "agent-squid/squid": [
+      225,
+      376,
+      121,
+      168,
+      17,
+      100
+    ],
+    "agent-substrate/substrate": [
+      177,
+      188,
+      312,
+      314,
+      621,
+      149
+    ],
+    "agentarea/agentarea": [
+      63,
+      50,
+      37,
+      173,
+      180,
+      187
+    ],
+    "agentconnect-md/agentconnect": [
+      null,
+      294,
+      1162,
+      965,
+      667,
+      912
+    ],
+    "agentculture/culture": [
+      11,
+      14,
+      1,
+      0,
+      16,
+      11
+    ],
+    "agentlas-ai/agentlas-os": [
+      161,
+      261,
+      242,
+      112,
+      131,
+      53
+    ],
+    "agentmessaging/protocol": [
+      0,
+      0,
+      4,
+      0,
+      7,
+      11
+    ],
+    "agentrq/agentrq": [
+      191,
+      32,
+      99,
+      610,
+      349,
+      327
+    ],
+    "agents-squads/squads-cli": [
+      5,
+      3,
+      0,
+      0,
+      2,
+      0
+    ],
+    "agents-universe/agents-universe": [
+      null,
+      null,
+      null,
+      136,
+      112,
+      51
+    ],
+    "agentscope-ai/agentscope": [
+      74,
+      69,
+      91,
+      155,
+      145,
+      298
+    ],
+    "agentscope-ai/agentteams": [
+      29,
+      61,
+      37,
+      74,
+      88,
+      212
+    ],
+    "agentscope-ai/qwenpaw": [
+      316,
+      357,
+      317,
+      204,
+      133,
+      186
+    ],
+    "agenttier/agenttier": [
+      22,
+      22,
+      0,
+      0,
+      0,
+      0
+    ],
+    "agentuniverse-ai/agentuniverse": [
+      2,
+      201,
+      45,
+      676,
+      1122,
+      0
+    ],
+    "agiresearch/aios": [
+      39,
+      20,
+      0,
+      0,
+      0,
+      0
+    ],
+    "agno-agi/agno": [
+      119,
+      165,
+      79,
+      125,
+      188,
+      175
+    ],
+    "agnt-gg/agnt": [
+      63,
+      295,
+      436,
+      122,
+      618,
+      306
+    ],
+    "agrimsingh/ralph-wiggum-cursor": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "agwab/pi-workflow": [
+      175,
+      284,
+      60,
+      164,
+      26,
+      86
+    ],
+    "ai4kanban/ai4kanban": [
+      null,
+      0,
+      0,
+      0,
+      0,
+      110
+    ],
+    "aicodeking/pandacode": [
+      null,
+      null,
+      null,
+      null,
+      460,
+      633
+    ],
+    "aiming-lab/metaclaw": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "airutorg/airut": [
+      14,
+      10,
+      10,
+      5,
+      28,
+      31
+    ],
+    "alamops/agetor": [
+      49,
+      61,
+      64,
+      61,
+      43,
+      219
+    ],
+    "alekla0126/alchemist-coder": [
+      null,
+      null,
+      null,
+      22,
+      101,
+      63
+    ],
+    "alekseyrozh/openclawdex": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "alexanys/opencrew": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "alexgreensh/outsourcerer": [
+      null,
+      89,
+      135,
+      47,
+      130,
+      467
+    ],
+    "aliengiraffe/vigilante": [
+      3,
+      1,
+      23,
+      2,
+      8,
+      9
+    ],
+    "alihamzaazam/repomon": [
+      163,
+      315,
+      316,
+      488,
+      8,
+      73
+    ],
+    "alookai/alook": [
+      202,
+      303,
+      395,
+      208,
+      336,
+      461
+    ],
+    "altans/collie": [
+      2,
+      254,
+      665,
+      920,
+      2684,
+      3576
+    ],
+    "altharide/althar": [
+      null,
+      null,
+      null,
+      40,
+      384,
+      585
+    ],
+    "alvinunreal/oh-my-opencode-slim": [
+      273,
+      619,
+      399,
+      671,
+      1159,
+      425
+    ],
+    "amaar-mc/wit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "amap-ml/longhorizon-harness": [
+      null,
+      null,
+      44,
+      2,
+      18,
+      1
+    ],
+    "amirfish1/claude-command-center": [
+      1198,
+      1160,
+      1040,
+      1229,
+      1197,
+      2080
+    ],
+    "amplifthq/openmeld": [
+      0,
+      0,
+      1888,
+      4049,
+      2634,
+      294
+    ],
+    "anandchowdhary/continuous-claude": [
+      1,
+      3,
+      1,
+      2,
+      1,
+      0
+    ],
+    "andrewyng/openworker": [
+      null,
+      152,
+      264,
+      189,
+      359,
+      289
+    ],
+    "andymik90/aperant": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "andyrewlee/amux": [
+      367,
+      174,
+      11,
+      87,
+      158,
+      15
+    ],
+    "aniketkarne/claudenightswatch": [
+      0,
+      0,
+      0,
+      1,
+      2,
+      0
+    ],
+    "anneschuth/claude-threads": [
+      13,
+      35,
+      58,
+      72,
+      22,
+      15
+    ],
+    "antasphere/clave": [
+      79,
+      15,
+      216,
+      225,
+      572,
+      380
+    ],
+    "anthropics/claude-code-action": [
+      52,
+      40,
+      74,
+      29,
+      29,
+      46
+    ],
+    "antopolskiy/kanban-md": [
+      15,
+      35,
+      25,
+      0,
+      15,
+      4
+    ],
+    "apodexai/frontieragent": [
+      null,
+      null,
+      56,
+      67,
+      45,
+      9
+    ],
+    "arul28/ade": [
+      226,
+      340,
+      417,
+      205,
+      765,
+      1831
+    ],
+    "asafofer/perch": [
+      null,
+      null,
+      null,
+      null,
+      1028,
+      95
+    ],
+    "asheshgoplani/agent-deck": [
+      271,
+      200,
+      167,
+      1176,
+      412,
+      249
+    ],
+    "asklokesh/loki-mode": [
+      340,
+      349,
+      500,
+      1845,
+      5404,
+      931
+    ],
+    "ataraxy-labs/opensessions": [
+      38,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "automagik-si/genie": [
+      75,
+      1126,
+      431,
+      931,
+      408,
+      341
+    ],
+    "automaker-org/automaker": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "autonomous-ai/openharness": [
+      null,
+      null,
+      171,
+      2107,
+      2147,
+      1255
+    ],
+    "autoresearch-factory/agon": [
+      0,
+      13,
+      52,
+      11,
+      0,
+      0
+    ],
+    "awebai/aweb": [
+      657,
+      1291,
+      622,
+      189,
+      3745,
+      6005
+    ],
+    "aws-samples/remote-swe-agents": [
+      0,
+      0,
+      20,
+      22,
+      1,
+      0
+    ],
+    "aws-samples/sample-autonomous-cloud-coding-agents": [
+      67,
+      51,
+      34,
+      28,
+      13,
+      33
+    ],
+    "awslabs/cli-agent-orchestrator": [
+      46,
+      104,
+      77,
+      75,
+      179,
+      232
+    ],
+    "aymenfurter/ralph": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "b1rdmania/ghostclaw": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "backnotprop/orchestrator": [
+      37,
+      36,
+      0,
+      0,
+      0,
+      0
+    ],
+    "banteg/takopi": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "bastani-inc/atomic": [
+      255,
+      428,
+      1191,
+      1482,
+      1465,
+      5590
+    ],
+    "batrachianai/toad": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "battysh/batty": [
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "beehiveinnovations/pal-mcp-server": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "bennykok/omg.dev": [
+      66,
+      649,
+      1228,
+      667,
+      743,
+      233
+    ],
+    "benord-labs/frink": [
+      null,
+      null,
+      null,
+      150,
+      383,
+      123
+    ],
+    "block/berd": [
+      null,
+      null,
+      142,
+      75,
+      50,
+      7
+    ],
+    "block/buzz": [
+      470,
+      896,
+      515,
+      208,
+      373,
+      591
+    ],
+    "bloopai/vibe-kanban": [
+      0,
+      0,
+      0,
+      10,
+      3,
+      21
+    ],
+    "boadij/pi-herdsman": [
+      null,
+      null,
+      null,
+      183,
+      309,
+      297
+    ],
+    "bobmatnyc/claude-mpm": [
+      518,
+      58,
+      2,
+      0,
+      0,
+      0
+    ],
+    "bradygaster/squad": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      11
+    ],
+    "breadstick-crumbs/fanout": [
+      null,
+      null,
+      null,
+      null,
+      84,
+      19
+    ],
+    "buhuipao/agent-console": [
+      null,
+      23,
+      18,
+      14,
+      6,
+      6
+    ],
+    "builderz-labs/mission-control": [
+      2,
+      159,
+      9,
+      2,
+      4,
+      2
+    ],
+    "built-by-as/fleetcode": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "burggraf/pi-teams": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "butterlatte-zhang/vigil": [
+      null,
+      10,
+      3,
+      1,
+      1,
+      1
+    ],
+    "byronxlg/skillfold": [
+      0,
+      23,
+      3,
+      25,
+      9,
+      7
+    ],
+    "bytedance/deer-flow": [
+      219,
+      478,
+      198,
+      590,
+      940,
+      514
+    ],
+    "camel-ai/camel": [
+      27,
+      34,
+      11,
+      18,
+      4,
+      5
+    ],
+    "camel-ai/owl": [
+      2,
+      3,
+      3,
+      2,
+      4,
+      5
+    ],
+    "catlog22/maestro-flow": [
+      332,
+      387,
+      225,
+      88,
+      32,
+      0
+    ],
+    "celaenoindustry/opensepia": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cfal/garcon": [
+      113,
+      270,
+      177,
+      179,
+      139,
+      89
+    ],
+    "cft0808/edict": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "changkun/wallfacer": [
+      1225,
+      160,
+      206,
+      166,
+      231,
+      0
+    ],
+    "chardigio/pappardelle": [
+      23,
+      2,
+      14,
+      18,
+      23,
+      83
+    ],
+    "charlie85270/dorothy": [
+      2,
+      3,
+      0,
+      0,
+      2,
+      0
+    ],
+    "chatml/chatml": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "chorus-aidlc/chorus": [
+      111,
+      163,
+      60,
+      122,
+      57,
+      13
+    ],
+    "claude-did-this/claude-hub": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "clawfleet/clawfleet": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "clawnify/ateam": [
+      74,
+      46,
+      94,
+      79,
+      93,
+      226
+    ],
+    "cline/kanban": [
+      0,
+      4,
+      1,
+      1,
+      0,
+      1
+    ],
+    "cloudflare/cloudflare-os": [
+      101,
+      112,
+      191,
+      123,
+      157,
+      191
+    ],
+    "cobusgreyling/loop-engineering": [
+      119,
+      239,
+      113,
+      69,
+      81,
+      76
+    ],
+    "cocofhu/grasp": [
+      null,
+      303,
+      738,
+      219,
+      475,
+      599
+    ],
+    "code-yeongyu/oh-my-openagent": [
+      2724,
+      1900,
+      2661,
+      4765,
+      8521,
+      13554
+    ],
+    "codeaholicguy/ai-devkit": [
+      125,
+      18,
+      95,
+      125,
+      110,
+      75
+    ],
+    "codecast-sh/codecast": [
+      492,
+      516,
+      650,
+      1404,
+      1392,
+      2551
+    ],
+    "coder/xum": [
+      212,
+      88,
+      205,
+      817,
+      1517,
+      260
+    ],
+    "codewhale-hq/codewhale": [
+      1887,
+      2352,
+      2328,
+      3487,
+      1813,
+      2344
+    ],
+    "cognipeer/agent-sdk": [
+      6,
+      33,
+      15,
+      12,
+      65,
+      47
+    ],
+    "coleam00/archon": [
+      81,
+      146,
+      1164,
+      446,
+      930,
+      565
+    ],
+    "collabs-inc/collab-public": [
+      17,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "companyhelm/companyhelm": [
+      35,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "compozy/compozy": [
+      21,
+      70,
+      210,
+      158,
+      342,
+      775
+    ],
+    "context-machine-lab/sleepless-agent": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "continuum-ai-corp/orcareplay": [
+      null,
+      null,
+      121,
+      143,
+      1,
+      0
+    ],
+    "coollabsio/jean": [
+      241,
+      228,
+      117,
+      294,
+      396,
+      362
+    ],
+    "core-aix/agitrack": [
+      501,
+      314,
+      244,
+      26,
+      89,
+      71
+    ],
+    "corellisorg/corellis": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cotal-ai/cotal": [
+      554,
+      865,
+      3673,
+      1528,
+      4940,
+      5593
+    ],
+    "craftzdog/tmux-claude-hatch": [
+      11,
+      16,
+      7,
+      15,
+      0,
+      0
+    ],
+    "crewaiinc/crewai": [
+      154,
+      89,
+      106,
+      114,
+      193,
+      195
+    ],
+    "crewbeelab/crewbee": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      60
+    ],
+    "crewplaneai/crewplane": [
+      33,
+      26,
+      32,
+      38,
+      34,
+      17
+    ],
+    "cristicretu/diri": [
+      null,
+      null,
+      176,
+      336,
+      341,
+      93
+    ],
+    "crshdn/mission-control": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "crunaldo/codex-autopilot-kit": [
+      null,
+      null,
+      null,
+      null,
+      50,
+      0
+    ],
+    "currentbits/solenta": [
+      null,
+      null,
+      1347,
+      136,
+      630,
+      74
+    ],
+    "cyclops-team/cyclops": [
+      null,
+      null,
+      885,
+      65,
+      0,
+      0
+    ],
+    "cyl-castillo/agent-console": [
+      142,
+      208,
+      69,
+      94,
+      208,
+      204
+    ],
+    "cyrusagents/cyrus": [
+      32,
+      12,
+      26,
+      32,
+      18,
+      28
+    ],
+    "dagoste/squadra": [
+      null,
+      null,
+      null,
+      0,
+      284,
+      190
+    ],
+    "dataelement/clawith": [
+      53,
+      301,
+      170,
+      0,
+      31,
+      15
+    ],
+    "davidondrej/cloudroom": [
+      null,
+      null,
+      null,
+      48,
+      115,
+      68
+    ],
+    "dazuiba/handoff": [
+      47,
+      10,
+      2,
+      0,
+      0,
+      0
+    ],
+    "dctanner/jelly": [
+      null,
+      null,
+      null,
+      17,
+      24,
+      38
+    ],
+    "deadwavewave/opencove": [
+      11,
+      19,
+      53,
+      34,
+      35,
+      300
+    ],
+    "deepmyst/mysti": [
+      75,
+      20,
+      28,
+      133,
+      79,
+      37
+    ],
+    "dekelelz/let-them-talk": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "denchhq/denchclaw": [
+      22,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "desplega-ai/agent-swarm": [
+      225,
+      173,
+      176,
+      408,
+      715,
+      1047
+    ],
+    "devin-axis/ipollowork": [
+      583,
+      8585,
+      6943,
+      6366,
+      4689,
+      1934
+    ],
+    "dicklesworthstone/claude_code_agent_farm": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    "dicklesworthstone/mcp_agent_mail": [
+      18,
+      1,
+      12,
+      7,
+      19,
+      3
+    ],
+    "dicklesworthstone/mcp_agent_mail_rust": [
+      279,
+      136,
+      879,
+      865,
+      953,
+      927
+    ],
+    "dicklesworthstone/ntm": [
+      53,
+      122,
+      693,
+      340,
+      446,
+      837
+    ],
+    "dimillian/codexmonitor": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "diodeme/gold-band": [
+      225,
+      217,
+      551,
+      354,
+      128,
+      7
+    ],
+    "dmatut7/agenthub": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "docker/docker-agent": [
+      961,
+      1312,
+      402,
+      1168,
+      700,
+      738
+    ],
+    "dodaios/dodaios": [
+      251,
+      2076,
+      1416,
+      920,
+      1313,
+      900
+    ],
+    "dohooo/helmor": [
+      166,
+      32,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dooly6276/claude-bulkhead": [
+      null,
+      null,
+      null,
+      null,
+      12,
+      113
+    ],
+    "dotcomjack/grux": [
+      null,
+      null,
+      6,
+      20,
+      73,
+      31
+    ],
+    "dotdevdotdev/agentwire-dev": [
+      242,
+      130,
+      71,
+      0,
+      107,
+      77
+    ],
+    "dsifry/metaswarm": [
+      4,
+      0,
+      0,
+      0,
+      0,
+      34
+    ],
+    "dspv/caprock": [
+      null,
+      null,
+      372,
+      140,
+      1143,
+      455
+    ],
+    "dtormoen/tsk-tsk": [
+      3,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dualface/kander": [
+      null,
+      null,
+      null,
+      547,
+      240,
+      285
+    ],
+    "edgehero/pi-dispatch": [
+      null,
+      172,
+      198,
+      368,
+      380,
+      779
+    ],
+    "edgestorage/task-handoff": [
+      null,
+      53,
+      61,
+      53,
+      135,
+      149
+    ],
+    "egoist/lorca": [
+      null,
+      null,
+      null,
+      265,
+      216,
+      14
+    ],
+    "egoist/waku": [
+      null,
+      45,
+      387,
+      50,
+      2,
+      0
+    ],
+    "eigent-ai/eigent": [
+      5,
+      44,
+      10,
+      87,
+      118,
+      53
+    ],
+    "ekkolearnai/ekko-studio": [
+      341,
+      226,
+      223,
+      210,
+      218,
+      165
+    ],
+    "elie222/rakazo": [
+      null,
+      null,
+      528,
+      467,
+      1490,
+      2934
+    ],
+    "elirantutia/vibeyard": [
+      14,
+      6,
+      14,
+      4,
+      0,
+      16
+    ],
+    "emanuele-em/kanzo": [
+      null,
+      null,
+      null,
+      null,
+      143,
+      216
+    ],
+    "emanuele-web04/synara": [
+      364,
+      502,
+      657,
+      846,
+      1362,
+      376
+    ],
+    "enderfga/claw-orchestrator": [
+      20,
+      18,
+      87,
+      93,
+      123,
+      227
+    ],
+    "endgame-labs/goated": [
+      5,
+      9,
+      21,
+      4,
+      19,
+      10
+    ],
+    "eneskirca/nodeterm": [
+      359,
+      1106,
+      1552,
+      1707,
+      739,
+      200
+    ],
+    "evanzhang008/open-walnut": [
+      84,
+      217,
+      658,
+      595,
+      1441,
+      5961
+    ],
+    "evermind-ai/raven": [
+      50,
+      92,
+      748,
+      854,
+      222,
+      278
+    ],
+    "evoelsewhere/evo-harness": [
+      null,
+      null,
+      411,
+      474,
+      147,
+      467
+    ],
+    "farol-team/gnap": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fayazara/coworkers": [
+      null,
+      null,
+      null,
+      2,
+      54,
+      39
+    ],
+    "first-fluke/oh-my-agent": [
+      567,
+      436,
+      282,
+      378,
+      488,
+      382
+    ],
+    "flyhero/antumi": [
+      null,
+      null,
+      null,
+      177,
+      956,
+      680
+    ],
+    "foundationagents/metagpt": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "frankbria/ralph-claude-code": [
+      28,
+      4,
+      0,
+      2,
+      12,
+      26
+    ],
+    "fstandhartinger/ralph-wiggum": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "futuregene/future-os": [
+      319,
+      1112,
+      349,
+      439,
+      549,
+      221
+    ],
+    "fwdai/fletch": [
+      318,
+      924,
+      182,
+      658,
+      765,
+      709
+    ],
+    "fynnfluegge/agtx": [
+      7,
+      5,
+      18,
+      12,
+      1,
+      6
+    ],
+    "gal064/muxflow": [
+      null,
+      null,
+      null,
+      368,
+      184,
+      457
+    ],
+    "gastownhall/gascity": [
+      866,
+      738,
+      499,
+      542,
+      1081,
+      573
+    ],
+    "gastownhall/gastown": [
+      153,
+      149,
+      0,
+      0,
+      8,
+      5
+    ],
+    "gaurav-gosain/tuios": [
+      0,
+      284,
+      1081,
+      1309,
+      2685,
+      2514
+    ],
+    "gemron/termexo": [
+      null,
+      26,
+      30,
+      109,
+      71,
+      41
+    ],
+    "generalaction/emdash": [
+      1497,
+      946,
+      905,
+      489,
+      296,
+      496
+    ],
+    "gentleman-programming/gentle-shell": [
+      36,
+      97,
+      237,
+      958,
+      1051,
+      941
+    ],
+    "get-bb/bb": [
+      776,
+      391,
+      893,
+      992,
+      1083,
+      763
+    ],
+    "get-concord-ai/concord-mcp": [
+      null,
+      122,
+      108,
+      22,
+      358,
+      113
+    ],
+    "getclawe/clawe": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "getpaseo/paseo": [
+      505,
+      484,
+      575,
+      355,
+      663,
+      812
+    ],
+    "gintasz/neuralyzer": [
+      13,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "git-on-my-level/codex-autorunner": [
+      69,
+      9,
+      6,
+      12,
+      21,
+      21
+    ],
+    "github/gh-aw": [
+      1614,
+      1475,
+      1830,
+      639,
+      1346,
+      1594
+    ],
+    "giuliastro/harness-remote": [
+      66,
+      221,
+      1672,
+      835,
+      148,
+      250
+    ],
+    "google-github-actions/run-gemini-cli": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      2
+    ],
+    "google/adk-python": [
+      377,
+      405,
+      517,
+      435,
+      616,
+      282
+    ],
+    "google/ax": [
+      76,
+      75,
+      15,
+      20,
+      39,
+      130
+    ],
+    "googlecloudplatform/scion": [
+      295,
+      383,
+      495,
+      773,
+      2208,
+      1697
+    ],
+    "graykode/abtop": [
+      28,
+      13,
+      1,
+      11,
+      0,
+      0
+    ],
+    "greenfield-inc/pane": [
+      318,
+      89,
+      260,
+      329,
+      960,
+      1374
+    ],
+    "greensheep01201/claw-empire": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "greensheep01201/claw-kanban": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "gregce/tortie": [
+      null,
+      null,
+      664,
+      1145,
+      204,
+      117
+    ],
+    "gregorydickson/pickle-rick-claude": [
+      929,
+      583,
+      859,
+      1072,
+      402,
+      0
+    ],
+    "h0x91b/dev-3.0": [
+      176,
+      432,
+      391,
+      223,
+      235,
+      278
+    ],
+    "hallsamuel90/craig": [
+      93,
+      49,
+      45,
+      12,
+      43,
+      20
+    ],
+    "happier-dev/happier": [
+      317,
+      825,
+      1331,
+      822,
+      1592,
+      778
+    ],
+    "happy520ai/unified-ai-system": [
+      62,
+      28,
+      762,
+      583,
+      107,
+      118
+    ],
+    "hardbeat920/monocode": [
+      null,
+      null,
+      201,
+      525,
+      704,
+      128
+    ],
+    "harjjotsinghh/helicon": [
+      null,
+      null,
+      null,
+      299,
+      168,
+      20
+    ],
+    "harnessmd/munder-difflin": [
+      510,
+      33,
+      534,
+      242,
+      97,
+      93
+    ],
+    "hash-7777/hashcortx": [
+      9,
+      10,
+      230,
+      323,
+      240,
+      194
+    ],
+    "hcf-studios/openhermit": [
+      28,
+      36,
+      6,
+      47,
+      9,
+      15
+    ],
+    "herdrdev/herdr": [
+      300,
+      302,
+      215,
+      299,
+      90,
+      4
+    ],
+    "herdrdev/herdr-app": [
+      null,
+      null,
+      null,
+      null,
+      175,
+      502
+    ],
+    "herdrdev/herdr-core": [
+      null,
+      null,
+      null,
+      null,
+      73,
+      179
+    ],
+    "heymrun/heym": [
+      385,
+      285,
+      153,
+      134,
+      241,
+      299
+    ],
+    "hiroppy/tmux-agent-sidebar": [
+      29,
+      12,
+      2,
+      2,
+      8,
+      2
+    ],
+    "hivecommons/hive": [
+      1245,
+      661,
+      1853,
+      3775,
+      3787,
+      3713
+    ],
+    "hkuds/clawteam": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "hkuds/nanobot": [
+      526,
+      519,
+      487,
+      391,
+      530,
+      291
+    ],
+    "hueyexe/opencode-ensemble": [
+      3,
+      3,
+      5,
+      41,
+      6,
+      24
+    ],
+    "human-agent-society/coral": [
+      23,
+      34,
+      44,
+      8,
+      0,
+      0
+    ],
+    "humanlayer/humanlayer": [
+      1,
+      0,
+      0,
+      0,
+      30,
+      61
+    ],
+    "humanunsupervised/orchestra": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "ibrahim-3d/orchestrator-supaconductor": [
+      0,
+      0,
+      0,
+      36,
+      0,
+      0
+    ],
+    "iishyfishyy/operator-oss": [
+      null,
+      57,
+      74,
+      53,
+      9,
+      0
+    ],
+    "ikamensh/kodo": [
+      9,
+      26,
+      0,
+      19,
+      0,
+      0
+    ],
+    "im4codes/imcodes": [
+      330,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "imbue-ai/sculptor": [
+      1114,
+      762,
+      101,
+      71,
+      52,
+      510
+    ],
+    "intent-hq/intent": [
+      65,
+      804,
+      2022,
+      1514,
+      1626,
+      2018
+    ],
+    "intentic/intentic": [
+      null,
+      null,
+      1782,
+      1611,
+      1402,
+      893
+    ],
+    "intrect-io/openswarm": [
+      159,
+      187,
+      136,
+      259,
+      54,
+      65
+    ],
+    "iofficeai/aionui": [
+      203,
+      167,
+      152,
+      6,
+      3,
+      11
+    ],
+    "itsomidkarami/kraft": [
+      null,
+      null,
+      null,
+      838,
+      623,
+      259
+    ],
+    "ivy-interactive/ivy-tendril": [
+      733,
+      609,
+      679,
+      951,
+      0,
+      1
+    ],
+    "izll/agent-session-manager": [
+      0,
+      0,
+      12,
+      7,
+      0,
+      0
+    ],
+    "izll/agent-session-manager-desktop": [
+      24,
+      137,
+      182,
+      255,
+      56,
+      29
+    ],
+    "jamesrochabrun/agenthub": [
+      55,
+      42,
+      18,
+      0,
+      0,
+      0
+    ],
+    "jarredkenny/jmux": [
+      119,
+      171,
+      262,
+      0,
+      0,
+      0
+    ],
+    "jasonsuhari/gridbash": [
+      null,
+      447,
+      55,
+      30,
+      31,
+      34
+    ],
+    "jaylfc/taos": [
+      1632,
+      575,
+      751,
+      1255,
+      89,
+      78
+    ],
+    "jayminwest/warren": [
+      380,
+      291,
+      716,
+      152,
+      58,
+      3
+    ],
+    "jcarlosrodicio/opencode-agent-orchestration-kit": [
+      9,
+      56,
+      17,
+      21,
+      3,
+      34
+    ],
+    "jedarden/needle": [
+      47,
+      488,
+      1124,
+      1204,
+      362,
+      88
+    ],
+    "jesserweigel/toryo": [
+      0,
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    "jiangmuran/vibepanel": [
+      null,
+      null,
+      306,
+      240,
+      108,
+      194
+    ],
+    "jmagly/aiwg": [
+      266,
+      439,
+      308,
+      1026,
+      1859,
+      890
+    ],
+    "jnmetacode/agency-orchestrator": [
+      174,
+      78,
+      257,
+      125,
+      51,
+      8
+    ],
+    "joaoh82/yardsort": [
+      null,
+      null,
+      null,
+      168,
+      90,
+      203
+    ],
+    "joelhooks/swarm-tools": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "johannesjo/parallel-code": [
+      71,
+      68,
+      77,
+      277,
+      505,
+      254
+    ],
+    "johnriceml/clawport-ui": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "jonathanriche/verde": [
+      79,
+      167,
+      298,
+      376,
+      323,
+      329
+    ],
+    "jonwiggins/optio": [
+      4,
+      8,
+      31,
+      358,
+      406,
+      104
+    ],
+    "josstei/maestro-orchestrate": [
+      0,
+      0,
+      0,
+      0,
+      8,
+      0
+    ],
+    "jovancoding/network-ai": [
+      47,
+      19,
+      11,
+      18,
+      28,
+      21
+    ],
+    "jpeetz/hermes-studio": [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "jtaroreh/agystack": [
+      null,
+      null,
+      null,
+      68,
+      71,
+      17
+    ],
+    "junhoyeo/contrabass": [
+      0,
+      51,
+      0,
+      0,
+      0,
+      0
+    ],
+    "kangentic/kangentic": [
+      285,
+      389,
+      357,
+      528,
+      947,
+      1161
+    ],
+    "kc1t/alethe-agents": [
+      36,
+      65,
+      257,
+      165,
+      240,
+      25
+    ],
+    "kcosr/assistant": [
+      41,
+      77,
+      23,
+      20,
+      17,
+      4
+    ],
+    "kdlbs/kandev": [
+      297,
+      478,
+      910,
+      688,
+      659,
+      395
+    ],
+    "keesan12/martin-loop": [
+      224,
+      88,
+      216,
+      198,
+      21,
+      18
+    ],
+    "kimyx0207/meta_kim": [
+      180,
+      95,
+      117,
+      37,
+      123,
+      122
+    ],
+    "knoxops/agent-runbook": [
+      15,
+      8,
+      0,
+      0,
+      0,
+      0
+    ],
+    "krl-gr/upcomputer": [
+      480,
+      474,
+      700,
+      1920,
+      5005,
+      7466
+    ],
+    "kstevica/captain-claw": [
+      359,
+      347,
+      13,
+      94,
+      746,
+      1118
+    ],
+    "kyegomez/swarms": [
+      44,
+      56,
+      112,
+      122,
+      221,
+      329
+    ],
+    "langchain-ai/langgraph": [
+      70,
+      35,
+      36,
+      58,
+      145,
+      77
+    ],
+    "langchain-ai/open-swe": [
+      256,
+      136,
+      394,
+      703,
+      927,
+      1131
+    ],
+    "latand/delegatus": [
+      null,
+      2006,
+      302,
+      1219,
+      1333,
+      754
+    ],
+    "layernorm/overlay-web": [
+      117,
+      317,
+      607,
+      447,
+      1582,
+      1756
+    ],
+    "lazyagi/lazymind": [
+      101,
+      197,
+      157,
+      109,
+      82,
+      109
+    ],
+    "ldbumble/taskuary": [
+      null,
+      null,
+      530,
+      1293,
+      2316,
+      4897
+    ],
+    "leon-ai/leon": [
+      55,
+      57,
+      104,
+      52,
+      465,
+      799
+    ],
+    "letta-ai/lettabot": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "leularia/volt": [
+      null,
+      null,
+      null,
+      null,
+      533,
+      1098
+    ],
+    "ling-stack-org/ling-stack": [
+      435,
+      205,
+      158,
+      76,
+      405,
+      542
+    ],
+    "lixiaoyiao/dsh-action": [
+      null,
+      null,
+      168,
+      39,
+      143,
+      0
+    ],
+    "looptroop-ai/looptroop": [
+      116,
+      207,
+      292,
+      63,
+      82,
+      77
+    ],
+    "lsjwzh/multicc": [
+      1133,
+      2563,
+      1272,
+      2478,
+      1001,
+      1457
+    ],
+    "lucinate-ai/lucinate": [
+      31,
+      30,
+      9,
+      2,
+      3,
+      29
+    ],
+    "madarco/agentbox": [
+      324,
+      605,
+      220,
+      338,
+      0,
+      182
+    ],
+    "maddada/ghostex": [
+      600,
+      499,
+      833,
+      2177,
+      1965,
+      5138
+    ],
+    "madeinorbit/podium": [
+      938,
+      2352,
+      4837,
+      4423,
+      7331,
+      3692
+    ],
+    "maister-dev/maister": [
+      null,
+      null,
+      null,
+      733,
+      175,
+      1082
+    ],
+    "manaflow-ai/cmux": [
+      1497,
+      2965,
+      4040,
+      6642,
+      1796,
+      1038
+    ],
+    "marian2js/opengoat": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "markus-global/markus": [
+      183,
+      47,
+      243,
+      207,
+      230,
+      89
+    ],
+    "marlburrow/hivekeep": [
+      505,
+      21,
+      40,
+      42,
+      2,
+      0
+    ],
+    "marlburrow/sillage": [
+      null,
+      83,
+      93,
+      11,
+      315,
+      336
+    ],
+    "mastra-ai/mastra": [
+      836,
+      1133,
+      1284,
+      1684,
+      2106,
+      1826
+    ],
+    "mathomhaus/guild": [
+      5,
+      0,
+      7,
+      0,
+      6,
+      5
+    ],
+    "mattpocock/sandcastle": [
+      61,
+      0,
+      0,
+      0,
+      255,
+      486
+    ],
+    "mdiri-ai/soduwork": [
+      null,
+      null,
+      null,
+      null,
+      3,
+      2181
+    ],
+    "mercurialsolo/claudectl": [
+      79,
+      9,
+      0,
+      0,
+      177,
+      5
+    ],
+    "merit-systems/openinstinct": [
+      null,
+      null,
+      319,
+      131,
+      47,
+      5
+    ],
+    "mertkayacs/reevesagents": [
+      170,
+      70,
+      40,
+      26,
+      71,
+      58
+    ],
+    "michaelliv/mercury": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "michaelshimeles/ralphy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "microsoft/agent-framework": [
+      248,
+      262,
+      188,
+      482,
+      392,
+      242
+    ],
+    "microsoft/autogen": [
+      0,
+      0,
+      0,
+      0,
+      2,
+      1
+    ],
+    "microsoft/semantic-kernel": [
+      34,
+      23,
+      19,
+      16,
+      74,
+      64
+    ],
+    "mikehostetler/wreckit": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mikeyobrien/ralph-orchestrator": [
+      18,
+      4,
+      3,
+      0,
+      5,
+      16
+    ],
+    "mikeyobrien/rho": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "milind-soni/openmausbot": [
+      null,
+      null,
+      1168,
+      2018,
+      4457,
+      7659
+    ],
+    "mindflock/mindflock": [
+      null,
+      44,
+      129,
+      53,
+      1156,
+      1356
+    ],
+    "mixpeek/amux": [
+      180,
+      755,
+      2519,
+      2170,
+      2391,
+      1076
+    ],
+    "mjasnikovs/pi-task": [
+      286,
+      302,
+      816,
+      360,
+      73,
+      0
+    ],
+    "mnemoverse/mcp-memory-server": [
+      16,
+      5,
+      38,
+      68,
+      53,
+      19
+    ],
+    "mng-dev-ai/agentrove": [
+      184,
+      437,
+      89,
+      29,
+      231,
+      1354
+    ],
+    "moazbuilds/codemachine-cli": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "modimihir07/agentic-os": [
+      9,
+      0,
+      6,
+      0,
+      3,
+      1
+    ],
+    "moltlaunch/cashclaw": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "monorepo-labs/dray": [
+      null,
+      20,
+      288,
+      293,
+      212,
+      544
+    ],
+    "morapelker/hive": [
+      278,
+      345,
+      213,
+      73,
+      0,
+      291
+    ],
+    "moshthepitt/lionclaw": [
+      410,
+      28,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mr-dark-debug/moonfold": [
+      null,
+      null,
+      null,
+      null,
+      4428,
+      1025
+    ],
+    "mraza007/baton": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mrlesk/agents-council": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "mrmans0n/alas": [
+      247,
+      324,
+      187,
+      568,
+      615,
+      597
+    ],
+    "multica-ai/multica": [
+      458,
+      635,
+      626,
+      435,
+      318,
+      1132
+    ],
+    "munvard/dockterm": [
+      221,
+      12,
+      13,
+      134,
+      40,
+      0
+    ],
+    "murray17/rovai-ai": [
+      null,
+      110,
+      971,
+      1323,
+      1262,
+      777
+    ],
+    "mvschwarz/openrig": [
+      387,
+      57,
+      1149,
+      478,
+      1612,
+      1419
+    ],
+    "nanmicoder/cc-haha": [
+      209,
+      373,
+      235,
+      308,
+      232,
+      354
+    ],
+    "nanocoai/nanoclaw": [
+      242,
+      340,
+      449,
+      163,
+      174,
+      160
+    ],
+    "naroh091/hermes-war-room": [
+      0,
+      1,
+      0,
+      2,
+      0,
+      0
+    ],
+    "natebjones-projects/ringer": [
+      null,
+      97,
+      2,
+      8,
+      5,
+      0
+    ],
+    "naw103/foremerge": [
+      null,
+      null,
+      60,
+      44,
+      36,
+      12
+    ],
+    "nearai/ironclaw": [
+      546,
+      635,
+      339,
+      30,
+      0,
+      0
+    ],
+    "netease-youdao/lobsterai": [
+      458,
+      479,
+      374,
+      436,
+      403,
+      632
+    ],
+    "neuralnomadsai/codenomad": [
+      38,
+      36,
+      22,
+      178,
+      399,
+      3147
+    ],
+    "nextlevelbuilder/goclaw": [
+      179,
+      156,
+      44,
+      57,
+      10,
+      21
+    ],
+    "nicobailon/pi-subagents": [
+      145,
+      226,
+      792,
+      469,
+      306,
+      186
+    ],
+    "nielsgroen/claude-tmux": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "nigel-dev/opencode-mission-control": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    "nikitadmitrieff/auto-co-meta": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "nimbalyst/nimbalyst": [
+      239,
+      515,
+      436,
+      383,
+      507,
+      301
+    ],
+    "nimrod-teich/lookout": [
+      null,
+      null,
+      null,
+      null,
+      112,
+      21
+    ],
+    "nitodeco/ralph": [
+      0,
+      0,
+      0,
+      6,
+      0,
+      0
+    ],
+    "no-chatbot-revolution/full-self-coding": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "no-human-ai/no_human": [
+      null,
+      null,
+      715,
+      376,
+      22,
+      0
+    ],
+    "nousresearch/hermes-agent": [
+      3686,
+      5974,
+      7231,
+      20527,
+      13324,
+      18737
+    ],
+    "novadeck-org/novadeck": [
+      null,
+      null,
+      null,
+      49,
+      521,
+      701
+    ],
+    "nrslib/takt": [
+      110,
+      179,
+      320,
+      146,
+      271,
+      212
+    ],
+    "nullclaw/nullboiler": [
+      1,
+      0,
+      5,
+      8,
+      5,
+      0
+    ],
+    "nullclaw/nullclaw": [
+      55,
+      28,
+      3,
+      16,
+      25,
+      0
+    ],
+    "nullclaw/nullhub": [
+      2,
+      0,
+      0,
+      2,
+      3,
+      0
+    ],
+    "nuphos/nuphos": [
+      null,
+      null,
+      null,
+      null,
+      996,
+      2542
+    ],
+    "nutthouse/tutti": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "nvidia/nemoclaw": [
+      0,
+      0,
+      0,
+      650,
+      418,
+      368
+    ],
+    "nwiizo/ccswarm": [
+      18,
+      5,
+      0,
+      3,
+      2,
+      12
+    ],
+    "nxtg-ai/forge-orchestrator": [
+      0,
+      34,
+      7,
+      0,
+      33,
+      38
+    ],
+    "nyanko3141592/tmuxcc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "nyldn/claude-octopus": [
+      74,
+      122,
+      162,
+      108,
+      42,
+      253
+    ],
+    "observedobserver/async-code": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "oktolabsai/okto-nexus": [
+      38,
+      4,
+      12,
+      339,
+      639,
+      4
+    ],
+    "oll4com/spaceapp": [
+      null,
+      85,
+      59,
+      54,
+      211,
+      93
+    ],
+    "omnara-ai/omnara": [
+      0,
+      0,
+      130,
+      110,
+      129,
+      88
+    ],
+    "omnigent-ai/omnigent": [
+      1006,
+      1123,
+      962,
+      1207,
+      1485,
+      1457
+    ],
+    "onelevenvy/flock": [
+      42,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "onevcat/prowl": [
+      437,
+      316,
+      505,
+      496,
+      649,
+      484
+    ],
+    "open-inspect/background-agents": [
+      106,
+      298,
+      366,
+      353,
+      345,
+      64
+    ],
+    "open-mercato/cezar": [
+      166,
+      933,
+      62,
+      111,
+      353,
+      300
+    ],
+    "open-multi-agent/open-multi-agent": [
+      49,
+      133,
+      82,
+      44,
+      22,
+      47
+    ],
+    "openagents-org/openagents": [
+      267,
+      179,
+      453,
+      185,
+      333,
+      725
+    ],
+    "openai/codex-action": [
+      2,
+      4,
+      2,
+      0,
+      5,
+      2
+    ],
+    "openai/openai-agents-python": [
+      55,
+      203,
+      358,
+      244,
+      98,
+      138
+    ],
+    "openai/swarm": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "openai/symphony": [
+      6,
+      20,
+      1,
+      3,
+      0,
+      0
+    ],
+    "openakita/openakita": [
+      300,
+      286,
+      56,
+      94,
+      0,
+      0
+    ],
+    "openamer/openamer": [
+      null,
+      null,
+      0,
+      0,
+      103,
+      414
+    ],
+    "openbmb/chatdev": [
+      3,
+      3,
+      0,
+      0,
+      8,
+      0
+    ],
+    "openchamber/openchamber": [
+      385,
+      387,
+      1013,
+      848,
+      1723,
+      2266
+    ],
+    "openclaw/acpx": [
+      50,
+      31,
+      31,
+      268,
+      86,
+      41
+    ],
+    "openclaw/openclaw": [
+      7081,
+      11845,
+      11047,
+      17217,
+      20546,
+      11606
+    ],
+    "opencoven/coven": [
+      155,
+      203,
+      276,
+      487,
+      288,
+      128
+    ],
+    "opendray/opendray": [
+      123,
+      63,
+      44,
+      31,
+      9,
+      2
+    ],
+    "openhands/openhands": [
+      408,
+      258,
+      179,
+      250,
+      454,
+      469
+    ],
+    "opensource03/harnss": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "openswarm-ai/openswarm": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "opentandem/opentandem": [
+      null,
+      null,
+      null,
+      null,
+      2,
+      2
+    ],
+    "openteams-lab/openteams": [
+      245,
+      453,
+      183,
+      16,
+      6,
+      7
+    ],
+    "openwong2kim/wmux": [
+      236,
+      418,
+      283,
+      416,
+      1276,
+      500
+    ],
+    "orbi-build/orbi": [
+      null,
+      null,
+      242,
+      1716,
+      797,
+      770
+    ],
+    "orchestratorinc/agent-orchestrator": [
+      197,
+      373,
+      537,
+      526,
+      661,
+      1097
+    ],
+    "ordewell/ordewell": [
+      null,
+      0,
+      83,
+      237,
+      1836,
+      1805
+    ],
+    "orkas-ai/orkas": [
+      85,
+      85,
+      90,
+      122,
+      254,
+      317
+    ],
+    "os-factory/har": [
+      6,
+      157,
+      204,
+      38,
+      2,
+      147
+    ],
+    "otodock/oto-dock": [
+      null,
+      20,
+      0,
+      7,
+      5,
+      6
+    ],
+    "ouijit/ouijit": [
+      19,
+      16,
+      45,
+      3,
+      22,
+      29
+    ],
+    "outsourc-e/clawsuite": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "owainlewis/machinist": [
+      null,
+      149,
+      248,
+      51,
+      126,
+      536
+    ],
+    "owengretzinger/constellagent": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ownpilot/ownpilot": [
+      444,
+      65,
+      30,
+      33,
+      0,
+      0
+    ],
+    "oxgeneral/orch": [
+      4,
+      27,
+      5,
+      0,
+      0,
+      3
+    ],
+    "paca-ai/paca": [
+      264,
+      264,
+      314,
+      237,
+      313,
+      603
+    ],
+    "pacificstudio/openase": [
+      0,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pacifio/atlas": [
+      121,
+      158,
+      327,
+      613,
+      712,
+      757
+    ],
+    "pageai-pro/ralph-loop": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "paperclipai/paperclip": [
+      348,
+      482,
+      687,
+      627,
+      1398,
+      2652
+    ],
+    "paradevai/paradev": [
+      89,
+      300,
+      690,
+      607,
+      728,
+      710
+    ],
+    "paradigmxyz/centaur": [
+      264,
+      254,
+      188,
+      179,
+      217,
+      221
+    ],
+    "patoles/agent-flow": [
+      0,
+      7,
+      0,
+      0,
+      10,
+      5
+    ],
+    "peakflo/20x": [
+      99,
+      63,
+      78,
+      99,
+      115,
+      32
+    ],
+    "penso/arbor": [
+      0,
+      0,
+      0,
+      2,
+      1,
+      0
+    ],
+    "phodal/routa": [
+      6,
+      6,
+      11,
+      0,
+      3,
+      0
+    ],
+    "phuryn/swarm-protocol": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "pingdotgg/t3code": [
+      410,
+      364,
+      681,
+      1595,
+      4175,
+      6748
+    ],
+    "plasma-ai/fractal": [
+      null,
+      71,
+      111,
+      61,
+      455,
+      0
+    ],
+    "pleaseprompto/ductor": [
+      52,
+      89,
+      0,
+      0,
+      0,
+      0
+    ],
+    "porabuild/poracode": [
+      222,
+      359,
+      302,
+      627,
+      457,
+      405
+    ],
+    "powerfooi/roamgate": [
+      null,
+      null,
+      77,
+      170,
+      191,
+      37
+    ],
+    "pragma-sh/pragma": [
+      222,
+      311,
+      310,
+      350,
+      204,
+      125
+    ],
+    "pranjal2041/swarmchat": [
+      null,
+      null,
+      null,
+      null,
+      1,
+      4
+    ],
+    "preset-io/agor": [
+      301,
+      175,
+      279,
+      203,
+      159,
+      38
+    ],
+    "primeline-ai/claude-tmux-orchestration": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "professorpalmer/puppetmaster": [
+      177,
+      147,
+      196,
+      258,
+      258,
+      96
+    ],
+    "projecthax/muxel": [
+      67,
+      164,
+      80,
+      58,
+      305,
+      321
+    ],
+    "prometeucorp/prometeu": [
+      null,
+      null,
+      null,
+      564,
+      239,
+      243
+    ],
+    "pugliatechs/polpo": [
+      29,
+      2,
+      0,
+      21,
+      12,
+      30
+    ],
+    "pungme/superagent-desktop": [
+      null,
+      96,
+      548,
+      312,
+      404,
+      374
+    ],
+    "quanticstudios/pitwall": [
+      null,
+      null,
+      null,
+      null,
+      431,
+      350
+    ],
+    "quintinshaw/pi-dynamic-workflows": [
+      37,
+      75,
+      28,
+      44,
+      15,
+      7
+    ],
+    "ramarlina/agx": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "raysonmeng/agent-bridge": [
+      106,
+      23,
+      0,
+      1,
+      0,
+      0
+    ],
+    "rayzhudev/vibecraft": [
+      0,
+      3,
+      0,
+      0,
+      1,
+      7
+    ],
+    "razzant/claudexor": [
+      141,
+      1021,
+      475,
+      328,
+      857,
+      721
+    ],
+    "razzant/ouroboros": [
+      237,
+      154,
+      1436,
+      3817,
+      6993,
+      8649
+    ],
+    "rcortx/kiwiq": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "recailai/jockey": [
+      3,
+      0,
+      2,
+      2,
+      67,
+      0
+    ],
+    "receptron/mulmoterminal": [
+      325,
+      2230,
+      2046,
+      2141,
+      959,
+      1367
+    ],
+    "remorses/kimaki": [
+      148,
+      64,
+      84,
+      168,
+      321,
+      86
+    ],
+    "rends-east/reemoat": [
+      null,
+      null,
+      20,
+      106,
+      25,
+      6
+    ],
+    "requix/kiro-team": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      8
+    ],
+    "rightnow-ai/openfang": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "rivet-dev/agents": [
+      7,
+      0,
+      0,
+      0,
+      65,
+      30
+    ],
+    "rizriyz/luvus": [
+      35,
+      136,
+      201,
+      196,
+      24,
+      9
+    ],
+    "rociiu/talorys": [
+      null,
+      null,
+      null,
+      null,
+      140,
+      14
+    ],
+    "roedyrustam/vibes-plug": [
+      29,
+      41,
+      64,
+      74,
+      231,
+      120
+    ],
+    "rookedsysc/kanvibe": [
+      49,
+      12,
+      177,
+      57,
+      49,
+      427
+    ],
+    "rowboatlabs/rowboat": [
+      83,
+      461,
+      145,
+      279,
+      126,
+      234
+    ],
+    "rubenmarcus/ralph-starter": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "runfusion/fusion": [
+      2583,
+      2623,
+      1046,
+      290,
+      140,
+      0
+    ],
+    "runmaestro/maestro": [
+      380,
+      772,
+      578,
+      731,
+      435,
+      342
+    ],
+    "rustykuntz/clideck": [
+      18,
+      14,
+      17,
+      21,
+      5,
+      4
+    ],
+    "ruvnet/ruflo": [
+      424,
+      210,
+      99,
+      488,
+      2100,
+      707
+    ],
+    "rxdt/loopgate_harness": [
+      5,
+      26,
+      16,
+      15,
+      0,
+      0
+    ],
+    "ryanmac/code-conductor": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ryder-sun/meldwork": [
+      null,
+      23,
+      146,
+      59,
+      65,
+      559
+    ],
+    "sageox/ox": [
+      41,
+      89,
+      160,
+      265,
+      277,
+      162
+    ],
+    "sagiyaacoby/teamhero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      5
+    ],
+    "sahil87/hexokit": [
+      103,
+      246,
+      338,
+      404,
+      32,
+      113
+    ],
+    "sahithvibudhi/vibe-tree": [
+      0,
+      72,
+      0,
+      0,
+      0,
+      0
+    ],
+    "saltbo/agent-kanban": [
+      124,
+      84,
+      10,
+      68,
+      0,
+      1
+    ],
+    "sandbox-quantum/switch": [
+      null,
+      91,
+      382,
+      314,
+      633,
+      1810
+    ],
+    "sandydasari/openacme": [
+      204,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sapienxai/agentos": [
+      139,
+      333,
+      24,
+      372,
+      80,
+      149
+    ],
+    "savannahfeder/agentbox": [
+      null,
+      null,
+      null,
+      9,
+      2614,
+      3946
+    ],
+    "scalekit-inc/scalekit-sdk-python": [
+      8,
+      7,
+      3,
+      11,
+      15,
+      7
+    ],
+    "scgopi/graphcode": [
+      null,
+      207,
+      644,
+      895,
+      594,
+      225
+    ],
+    "scion-frontiers/farmtable": [
+      null,
+      492,
+      8,
+      0,
+      0,
+      0
+    ],
+    "scrossen/talavine-code": [
+      null,
+      null,
+      null,
+      null,
+      22,
+      11
+    ],
+    "seemseam/claude_codex_bridge": [
+      413,
+      554,
+      184,
+      132,
+      79,
+      26
+    ],
+    "sentient-agi/roma": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sentientwave/automata": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    "sesori-ai/sesori_apps_monorepo": [
+      162,
+      271,
+      502,
+      588,
+      448,
+      670
+    ],
+    "sethgammon/citadel": [
+      112,
+      100,
+      148,
+      76,
+      98,
+      11
+    ],
+    "shinpr/sub-agents-skills": [
+      7,
+      29,
+      37,
+      12,
+      18,
+      0
+    ],
+    "shreypaharia/octomux": [
+      271,
+      237,
+      256,
+      0,
+      0,
+      0
+    ],
+    "siddsachar/row-bot": [
+      77,
+      43,
+      107,
+      654,
+      2182,
+      1252
+    ],
+    "sidiora-labs/hyperfide": [
+      null,
+      null,
+      61,
+      210,
+      7514,
+      202
+    ],
+    "simion/termic": [
+      161,
+      271,
+      432,
+      444,
+      294,
+      223
+    ],
+    "sipeed/picoclaw": [
+      268,
+      33,
+      1,
+      0,
+      0,
+      0
+    ],
+    "sipyourdrink-ltd/bernstein": [
+      81,
+      804,
+      933,
+      707,
+      283,
+      817
+    ],
+    "sirallap/agentglass": [
+      null,
+      469,
+      767,
+      1013,
+      752,
+      23
+    ],
+    "slopus/happy": [
+      24,
+      64,
+      138,
+      109,
+      1487,
+      1278
+    ],
+    "sma1lboy/rove": [
+      598,
+      775,
+      827,
+      585,
+      396,
+      909
+    ],
+    "smagnuso/hydra-acp": [
+      244,
+      120,
+      285,
+      120,
+      83,
+      110
+    ],
+    "smixs/iva-agent": [
+      151,
+      206,
+      1081,
+      736,
+      708,
+      421
+    ],
+    "smtg-ai/claude-squad": [
+      3,
+      1,
+      2,
+      0,
+      0,
+      1
+    ],
+    "snarktank/antfarm": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "snarktank/compound-product": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "snarktank/ralph": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "sno-ai/sno-station": [
+      null,
+      null,
+      null,
+      729,
+      682,
+      474
+    ],
+    "solutionscay/skiff": [
+      null,
+      null,
+      null,
+      158,
+      898,
+      784
+    ],
+    "sortie-ai/sortie": [
+      103,
+      111,
+      587,
+      786,
+      830,
+      262
+    ],
+    "souravberaakaspeed/xiryn": [
+      null,
+      null,
+      null,
+      null,
+      115,
+      2
+    ],
+    "spacering-net/codeg": [
+      480,
+      345,
+      443,
+      725,
+      740,
+      681
+    ],
+    "speakeasy-api/gram": [
+      561,
+      829,
+      875,
+      814,
+      975,
+      995
+    ],
+    "spencermarx/orc": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "splashxmoon/friday": [
+      null,
+      null,
+      null,
+      null,
+      31,
+      101
+    ],
+    "sstraus/tuicommander": [
+      321,
+      163,
+      265,
+      1443,
+      6841,
+      109
+    ],
+    "stablyai/orca": [
+      1658,
+      1976,
+      1973,
+      2533,
+      6124,
+      8409
+    ],
+    "stagewise-io/stagewise": [
+      263,
+      210,
+      70,
+      16,
+      29,
+      9
+    ],
+    "standardagents/dmux": [
+      0,
+      4,
+      5,
+      0,
+      0,
+      0
+    ],
+    "stellarlinkco/myclaude": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "stevehuang0115/crewly": [
+      93,
+      0,
+      47,
+      586,
+      833,
+      157
+    ],
+    "stevengonsalvez/agents-in-a-box": [
+      1423,
+      1527,
+      1109,
+      1096,
+      7,
+      0
+    ],
+    "stoneforge-ai/stoneforge": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "strands-agents/harness-sdk": [
+      284,
+      237,
+      255,
+      245,
+      361,
+      300
+    ],
+    "stravu/crystal": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "subsy/ralph-tui": [
+      0,
+      1,
+      95,
+      59,
+      62,
+      1
+    ],
+    "sudocode-ai/sudocode": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "supabitapp/supacode": [
+      57,
+      91,
+      50,
+      5,
+      31,
+      70
+    ],
+    "superplanehq/superplane": [
+      304,
+      266,
+      233,
+      586,
+      627,
+      220
+    ],
+    "suraj1235/open-dynamic-workflows": [
+      58,
+      21,
+      0,
+      0,
+      0,
+      0
+    ],
+    "suzuke/agend-terminal": [
+      721,
+      464,
+      216,
+      178,
+      0,
+      0
+    ],
+    "sverrirsig/claude-control": [
+      3,
+      0,
+      3,
+      2,
+      0,
+      0
+    ],
+    "swarajbachu/zuse": [
+      102,
+      187,
+      120,
+      157,
+      189,
+      29
+    ],
+    "swarmclawai/swarmclaw": [
+      12,
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    "sympozium-ai/sympozium": [
+      32,
+      100,
+      106,
+      555,
+      71,
+      11
+    ],
+    "synapseorch-ai/synapse-ai": [
+      33,
+      21,
+      135,
+      525,
+      1485,
+      1309
+    ],
+    "tacyan/zaivern-code": [
+      null,
+      277,
+      518,
+      60,
+      6,
+      0
+    ],
+    "tale-project/tale": [
+      338,
+      406,
+      179,
+      653,
+      1018,
+      222
+    ],
+    "team-commonly/commonly": [
+      62,
+      176,
+      449,
+      628,
+      916,
+      1264
+    ],
+    "techdufus/openkanban": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tellahq/opensession": [
+      0,
+      0,
+      5526,
+      812,
+      517,
+      1575
+    ],
+    "tempestai-dev/tempest": [
+      15,
+      136,
+      198,
+      82,
+      28,
+      3
+    ],
+    "tencent/loopforge": [
+      null,
+      1,
+      5,
+      15,
+      8,
+      490
+    ],
+    "tencentcloud/octop": [
+      null,
+      96,
+      240,
+      338,
+      216,
+      272
+    ],
+    "termio-sh/termio": [
+      97,
+      592,
+      1093,
+      353,
+      482,
+      133
+    ],
+    "terragon-labs/terragon-oss": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tetsuo-ai/agenc-core": [
+      369,
+      489,
+      199,
+      1151,
+      1551,
+      606
+    ],
+    "th0rgal/open-ralph-wiggum": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "th0rgal/orb": [
+      367,
+      587,
+      285,
+      445,
+      1414,
+      1536
+    ],
+    "the-ai-republic/pi-dash": [
+      107,
+      118,
+      39,
+      602,
+      1098,
+      670
+    ],
+    "the-open-engine/zeroshot": [
+      9,
+      51,
+      95,
+      93,
+      125,
+      254
+    ],
+    "the-swarm-corporation/swarms-rs": [
+      0,
+      0,
+      0,
+      11,
+      13,
+      14
+    ],
+    "thinkany-ai/termany": [
+      6,
+      93,
+      48,
+      52,
+      36,
+      57
+    ],
+    "threadlines/threadlines": [
+      173,
+      352,
+      184,
+      188,
+      365,
+      397
+    ],
+    "thurbeen/thurbox": [
+      379,
+      181,
+      275,
+      207,
+      234,
+      336
+    ],
+    "tim-smart/lalph": [
+      10,
+      4,
+      0,
+      0,
+      1,
+      0
+    ],
+    "tintinweb/pi-subagents": [
+      37,
+      38,
+      62,
+      1,
+      36,
+      68
+    ],
+    "tinyagi/tinyagi": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tinyhumansai/openhuman": [
+      1546,
+      809,
+      8744,
+      11885,
+      29890,
+      2151
+    ],
+    "tlbx-ai/tlbx": [
+      60,
+      168,
+      146,
+      257,
+      410,
+      1059
+    ],
+    "tmustier/pi-agent-teams": [
+      2,
+      0,
+      0,
+      0,
+      1,
+      5
+    ],
+    "tnm/zclaw": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tomcc7/opencode-kanban": [
+      4,
+      2,
+      2,
+      0,
+      0,
+      0
+    ],
+    "traycerai/traycer": [
+      80,
+      445,
+      498,
+      482,
+      633,
+      773
+    ],
+    "tt-a1i/hive": [
+      2,
+      0,
+      0,
+      4,
+      3,
+      43
+    ],
+    "twigpine/agentvm": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tzachbon/smart-ralph": [
+      0,
+      1,
+      8,
+      1,
+      0,
+      0
+    ],
+    "umputun/agterm": [
+      232,
+      298,
+      262,
+      196,
+      202,
+      366
+    ],
+    "umputun/ralphex": [
+      18,
+      16,
+      25,
+      15,
+      4,
+      26
+    ],
+    "unclebob/swarm-forge": [
+      168,
+      4,
+      65,
+      8,
+      0,
+      0
+    ],
+    "unstablebuild/rune": [
+      null,
+      null,
+      null,
+      297,
+      264,
+      214
+    ],
+    "utensils/claudette": [
+      6,
+      13,
+      9,
+      3,
+      0,
+      16
+    ],
+    "valuecell-ai/clawx": [
+      35,
+      54,
+      51,
+      33,
+      8,
+      33
+    ],
+    "vercel-labs/coding-agent-template": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "vercel-labs/ralph-loop-agent": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "vibex-ai/vibex": [
+      null,
+      6,
+      635,
+      650,
+      1020,
+      912
+    ],
+    "vicfei/dsh-super-agent": [
+      null,
+      null,
+      null,
+      null,
+      6,
+      132
+    ],
+    "vicoa-ai/vicoa": [
+      null,
+      null,
+      13,
+      163,
+      84,
+      99
+    ],
+    "victor36max/shire": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "vilmire/adhdev": [
+      819,
+      634,
+      849,
+      593,
+      1000,
+      377
+    ],
+    "virtuslab/orca": [
+      57,
+      29,
+      127,
+      111,
+      21,
+      2
+    ],
+    "vivy-company/aizen": [
+      0,
+      11,
+      0,
+      0,
+      0,
+      0
+    ],
+    "vostride/agent-qa": [
+      465,
+      1637,
+      1363,
+      1900,
+      1844,
+      1135
+    ],
+    "vrsen/agency-swarm": [
+      148,
+      41,
+      3,
+      70,
+      27,
+      7
+    ],
+    "vshulcz/deja-vu": [
+      null,
+      469,
+      899,
+      725,
+      440,
+      331
+    ],
+    "wainmann/agent-manager": [
+      null,
+      277,
+      216,
+      186,
+      820,
+      125
+    ],
+    "waishnav/devspace": [
+      275,
+      77,
+      363,
+      132,
+      411,
+      2
+    ],
+    "waltstephen/argusbot": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "warengonzaga/tinyclaw": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "waskosky/agent-cli-farm": [
+      59,
+      28,
+      12,
+      12,
+      11,
+      7
+    ],
+    "wavyrai/tmux-ide": [
+      3,
+      467,
+      391,
+      663,
+      1342,
+      1329
+    ],
+    "web3dev1337/gastown-gui": [
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "wenhanweime/herduck": [
+      null,
+      null,
+      26,
+      37,
+      7,
+      5
+    ],
+    "whq02/mercurycli": [
+      null,
+      null,
+      null,
+      5575,
+      6354,
+      11656
+    ],
+    "win4r/clawteam-openclaw": [
+      0,
+      5,
+      0,
+      0,
+      0,
+      16
+    ],
+    "winfunc/opcode": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      18
+    ],
+    "withastro/flue": [
+      547,
+      25,
+      5,
+      73,
+      2,
+      1
+    ],
+    "wsp-labs/wsp": [
+      null,
+      null,
+      null,
+      1883,
+      658,
+      4
+    ],
+    "xiaohei-info/oh-my-multica": [
+      null,
+      336,
+      98,
+      44,
+      136,
+      77
+    ],
+    "xseman/pando": [
+      null,
+      null,
+      null,
+      87,
+      336,
+      147
+    ],
+    "y5ez3g/facadecode": [
+      null,
+      null,
+      null,
+      null,
+      258,
+      1353
+    ],
+    "yanairon/taskpods": [
+      0,
+      0,
+      0,
+      28,
+      1,
+      0
+    ],
+    "yaoapp/yao": [
+      48,
+      41,
+      39,
+      63,
+      35,
+      88
+    ],
+    "yayasoumah/pocket-server": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "yc-software/qm": [
+      null,
+      40,
+      161,
+      566,
+      487,
+      1293
+    ],
+    "yeachan-heo/oh-my-claudecode": [
+      106,
+      153,
+      1013,
+      457,
+      1015,
+      692
+    ],
+    "yeachan-heo/oh-my-codex": [
+      212,
+      365,
+      325,
+      199,
+      388,
+      342
+    ],
+    "yicheng47/runner": [
+      64,
+      255,
+      336,
+      771,
+      605,
+      674
+    ],
+    "yofine/mexus": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "yoheinakajima/babyagi3": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "yohey-w/multi-agent-shogun": [
+      13,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "yuan-lab-llm/clawmanager": [
+      28,
+      19,
+      11,
+      10,
+      9,
+      16
+    ],
+    "yuuichieguchi/calyx": [
+      60,
+      165,
+      169,
+      124,
+      133,
+      30
+    ],
+    "yylo-dev/yylo": [
+      27,
+      205,
+      826,
+      1234,
+      28,
+      29
+    ],
+    "z80dev/lemon": [
+      27,
+      124,
+      572,
+      211,
+      2258,
+      1412
+    ],
+    "zajca/pohunek": [
+      136,
+      150,
+      48,
+      522,
+      2738,
+      1542
+    ],
+    "zaxbyhub/opencode-swarm": [
+      787,
+      870,
+      1139,
+      1628,
+      1192,
+      1482
+    ],
+    "zenolab124/monet": [
+      85,
+      299,
+      183,
+      9,
+      17,
+      11
+    ],
+    "zeroclaw-labs/zeroclaw": [
+      755,
+      459,
+      402,
+      482,
+      280,
+      349
+    ],
+    "zeronsh/zeron": [
+      null,
+      151,
+      894,
+      657,
+      224,
+      1518
+    ],
+    "zhayujie/cowagent": [
+      172,
+      176,
+      254,
+      770,
+      1107,
+      824
+    ],
+    "zhnt/loushang": [
+      801,
+      664,
+      743,
+      827,
+      1181,
+      1885
+    ],
+    "zippoxer/subtask": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "zqiren/orbital": [
+      178,
+      201,
+      161,
+      152,
+      233,
+      379
+    ],
+    "zzunkie/yardlet": [
+      0,
+      0,
+      0,
+      0,
+      203,
+      1054
+    ]
+  }
+}

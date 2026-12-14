@@ -78,6 +78,7 @@ function inspectProject(p) {
   repository.textContent = p.repo;
   content.replaceChildren(header, repository, node('h3', 'Category benchmarks'),
     node('p', category + ' · ' + peers.length + (peers.length === 1 ? ' other project' : ' other projects')), wrap, note);
+  stories.addHistory(content, p);
   const issues = inspectTable(['Measure', 'Observation']);
   const issueBody = issues.createTBody();
   for (const [measure, value] of Object.entries(issueMeasures(p))) {

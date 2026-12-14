@@ -9,6 +9,9 @@ function viewParameters() {
         }
     }
     if (volume) params.set('volume', volume);
+    if (stories.key()) params.set('segment', stories.key());
+    if (stories.measure() === 'commits') params.set('measure', 'commits');
+    if (view !== 'explore' && (el('perPage').value !== '6' || page)) params.set('perPage', el('perPage').value);
     if (page) params.set('page', String(page + 1));
     for (const repo of selected) params.append('compare', repo);
     const mapState = projectMap.exportState();
@@ -17,7 +20,7 @@ function viewParameters() {
 }
 
 function restoreView() {
-    const params = new URLSearchParams(location.search);
+    const params = new URLSearchParams(history.state?.query ?? location.search);
     for (const id of shareControls) {
         if (!params.has(id)) continue;
         const control = el(id);
@@ -33,13 +36,17 @@ function restoreView() {
     volume = ranges.includes(params.get('volume')) ? params.get('volume') : '';
     const requestedPage = Number(params.get('page'));
     page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage - 1 : 0;
+    // Older links used a fixed page size of 20.
+    const size = params.get('perPage');
+    el('perPage').value = ['6', '20', '40'].includes(size) ? size : page ? '20' : '6';
     projectMap.restoreState(params.get('map') || '');
+    stories.restore(params.get('segment'), params.get('measure'));
 }
 
 async function copyView() {
     const url = new URL('https://erson.github.io/orchestration-atlas/');
     url.search = viewParameters().toString();
-    url.hash = selected.size ? 'shortlist' : 'directory';
+    url.hash = view === 'directory' && selected.size ? 'shortlist' : view;
     try {
         await navigator.clipboard.writeText(url.href);
         el('shareStatus').textContent = 'Link copied.';
