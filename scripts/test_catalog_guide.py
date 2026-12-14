@@ -68,9 +68,10 @@ class CatalogGuideTests(unittest.TestCase):
         self.assertNotIn("__CATALOG_", site)
         self.assertNotIn("__EXPLORER_MODULES__", site)
         self.assertIn("data:font/woff2;base64,", site)
-        self.assertIn('media="(max-width: 700px)" srcset="data:image/webp;base64,', site)
+        self.assertIn('id="summaryRows"', site)
+        self.assertNotIn('The data plaza', site)
         covers = ["covers/" + category["id"] for category in doc["categories"]]
-        for name in ["plaza", "mobile", *covers]:
+        for name in covers:
             image = update.ROOT / "assets/catalog" / (name + ".webp")
             data = image.read_bytes()
             self.assertEqual(data[8:12], b"WEBP")

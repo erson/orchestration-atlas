@@ -82,24 +82,17 @@
    <div class="key"><span>Active</span><span>Other projects</span><span>1 dot = 1 project</span></div>
   <div id="taskRows"></div>
   <p class="note">Active projects are unarchived and have a default-branch commit in the selected period. Each row opens the full task directory.</p>
-   <figure class="plaza">
-    <picture>
-     <source media="(max-width: 700px)" srcset="asset:mobile.webp" width="1080" height="1920">
-     <img width="1920" height="1080" src="asset:plaza.webp" alt="A miniature plaza with four green towers, a footbridge and a ring-shaped fountain.">
-    </picture>
-    <figcaption>
-     <h2>The data plaza</h2>
-      <div class="plaza-key">
-       <p><strong>13 Dec 2026</strong></p>
-       <p>Projects per tower, left to right</p>
-       <a href="?category=terminal#directory" data-task="terminal">Terminal <b>61</b></a>
-       <a href="?category=infra#directory" data-task="infra">Infrastructure <b>84</b></a>
-       <a href="?category=swarms#directory" data-task="swarms">Agent swarms <b>116</b></a>
-       <a href="?category=desktop#directory" data-task="desktop">Desktop &amp; web <b>192</b></a>
-       <p>The fountain’s green arc shows the share active in 30 days on that date <strong>(438 of 645)</strong>.</p>
-      </div>
-    </figcaption>
+  <section class="atlas-summary" aria-labelledby="summaryTitle">
+   <div class="summary-copy">
+    <p id="summaryActive"></p>
+    <h2 id="summaryTitle">Orchestration <span>Atlas</span></h2>
+    <p>Which AI agent tools are <strong>still alive?</strong> <span id="summaryTotal"></span> projects, measured daily.</p>
+   </div>
+   <figure class="summary-chart">
+    <figcaption>Projects with a commit in 30 days</figcaption>
+    <div id="summaryRows"></div>
    </figure>
+  </section>
  </section>
  <div id="workspace" class="frame" hidden>
   <div class="controls" id="controls" aria-label="Filter projects" role="group">

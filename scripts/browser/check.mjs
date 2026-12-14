@@ -87,6 +87,17 @@ async function check(width) {
     const cards = q('#covers a');
     assert.equal(await cards.count(), new Set(catalog.projects.map(p => p.category)).size);
     await layout('explore');
+    const summary = q('#summaryRows a');
+    assert.equal(await summary.count(), await cards.count());
+    const active = catalog.projects.filter(p => p.status === 'Active').length;
+    assert.equal(await q('#summaryActive').textContent(), active.toLocaleString('en-US') +
+      ' of ' + total.toLocaleString('en-US') + ' active in 30 days');
+    for (const [category, value] of await summary.evaluateAll(rows =>
+      rows.map(row => [row.dataset.task, row.querySelector('b').textContent]))) {
+      const group = catalog.projects.filter(p => p.category === category);
+      assert.equal(value, group.filter(p => p.status === 'Active').length + '/' + group.length);
+    }
+    await q('.atlas-summary').screenshot({path: join(output, 'summary-' + width + '.png')});
     assert.equal(await cards.evaluateAll(els => els.filter(e => e.offsetTop === els[0].offsetTop).length),
       touch ? 1 : width <= 1080 ? 2 : 3);
     if (width === 1440 || width === 390) {

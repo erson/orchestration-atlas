@@ -254,13 +254,118 @@ nav a[aria-current]:before {
 #covers a:is(:hover,:focus-visible) img{transform:scale(1.05) rotate(-1deg)}
 #covers + .question{border-top:2px solid var(--ink);padding-top:2.2rem}
 .question h2{font-family:var(--headline);font-weight:900}
-.plaza{display:grid;grid-template-columns:58% minmax(0,1fr);align-items:center;gap:4%;padding:2rem 3%;margin:3rem 0 0;background:#faf8ec}
-.plaza img{width:100%;height:auto;display:block;filter:drop-shadow(0 12px 10px #30482318)}
-.plaza h2{font:900 clamp(29px,3.2vw,52px)/1.1 var(--headline);letter-spacing:-.04em}
-.plaza-key{max-width:440px}
-.plaza-key p{margin:.6em 0}
-.plaza-key a{display:flex;justify-content:space-between;border-top:var(--rule);padding:6px 0;color:var(--mint);text-decoration:none}
-.plaza-key a:hover{text-decoration:underline}
+.atlas-summary {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 45.65%;
+  margin: clamp(44px, 5vw, 80px) 1.08% 0;
+}
+.summary-copy {
+  padding-top: 2.6cqw;
+}
+#summaryActive, .summary-chart figcaption, #summaryRows b {
+  font: 700 1.89cqw/1.25 var(--mono);
+  text-transform: uppercase;
+}
+#summaryActive {
+  display: flex;
+  align-items: center;
+  gap: .72em;
+  letter-spacing: .075em;
+  color: var(--mint);
+}
+#summaryActive::before {
+  content: '';
+  background: currentColor;
+  width: .64em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+#summaryTitle {
+  margin: 2.2cqw 0 2.75cqw;
+  font: 900 7.82cqw/.96 var(--headline);
+  letter-spacing: -.055em;
+  text-wrap: initial;
+}
+#summaryTitle span {
+  display: block;
+  color: var(--mint);
+}
+.summary-copy > p:last-child {
+  max-width: 45cqw;
+  font-size: 3.03cqw;
+  line-height: 1.26;
+  letter-spacing: -.025em;
+}
+.summary-chart {
+  margin: 0;
+  padding: 1.9cqw 2.25cqw 3.75cqw;
+  border: 3px solid var(--ink);
+  border-radius: 16px;
+  background: #faf8ec;
+}
+.summary-chart figcaption {
+  color: var(--quiet);
+  font-size: 1.43cqw;
+  letter-spacing: .04em;
+  margin-bottom: .9cqw;
+}
+#summaryRows a {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 33.5% minmax(0, 1fr) 17.5%;
+  gap: 2.2%;
+  min-height: 4cqw;
+  text-decoration: none;
+  font-size: 1.83cqw;
+  letter-spacing: -.025em;
+}
+#summaryRows strong { font-weight: 780; }
+#summaryRows b {
+  text-align: right;
+  font-size: 1.72cqw;
+  letter-spacing: -.035em;
+}
+#summaryRows a:is(:hover,:focus-visible) strong {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.summary-bar {
+  display: block;
+  min-width: 5px;
+  height: 1.78cqw;
+  border: 2px solid var(--ink);
+  background: white;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.summary-bar i {
+  display: block;
+  height: 100%;
+}
+.summary-bar i.partial {border-right: 2px solid var(--ink)}
+@media(max-width: 1020px) {
+  .atlas-summary {
+    grid-template-columns: 1fr;
+    margin-inline: auto;
+    max-width: 640px;
+    gap: 28px;
+  }
+  .summary-copy {padding: 0}
+  #summaryActive {font-size: clamp(12px,3.9cqw,19px)}
+  #summaryTitle {font-size: 14cqw; margin: .3em 0 .4em}
+  .summary-copy > p:last-child {font-size: clamp(19px,5.4cqw,30px); max-width: 32ch}
+  .summary-chart {padding: 5cqw; border-width: 2px; border-radius: 12px}
+  .summary-chart figcaption {font-size: clamp(11px,3.4cqw,17px); margin-bottom: 10px}
+  #summaryRows a {
+    grid-template-columns: 7.3em minmax(0,1fr) 4.3em;
+    font-size: clamp(13px,4.1cqw,22px);
+    min-height: clamp(43px,10cqw,56px);
+    gap: 2%;
+  }
+  #summaryRows b {font-size: .98em}
+  .summary-bar {height: clamp(14px,4cqw,22px);border-radius:4px}
+}
 @media(max-width:1080px){
  #covers{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:3.5%}
  .cover-title h2{font-size:clamp(25px,3.35vw,37px)}
@@ -279,11 +384,6 @@ nav a[aria-current]:before {
  .cover-title h2{font-size:clamp(25px,7vw,37px)}
  .cover-title{margin:.55rem 0 .35rem}
  .cover-title span{font-size:11.5px}
- .plaza{grid-template-columns:45% 1fr;gap:2%;padding:1rem 6px;margin-top:2rem}
- .plaza h2{font-size:clamp(19px,4.3vw,30px)}
- .plaza-key{font-size:clamp(12px,3.5vw,16px)}
- .plaza-key p{margin:.4em 0}
- .plaza-key a{padding:.25em 0}
 }
 
 #taskRows .task-symbol {

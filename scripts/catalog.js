@@ -57,6 +57,33 @@ function drawCovers() {
   }
 }
 
+// The closing overview always uses 30 days, independent of the dot chart's toggle.
+function drawSummary() {
+  const total = projects.length.toLocaleString('en-US');
+  const active = projects.filter(p => p.status === 'Active').length;
+  el('summaryActive').textContent = active.toLocaleString('en-US') + ' of ' + total + ' active in 30 days';
+  el('summaryTotal').textContent = total;
+  const largest = groups[0]?.members.length || 1;
+  for (const {id, members, task} of groups) {
+    const name = taskNames[id] || task;
+    const n = members.filter(p => p.status === 'Active').length;
+    const row = node('a');
+    row.dataset.task = id;
+    row.href = '?category=' + encodeURIComponent(id) + '#directory';
+    row.setAttribute('aria-label', name + ': ' + n + ' of ' + members.length + ' active in 30 days. Browse category.');
+    const bar = node('span');
+    bar.className = 'summary-bar';
+    bar.style.width = (100 * members.length / largest) + '%';
+    const fill = node('i');
+    fill.style.width = (100 * n / members.length) + '%';
+    if (n && n < members.length) fill.className = 'partial';
+    fill.style.backgroundColor = taskColors[id] || 'var(--mint)';
+    bar.append(fill);
+    row.append(node('strong', name), bar, node('b', n + '/' + members.length));
+    el('summaryRows').append(row);
+  }
+}
+
 function activityChart(days) {
   const active = (p) => p.status === 'Active' || (days === 90 && p.status === 'Recent');
   const n = projects.filter(active).length;
@@ -308,5 +335,6 @@ el('clearSelection').onclick = () => {
 el('shareView').onclick = copyView;
 el('dimension').onchange = draw;
 drawCovers();
+drawSummary();
 activityChart(30);
 loadView();
