@@ -139,7 +139,7 @@ jobs:
             python3 scripts/update.py --render-only
           fi
           python3 scripts/update.py --check-generated
-          git add README.md catalog.html data/metrics.json data/candidates.json data/projects.csv data/weekly-history.json
+          git add README.md assets/activity.svg catalog.html data/metrics.json data/candidates.json data/projects.csv data/weekly-history.json
           if [ -f data/issue-samples.json ]; then git add data/issue-samples.json; fi
           if [ -f data/discovery-state.json ]; then git add data/discovery-state.json; fi
           if [ -f data/discovery-stats.json ]; then git add data/discovery-stats.json; fi
