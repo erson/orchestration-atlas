@@ -1509,7 +1509,6 @@ def render_explorer(doc, rows, weeks=None):
                          for name in ("Inter-OFL.txt", "Fraunces-OFL.txt"))
     template = template.replace("/*__CATALOG_CSS__*/", css).replace("__FONT_LICENSES__", html.escape(licenses))
     files = {"wordmark.svg": "image/svg+xml", "compass.svg": "image/svg+xml",
-             "plaza.webp": "image/webp", "mobile.webp": "image/webp",
              "inter.woff2": "font/woff2", "fraunces.woff2": "font/woff2"}
     for cover in (assets / "covers").glob("*.webp"):
         files[f"covers/{cover.name}"] = "image/webp"
