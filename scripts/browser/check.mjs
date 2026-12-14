@@ -13,8 +13,8 @@ const references = record ? {} : JSON.parse(await readFile(baseline, 'utf8'));
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({ channel: 'chrome' });
 
-// Compare small grayscale tiles of the printed artwork, ignoring subpixel
-// rasterization differences between operating systems. Never update in CI.
+// Average native pixels in each RGB tile. Canvas downscaling uses different
+// interpolation on different GPUs and can alias the printed halftone dots.
 async function compareImage(locator, id) {
   const png = await locator.screenshot({ animations: 'disabled' });
   const pixels = await locator.evaluate(async (_, data) => {
@@ -22,12 +22,21 @@ async function compareImage(locator, id) {
     image.src = 'data:image/png;base64,' + data;
     await image.decode();
     const canvas = document.createElement('canvas');
-    canvas.width = 24;
-    canvas.height = 14;
+    const w = canvas.width = image.width;
+    const h = canvas.height = image.height;
     const ctx = canvas.getContext('2d');
-    ctx.imageSmoothingQuality = 'high';
-    ctx.drawImage(image, 0, 0, 24, 14);
-    return Array.from(ctx.getImageData(0, 0, 24, 14).data).filter((_, i) => i % 4 !== 3);
+    ctx.drawImage(image, 0, 0);
+    const rgba = ctx.getImageData(0, 0, w, h).data;
+    const sums = new Uint32Array(24 * 14 * 3);
+    const counts = new Uint32Array(24 * 14);
+    for (let y = 0; y < h; y++) {
+      for (let x = 0; x < w; x++) {
+        const tile = Math.floor(y * 14 / h) * 24 + Math.floor(x * 24 / w);
+        counts[tile]++;
+        for (let c = 0; c < 3; c++) sums[3 * tile + c] += rgba[4 * (y * w + x) + c];
+      }
+    }
+    return Array.from(sums, (sum, i) => Math.round(sum / counts[Math.floor(i / 3)]));
   }, png.toString('base64'));
   if (record) {
     assert(!process.env.CI, 'Record baselines locally');
@@ -37,6 +46,7 @@ async function compareImage(locator, id) {
   const expected = Buffer.from(references[id], 'base64');
   assert.equal(expected.length, pixels.length);
   const delta = pixels.reduce((sum, n, i) => sum + Math.abs(n - expected[i]), 0) / pixels.length;
+  console.log(id, 'mean RGB difference', delta.toFixed(2));
   assert(delta < 12, id + ' visual difference ' + delta.toFixed(2));
 }
 
