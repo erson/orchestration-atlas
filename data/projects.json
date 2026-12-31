@@ -6075,6 +6075,14 @@
       "list_description": "",
       "source_note": null,
       "description": "Python framework for enterprise multi-agent orchestration across workflows and tools."
+    },
+    {
+      "repo": "Atomheart-Father/BOXZ-Office",
+      "name": "BoxZ Office",
+      "category": "swarms",
+      "origin": "discovered",
+      "description": "Mac app and local service giving Claude Code, Codex, OpenCode, Pi, Antigravity, and DeepSeek Harness sessions shared roles, work records, reviews, and messages.",
+      "how_found": "Submitted by pull request"
     }
   ]
 }
