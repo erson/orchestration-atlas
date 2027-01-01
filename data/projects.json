@@ -6075,6 +6075,14 @@
       "list_description": "",
       "source_note": null,
       "description": "Python framework for enterprise multi-agent orchestration across workflows and tools."
+    },
+    {
+      "repo": "Fantomiald/snowkite",
+      "name": "Snowkite",
+      "category": "desktop",
+      "origin": "discovered",
+      "description": "Desktop ADE that runs Claude Code, Codex, Gemini and any other ACP agent side by side, and chains them into pipelines where one codes, another reviews and a script runs the tests, with scheduled and webhook runs.",
+      "how_found": "Submitted by pull request"
     }
   ]
 }
